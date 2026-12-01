@@ -8,11 +8,13 @@ category_prefix: "Testing: "
 indent: true
 ---
 
-# Links
+# {{page.title}}
+
+## Links
 
 * [Write Unit Tests using React Testing Library](https://www.freecodecamp.org/news/write-unit-tests-using-react-testing-library/)
 
-# Testing for presence of a link
+## Testing for presence of a link
 
 Here's an example:
 
@@ -25,7 +27,7 @@ Here's an example:
   });
 ```
 
-# `No QueryClient set, use QueryClientProvider to set one`; what does this mean?
+## `No QueryClient set, use QueryClientProvider to set one`; what does this mean?
 
 In this section, we'll explain what this error means and how to address it:
 
@@ -126,7 +128,7 @@ test("renders correctly", async () => {
     });
 ```
 
-# `Error: connect ECONNREFUSED`: what is this?
+## `Error: connect ECONNREFUSED`: what is this?
 
 Another error you may encounter is this one: 
 
@@ -206,7 +208,7 @@ And this `beforeEach` function:
     });
 ```
 
-# Test Coverage for React Components
+## Test Coverage for React Components
 
 To check the test coverage for React components (or any JavaScript code), we use `npm run coverage`, and we get a report such as this one.
 
@@ -331,7 +333,7 @@ So we can add a test that includes this:
 (Note that the other two uncovered lines in this example, lines 17-18 in `BasicCourseSearchForm.js` were another instance of the same problem, and the solution was nearly identical.)
 
 
-# Mutation Coverage
+## Mutation Coverage
 
 To test for mutation coverage locally, we can `cd frontend` and then run `npx stryker run`
 

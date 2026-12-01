@@ -7,6 +7,8 @@ category_prefix: "webapps: "
 has_children: true
 ---
 
+# {{page.title}}
+
 % {{page.title}}
 
 This page is the index of various pages having to do with webapps in general.

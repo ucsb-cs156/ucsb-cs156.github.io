@@ -8,6 +8,8 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
+# {{page.title}}
+
 We have found the following extensions useful for working with Spring Boot:
 
 * The Spring Boot Extension Pack from Pivotal

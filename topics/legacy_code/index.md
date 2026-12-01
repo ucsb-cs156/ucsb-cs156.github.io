@@ -7,6 +7,8 @@ category_prefix: "Legacy Code: "
 has_children: true
 ---
 
+# {{page.title}}
+
 If you become a professional software developer, whether in industry, government, academia, or in an open source community, most of your contributions will be to _legacy code_.
 
 The definition of _legacy code_ that we use in this course is this:

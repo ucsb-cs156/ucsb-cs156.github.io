@@ -7,6 +7,8 @@ description:  "Connecting via ssh from the command line"
 indent: true
 ---
 
+# {{page.title}}
+
 To connect to the CSIL machines from Linux, you just use the `ssh` command at command line.
 
 

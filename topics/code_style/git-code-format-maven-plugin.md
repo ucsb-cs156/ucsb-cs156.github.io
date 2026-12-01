@@ -2,7 +2,7 @@
 parent: Code Style
 grand_parent: Topics
 layout: default
-title: "Code Style: astyle"
+title: "Code Style: git-code-format-maven-plugin"
 description:  "Code format checking via mvn commands"
 indent: true
 ---
@@ -37,7 +37,7 @@ mvn git-code-format:format-code
 
 Afterwards, do a `git status` to see which files were changed, or `git diff` to see the changes.
 
-## Example plugin code
+### Example plugin code
 
 Here is an example of what goes in your `pom.xml`, in the section `<build><plugins> ... </plugins></build>`:
 
@@ -66,7 +66,7 @@ Here is an example of what goes in your `pom.xml`, in the section `<build><plugi
             </plugin>
 ```
 
-# Adjusting workflows
+## Adjusting workflows
 
 After you add this to your pom.xml, 
 you may experience the unintended consequence that other workflows that use the `verify` phase of Maven's lifecycle--such as the `jacoco:check` step which checks whether

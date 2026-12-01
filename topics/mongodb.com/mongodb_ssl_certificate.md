@@ -8,6 +8,8 @@ category_prefix	: "MongoDB: "
 indent: true
 ---
 
+# {{page.title}}
+
 
 {% include mongodb.com_warning.md %}
 

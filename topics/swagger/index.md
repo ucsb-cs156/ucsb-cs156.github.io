@@ -19,7 +19,7 @@ Here are some resources that describe how this works:
 * <https://www.dariawan.com/tutorials/spring/documenting-spring-boot-rest-api-swagger/>
 * <https://howtodoinjava.com/swagger2/swagger-spring-mvc-rest-example/>
 
-# Tips
+## Tips
 
 For certain errors with implementing Swagger, the following fix may help.
 

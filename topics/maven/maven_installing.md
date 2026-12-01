@@ -7,11 +7,13 @@ description:  "on Windows, Mac, Linux"
 indent: true
 ---
 
-# CSIL
+# {{page.title}}
+
+## CSIL
 
 On CSIL, Maven should be installed already.  The command is `mvn`.
 
-# Windows
+## Windows
 
 Try these links for advice:
 
@@ -20,7 +22,7 @@ Try these links for advice:
 * <https://maven.apache.org/install.html>
 * <https://www.baeldung.com/install-maven-on-windows-linux-mac>
 
-# Mac
+## Mac
 
 The easiest way is probably to first install Homebrew, then use:
 
@@ -28,7 +30,7 @@ The easiest way is probably to first install Homebrew, then use:
 brew install maven
 ```
 
-# Linux
+## Linux
 
 Your mileage may vary, but on Ubuntu, this seems to work (this is what we do for the Gradescope backend, which is Ubuntu based):
 

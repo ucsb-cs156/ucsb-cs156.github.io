@@ -8,6 +8,8 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
+# {{page.title}}
+
 If you want certain attributes of your `Model` to be present in every controller method that processes a web request,
 a class annotated with `@ControllerAdvice` may be helpful. 
 

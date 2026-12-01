@@ -8,7 +8,9 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
-# Debugging Help
+# {{page.title}}
+
+## Debugging Help
 
 When working with SQL-based databases in Spring Boot, it is helpful to put the following line in your `application.properties`:
 
@@ -21,7 +23,7 @@ various middleware layers are doing the SQL statements for you, and for example,
 SQL tables are.
 
 
-# Initial Values in Database
+## Initial Values in Database
 
 You can seed your database with some initial values.  This can be helpful especially during development and debugging phases.
 

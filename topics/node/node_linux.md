@@ -8,6 +8,8 @@ indent: true
 category_prefix: "Node: "
 ---
 
+# {{page.title}}
+
 When installing anything on a Linux system (or any kind of Unix system), it is usually best to use the appropriate package manager
 for the specific distribution.
 

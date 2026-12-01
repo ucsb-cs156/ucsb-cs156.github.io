@@ -6,8 +6,10 @@ title: "MacOS: Common Errors"
 description:  "Things that frequently go wrong on MacOS and how to fix them"
 ---
 
+# {{page.title}}
 
-# "Illegal Class Exception" or other errors have to do with version mismatch
+
+## "Illegal Class Exception" or other errors have to do with version mismatch
 
 On MacOS, if you are seeing errors having to do with "Illegal Class Exception" or other errors have to do with version mismatch, here is a strategy for
 solving that.

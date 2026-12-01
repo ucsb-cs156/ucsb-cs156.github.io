@@ -13,19 +13,19 @@ code_branch: ex08
 
 {% include student_tutorial_header.html %}
 
-# Overview
+## Overview
 
 In this example we go beyond line and branch coverage,
 to an even better way of checking the rigor of a test suite:
 mutation testing.
 
 
-# What is mutation testing
+## What is mutation testing
 
 The website for [pitest](https://pitest.org) has a nice summary
 of what mutation testing is, so I'm just going to quote from it:
 
-> ## What is mutation testing?
+> ### What is mutation testing?
 > How it works in 51 words
 >
 > Mutation testing is conceptually quite simple.
@@ -37,7 +37,7 @@ of what mutation testing is, so I'm just going to quote from it:
 > The quality of your tests can be gauged from the percentage of 
 > mutations killed.
 > 
-> ## What?
+> ### What?
 > Really it is quite simple
 >
 > To put it another way - PIT runs your unit tests against 
@@ -66,7 +66,7 @@ of what mutation testing is, so I'm just going to quote from it:
 > meaningfully tested, mutation testing is the gold standard
 > against which all other types of coverage are measured.
 
-# So how does this work in practice?
+## So how does this work in practice?
 
 So, to clarify, you will run mutation testing once you've
 gotten to 100% line/branch coverage, or as close to it as
@@ -98,7 +98,7 @@ As an aside, this highlights the justification for separating out the
   
 The output of the pitest report will show you how many mutants are killed, survived, or had no coverage.  The goal is to kill 100% of the mutants.
 
-# How to set up pitest coverage for a Maven project
+## How to set up pitest coverage for a Maven project
 
 To set up pitest coverage for Maven project, we only need to make some
 change to the `pom.xml`.
@@ -138,7 +138,7 @@ the configuration of this plugin:
       </plugin>
 
 ```
-# Running pitest 
+## Running pitest 
 
 To generate the mutation testing coverage
 using pitest, we use the following command.
@@ -166,7 +166,7 @@ summary at the end of the console report:
 
 A score of 100% is a perfect score, and we are only at 20%.  So we have some work to do.
 
-# The detailed report of which mutations survived
+## The detailed report of which mutations survived
 
 The output you get on your console will tell you a summary
 of the fate of each mutant.   You can see more detailed output by using a web browser to open up the file:
@@ -205,7 +205,7 @@ discuss that in ex09 as well.
 <img width="410" alt="main.java-50.png" src="https://user-images.githubusercontent.com/1119017/192170039-e095a0a3-b9e6-413c-b48f-74f46df1cae4.png">
 
 
-# Adding pitest to our GitHub workflow
+## Adding pitest to our GitHub workflow
 
 Though it isn't required for using pitest, it can be handy to add this into our
 GitHub workflow (i.e. our [CI pipeline](/topics/CI))
@@ -248,7 +248,7 @@ means "everything, no matter how many levels of directory it might be.".
 ```
 
 
-# Another way to see the Pitest report: GitHub Actions artifacts
+## Another way to see the Pitest report: GitHub Actions artifacts
 
 Another way to see the pitest report is to let the GitHub Actions run for your
 repo (which happens each time you push a change to GitHub).   When you do, you should
@@ -268,7 +268,7 @@ web browser.  That will show you the Pitest mutation report.
 <img width="223" alt="click-to-download-zip-50.png" src="https://user-images.githubusercontent.com/1119017/192170102-bad87141-f6c4-4930-8eaa-5627794903db.png">
 
 
-# So now what?
+## So now what?
 
 The mutation testing report on the code in the ex08 branch shows that
 we have a lot of room for improvement.  We see that out of 10 mutations generated, only two of them (20%) were killed by our tests.

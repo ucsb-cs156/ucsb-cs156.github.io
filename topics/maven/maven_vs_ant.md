@@ -7,22 +7,24 @@ description:  "Comparison with Ant"
 indent: true
 ---
 
+# {{page.title}}
 
-# Comparison with Ant
+
+## Comparison with Ant
 
 NOTE: Prior to Fall 2020, CS56, the predecessor course to CS156, introduced ant first, and then later Maven.   From Fall 2020 forward, we are introducing
 Maven directly, skipping over Ant.  As a result, the material below is likely not as relevant, but is still retained in case anyone comes from a background of
 using Ant, or has a need to learn Ant in addition to Maven.
 
 
-## Similarities with Ant
+### Similarities with Ant
 
 * Both Ant and Maven provide a way to manage the process of compiling, making jars, producing javadoc, running your code.
 * Both use XML as the format
 * Built in Java, so its ostensibly portable like Java (Makefiles are very Unix centric)
 * Both are maintained by the Apache Software Foundation
 
-## Superficial differences between Maven and Ant:
+### Superficial differences between Maven and Ant:
 
 * `pom.xml` instead of `build.xml`
 * command to run the tool is `mvn` instead of `ant`
@@ -37,7 +39,7 @@ using Ant, or has a need to learn Ant in addition to Maven.
   application needs.
      * You still have to specify what .jars those are in `dependency` declarations in the `pom.xml` file.
 
-## The big difference: imperative vs. declarative.
+### The big difference: imperative vs. declarative.
 
 Ant's `build.xml` is *imperative*. 
 

@@ -17,7 +17,7 @@ The "Inspect and Adapt" principle is useful  at all time, and in all aspects of 
 But, it has it's [apotheosis](https://www.google.com/search?q=define+apotheois) (which means "the highest point in the development of something; culmination or climax.")
 in the ceremony known as the "Agile Retrospective" or *retro* for short.
 
-# Purpose of a Retro
+## Purpose of a Retro
 
 The goal of a retro is to identify areas for improvement
 * More specfically at least one *concrete experiment* that you can do over the next *sprint*
@@ -28,7 +28,7 @@ The concrete experiment has two parts:
 * Identify a hypothesis about how that will improve things: e.g. "If we start (or stop) doing X, then we'll see good outcome Y".
 * Identify *how you will know* whether Y has improved.
 
-# A Retro is not a gripe session
+## A Retro is not a gripe session
 
 * It isn't an invitation for the "airing of grievances".
 * Don't sweep problems under the rug either!  
@@ -36,7 +36,7 @@ The concrete experiment has two parts:
 * But, do so in a spirit that's respectful, friendly, productive, helpful.
 * Focus on identifying what change would be helpful, and why.
 
-# Five Stages of a Retro
+## Five Stages of a Retro
 
 Whole books have been written on how to do Agile Retrospectives effectively.  One of the best known is this one:
 * [Agile Retrospectives: Making Good Teams Great 1st Edition](https://www.amazon.com/Agile-Retrospectives-Making-Teams-Great/dp/0977616649/) by Esther Derby and Diana Larsen, with forward by   Ken Schwaber
@@ -56,7 +56,7 @@ There are hundreds of formats for doing these five stages.   One of the tricks i
 
 But, if you have only a few minutes to plan a retrospective, the "Hello, World" of Agile Retros is the *Stop/Start/Continue* retro.
 
-# Stop/Start/Continue: a brutally short guide
+## Stop/Start/Continue: a brutally short guide
 
 This is summarized from this source and adapted for use on zoom/slack/
 
@@ -87,7 +87,7 @@ Calculate which items got the most votes selecting the top few (no more than thr
 Review these focus areas at the beginning of your next Retrospective to measure their success. Incorporate any feedback into your next “Start, Stop, Continue” board.
 
 
-# More on Start/Stop/Continue retros
+## More on Start/Stop/Continue retros
 
 * <https://www.groupmap.com/map-templates/start-stop-continue-retrospective/>
 * <https://backlog.com/blog/three-ways-run-productive-retrospective/>

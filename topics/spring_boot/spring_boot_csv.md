@@ -8,6 +8,8 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
+# {{page.title}}
+
 This page is a placeholder for articles we've found about:
 * how to download data from a Spring Boot webapp via a CSV file
 * how to upload data in a CSV file into a Spring Boot webapp
@@ -15,7 +17,7 @@ This page is a placeholder for articles we've found about:
 For now, this is just a list of articles and tutorials.   As we get more experience, we'll update this list with some advice about which 
 ones are more useful, and some tips on how to accomplish these goals.
 
-# Articles about downloading CSV files
+## Articles about downloading CSV files
 
 * <https://www.codejava.net/frameworks/spring/spring-mvc-with-csv-file-download-example>
 * <https://simplesolution.dev/spring-boot-application-download-csv/>
@@ -26,11 +28,11 @@ ones are more useful, and some tips on how to accomplish these goals.
 * <https://www.baeldung.com/java-csv>
 
 
-# Articles about uploading CSV files
+## Articles about uploading CSV files
 
 TODO
 
-# Articles about testing for file upload/download
+## Articles about testing for file upload/download
 
 * <https://www.roytuts.com/junit-testing-of-file-upload-and-download-in-spring-rest-controllers/>
   * Note that this tutorial uses Gradle instead of Maven, but it still may be helpful

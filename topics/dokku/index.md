@@ -6,6 +6,8 @@ description:  "Open source alternative to Heroku"
 has_children: true
 ---
 
+# {{page.title}}
+
 {{ page.title }} &mdash; {{page.description}}
 
 Dokku is an open source alternative to Heroku, documented here: <https://dokku.com/>

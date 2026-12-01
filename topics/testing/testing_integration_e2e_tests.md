@@ -8,7 +8,9 @@ category_prefix: "Testing: "
 indent: true
 ---
 
-# In the Context of our Stack
+# {{page.title}}
+
+## In the Context of our Stack
 
 In our applications, we run end to end tests using these tools:
 
@@ -18,7 +20,7 @@ In our applications, we run end to end tests using these tools:
 
 This article describes various aspects about these tools that you may need to know when working with our stack.
 
-## Playwright
+### Playwright
 
 [Playwright](https://playwright.dev/java/docs/intro) is an automation library for browser testing that allows us to simulate actions that a user might perform when interacting with our web application. You may have heard of similar libraries like Cypress and Selenium. 
 
@@ -60,7 +62,7 @@ The `setup()` function launches a Chromium browser with the headless option dete
 
 In `teardown()` we just ensures that we close the browser after each test.
 
-## Wiremock
+### Wiremock
 
 The projects in this course all use third party authentication providers, in most cases Google, and in the case of [Organic](https://github.com/ucsb-cs156/proj-organic), Github. Using authentication providers gives a secure way of implementing a user system without having to involve ourselves with the implementation of our own authenitication service, with all of the security and logistical considerations that come with it. What that also means, is that when we want to do things like end-to-end testing, if we wanted to use Google's oauth, it would require us to use legitimate user information which would be unwise. To make up for this, without having to implement an oauth provider for ourselves, we use [Wiremock](https://wiremock.org/).
 
@@ -90,7 +92,7 @@ The `INTEGRATION` profile is the one we use to run our entire integration and en
 
 Both of these profiles can be enabled with an environment variable. Simply add either `WIREMOCK=true` or `INTEGRATION=true` to a Maven command. More in the section below 'Running the Integration and End-to-end Tests'.
 
-## H2
+### H2
 
 H2 is a SQL database that can be embedded into Java applications, which we use in many of this course's applications for localhost development.
 
@@ -107,7 +109,7 @@ The way we accomplish this in the code is with the following lines in the code b
 
 The combination of these two lines allows us to get a clean database for each test. When the database is marked as "dirty" before each test, the application sets up a new database with a new uuid. Now this is not perfect as there is still a chance that the same uuid is selected when spinning up a new databse.
 
-## Running the Integration and End-to-end Tests
+### Running the Integration and End-to-end Tests
 
 You may be used to running `mvn test` in order to run the test suite for the application, but integration and end-to-end tests run with a seperate command.
 
@@ -145,7 +147,7 @@ cd frontend
 npm start
 ```
 
-## Debugging the End-to-end Tests
+### Debugging the End-to-end Tests
 
 End-to-end test can typically be run in two modes.
 

@@ -7,6 +7,8 @@ category_prefix: "Selenium: "
 has_children: true
 ---
 
+# {{page.title}}
+
 Selenium is a software framework that allows you to do "remote control" of a web browser (e.g. Chrome, Firefox) from a program written
 in Java, Python, etc.
 
@@ -17,7 +19,7 @@ To use selenium, you need two things:
    * See: [/topics/selenium_driver](/topics/selenium_driver)
 
 
-# Repo with sample code to test a web app using Java
+## Repo with sample code to test a web app using Java
 
 <https://github.com/ucsb-cs56-pconrad/cs56-selenium-java-demo>
 
@@ -25,12 +27,12 @@ Look in the file  `src/test/java/edu/ucsb/cs56/pconrad/SparkDemo01Test.java`
 
 
 
-# Repo with sample code to test a web app using Java
+## Repo with sample code to test a web app using Java
 
 <https://github.com/ucsb-cs56-pconrad/cs56-selenium-java-demo>
 
 Look in the file  `src/test/java/edu/ucsb/cs56/pconrad/SparkDemo01Test.java`
 
 
-# Resources
+## Resources
 * [Find Element and FindElements in Selenium WebDriver](https://www.guru99.com/find-element-selenium.html)

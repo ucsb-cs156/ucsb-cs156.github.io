@@ -8,6 +8,8 @@ indent: true
 category_prefix: "git: "
 ---
 
+# {{page.title}}
+
 To set up a repo for an assignment for pair partners, please follow these instructions.
 
 To avoid mistakes, read over all of the instructions before starting.

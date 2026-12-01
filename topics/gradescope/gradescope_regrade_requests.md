@@ -8,7 +8,9 @@ indent: true
 category_prefix	: "Gradescope: "
 ---
 
-# How to submit a regrade request
+# {{page.title}}
+
+## How to submit a regrade request
 
 If you have a question about something that was graded through Gradescope, there is a "Request Regrade" button that
 looks like this at the lower right hand corner of the screen on each problem:
@@ -22,7 +24,7 @@ When you click it, you can enter a regrade request such as this one:
 ![regrade_request](https://user-images.githubusercontent.com/1119017/193421934-0a84d068-125d-487d-a14d-18f37d488eab.png)
 
 
-# Make your request on the page for the <em>specific</em> homework question that you have concerns about
+## Make your request on the page for the <em>specific</em> homework question that you have concerns about
 
 Be sure that you are <em>page for the on the correct problem</em> before you submit your regrade request. 
 
@@ -35,13 +37,13 @@ Here's why this is important: if you about question 3, part (b) on the correct p
 
 If you ask about question 3, part (b) but you do so on question 7, part (c), the TA/instructor can neither see the answer you gave, nor do they have an opportunity to change your grade.    So your regrade request will not be likely to be useful.  In fact, you'll likely get the following canned response: `Please resubmit your request on problem you are asking about.`
 
-# For work graded on Gradescope, always use the regrade request, not email, Slack, or Piazza
+## For work graded on Gradescope, always use the regrade request, not email, Slack, or Piazza
 
 If you ask questions via Piazza or email about the grading of something that was returned through Gradescope (i.e. specific homework assignment problems or exam questions), those questions <b>will not be answered</b> in that forum.
 
 Instead you'll be referred back to Gradescope. 
 
-## Why can't I just ask on Slack/Piazza/Email?
+### Why can't I just ask on Slack/Piazza/Email?
 
 When you submit your concern through Gradescope, it will be presented to me in the context of each of the problems you are asking about, with an interface where I can consult the rubric, adjust your grade, etc.
 
@@ -51,11 +53,11 @@ That's what doing it through Gradescope allows me to do---it groups regrade requ
 
 I hope you can see why that's important.   Thanks for your cooperation.
 
-# Please submit regrade requests in a timely fashion.
+## Please submit regrade requests in a timely fashion.
 
 There is a deadline for regrade requests.  This is typically announced when the grades are published, and except in cases where it is not feasible (e.g. at the very end of the quarter), you'll be given one week.
 
-# How to submit an effective regrade request
+## How to submit an effective regrade request
 
 The TAs and I are happy to respond to regrade requests that are phrased politely.  We do sometimes make mistakes when grading.
  

@@ -7,9 +7,11 @@ description:  "step-by-step instructions"
 indent: true
 ---
 
+# {{page.title}}
+
 <div style="border: 1em outset red; background-color: #eef; padding: 1em; margin:1em;" markdown="1">
 
-# This page is out of date
+## This page is out of date
 
 Please refer to the article [Javadoc: javadoc: publishing to github pages from a private repo](/topics/javadoc_publishing_to_github_pages_from_private_repo/) instead.
 
@@ -45,7 +47,7 @@ publish to github pages from a private repo.
 So, our solution will be to create a separate public repo,
 side-by-side with our private one.  Here's how to do it:
 
-# Step 1: Set up public repo
+## Step 1: Set up public repo
 
 Set up a public repo with a name that is similar to, but different from the private repo.  You might simply
 add `javadoc` into the name.  For example, if our private repo is `lab00_jgaucho`, we'll create a
@@ -59,7 +61,7 @@ The repo doesn't need a `.gitignore`, but do give it a `README.md` to make it ea
 ![create-gh-pages-from-master.png](images/create-gh-pages-from-master-50.png)
 </div>
 
-# Step 2: Make gh-pages the default branch of the public repo
+## Step 2: Make gh-pages the default branch of the public repo
 
 Next, we'll set up the public repo to publish to the web.
 
@@ -108,7 +110,7 @@ Follow this sequence of steps as guided by the images at right.
 
 <div style="clear:both;" />
 
-# Step 3: Test it out with some web content.
+## Step 3: Test it out with some web content.
 
 To see if it is working, we can put a small test file, `hello.html` in the public repo on the gh-pages
 branch.
@@ -152,7 +154,7 @@ set up our ant build.xml file to copy content into that repo.
 
 <div style="clear:both;" />
 
-# Step 4: Clone the public repo as a *sibling* of the private repo
+## Step 4: Clone the public repo as a *sibling* of the private repo
 
 To simplify the steps of publishing, we'll put the two repos
 *side-by-side* in the same parent directory.  This *side-by-side* part
@@ -187,7 +189,7 @@ nothing to commit, working directory clean
 ```
 
 
-# Step 5: Modify `javadoc` target in private repo 
+## Step 5: Modify `javadoc` target in private repo 
 
 In this step, we add a `property` definiton to your `build.xml` that
 defines a property called `javadoc_dest`.

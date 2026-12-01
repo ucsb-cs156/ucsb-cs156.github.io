@@ -7,7 +7,9 @@ description:  "Generating javadoc when using Maven"
 indent: true
 ---
 
-# Preliminary advice (see "Work in Progress" below)
+# {{page.title}}
+
+## Preliminary advice (see "Work in Progress" below)
 
 It appears that the way to generate to generate Javadoc with Maven is to:
 
@@ -17,7 +19,7 @@ It appears that the way to generate to generate Javadoc with Maven is to:
 
 More detail below.
 
-# Work in Progress
+## Work in Progress
 
 Some clear instructions on how to generate Javadoc when using Maven is also something that is a "work in progress" for this site.
 

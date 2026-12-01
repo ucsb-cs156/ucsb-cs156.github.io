@@ -51,7 +51,7 @@ To set up an account:
 
 4. An account is created for you automatically.
 
-# How to set up an API key
+## How to set up an API key
 
 To set up an API key you create an "app".   
 
@@ -111,7 +111,7 @@ To set up an API key you create an "app".
    You can access this at any time; it isn't a "one time reveal" like some of the
    secret values provided by Google and Github APIs.  But for now, copy it so that you can paste it in the next step that we try.
 
-## Trying out an API
+### Trying out an API
 
 To try out an API navigate to any one of the eight API endpoints that are Auto Approved.  You can use the navigation on the website,
 or one of the convenient links here.  I suggest [Student Record Code Lookups](https://developer.ucsb.edu/content/student-record-code-lookups) because it's the easiest to understand.
@@ -166,7 +166,7 @@ You are invited to try out a few of the APIs from this list so that you get comf
    | [Dining](https://developer.ucsb.edu/apis/dining) | [Meal Plan Rates](https://developer.ucsb.edu/apis/dining/meal-plan-rates) |
    | [Students](https://developer.ucsb.edu/apis/students) | [Student Record Code Lookups](https://developer.ucsb.edu/content/student-record-code-lookups) |
 
-## Configuring `proj-courses` and `proj-dining` with values of the `UCSB_API_KEY`
+### Configuring `proj-courses` and `proj-dining` with values of the `UCSB_API_KEY`
 
 If you've configured your app for Google OAuth, then you are familiar with how to:
 * Set values in the `.env` file for localhost
@@ -174,7 +174,7 @@ If you've configured your app for Google OAuth, then you are familiar with how t
 
 The value of UCSB_API_KEY is set in exactly the same way; use the `Consumer Key` value explained above.
 
-## Sample Code
+### Sample Code
 
 Here are links to some sample code for using the UCSB API in our Spring Boot apps:
 

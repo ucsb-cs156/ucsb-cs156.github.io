@@ -7,6 +7,8 @@ description:  "How to access webapps running on CSIL from your local machine"
 indent: true
 ---
 
+# {{page.title}}
+
 
 When you want to access a `localhost:8080` web app running on CSIL from a non-CSIL computer, e.g. your laptop:
 
@@ -18,7 +20,7 @@ ssh -L 1234:localhost:8080 username@csil.cs.ucsb.edu
 
 That will set up port 1234 on your local machine as a tunnel to "localhost:8080" on the CSIL machine.    Then, if you put `localhost:1234` in your browser, you should be getting access to `localhost:8080` on the CSIL machine you are ssh'ing into.
 
-# If using Auth0
+## If using Auth0
 
 If you are using Auth0,  running on a specific csil machine (e.g. `csil-04`), already have `localhost:8080` set up in the `Allowed Callback URLs`,  `Allowed Logout URLs` and `Allowed Web Origins`, then you shoudl use a command like this one:
 

@@ -8,11 +8,13 @@ indent: true
 category_prefix	: "Gradescope: "
 ---
 
+# {{page.title}}
+
 The best way to submit an git repository to Gradescope is to use the direct GitHub link in Gradscope.
 
 However, if that is not working, an alternative is to submit a zip file.
 
-# To submit a zip file
+## To submit a zip file
 
 1. Locate the button to download a zip file and click it, as shown in the diagram below.  You first locate the Green `Code` button, and then click it to expose the
    `Download Zip` button.

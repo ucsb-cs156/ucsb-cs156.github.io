@@ -8,13 +8,13 @@ has_children: true
 
 # {{page.title}}
 
-# References
+## References
 
 * [Oracle's reference for javadoc (in JDK SE 8)](http://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html)
 
-# Javadoc: FAQ
+## Javadoc: FAQ
 
-## There's no javadoc for one of my classes!
+### There's no javadoc for one of my classes!
 
 Check to make sure that your class starts with:
 
@@ -35,7 +35,7 @@ accessible within the package where they appear.
 If you are writing code without packages at all, then *all* of your code is in the so-called 
 "unnamed package", which means that your "package private" classes "seem" to be public.  But, they really aren't.
 
-# Javadoc on github-pages
+## Javadoc on github-pages
 
 * http://dephraser.net/blog/2012/04/16/ant-javadox-and-github/
 * http://xlson.com/2010/11/09/getting-started-with-github-pages.html

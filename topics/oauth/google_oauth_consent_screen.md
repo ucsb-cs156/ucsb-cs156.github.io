@@ -12,7 +12,7 @@ Before you [set up your first Google OAuth application](/topics/oauth/oauth_goog
 * First: [Create a Google Developer Project](/topics/oauth/google_create_developer_project.html)
 * Second: Configure the Google OAuth consent screen, described below.
    
-# How to configure the OAuth Consent Screen
+## How to configure the OAuth Consent Screen
 
 1. Navigate to <https://console.cloud.google.com/>.  The upper left hand corner of the page should look like this:
 
@@ -28,7 +28,7 @@ Before you [set up your first Google OAuth application](/topics/oauth/oauth_goog
    
 4. Now you are ready to start filling in the information for the OAuth Consent Screen, as explained below.
 
-## What is the OAuth Consent Screen?
+### What is the OAuth Consent Screen?
 
 The idea is that when your application authenticates using Google OAuth OAuth, 
 it will share certain information/permissions with the application; at a minimum, your name and Google email address.  
@@ -36,7 +36,7 @@ it will share certain information/permissions with the application; at a minimum
 Before Google allows this, it wants to be sure that you give your permission.   
 For this reason, you need to configure what will be shown to the user when this happens.
 
-## What information am I asked for when configuring the OAuth Consent Screen?
+### What information am I asked for when configuring the OAuth Consent Screen?
 
 You will only need to fill this in once for the project; you may be able to get away with filling this in just once for the entire course (unless
 you run into some limit on the number of apps you can create in your project.)
@@ -57,7 +57,7 @@ Then click "Next", and agree to the Google API services policy before clicking "
 
 After you click Create, you can set up Scopes.
 
-# What are Scopes?
+## What are Scopes?
 
 Scopes are various kinds of permission that you give to the app to work with your Google data.  The minimum is typically the ability to see your Google email address, and some basic information about you as a user.  Other examples (which we will not show at the moment) might include the ability to work with you Google Calendar, Google Docs, GMail, etc.
 
@@ -79,7 +79,7 @@ It should then look like this after updating:
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/e69a384f-77e8-4db4-aa97-8e883247b5a2">
 
 
-## Test Mode vs. Production Mode
+### Test Mode vs. Production Mode
 
 Before continuing with this step, first go to the branding tab on the sidebar, and under the App Domain section of the page, add a link to your dokku deployment in the "Application Home Page" field. Even if it has not been deployed yet, add the name of the link that you will use when deploying. It should be in the format `https://your-app-name.dokku-xx.cs.ucsb.edu` 
 
@@ -115,7 +115,7 @@ That should change the screen to look like this.
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/7f970ea0-f1c5-4e16-9fe8-da6752e5856a">
 
-# What's next
+## What's next
 
 A typical next step is to set up a Google OAuth app so that you can obtain a `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` values, [as 
 described here](/topics/oauth/oauth_google_setup.html).

@@ -8,6 +8,8 @@ category_prefix: "Spring React: "
 indent: true
 ---
 
+# {{page.title}}
+
 Over time, as our community of practice has learned more about Spring, React, and the other various frameworks we are using, we
 have adopted certain practices to keep the code base clean.
 
@@ -16,7 +18,7 @@ on an ongoing basis, and it is not always feasible to go back and revise all of 
 
 The list below contains certain practices that should be used going forward, and incorporated into the older code as time permits.
 
-# Use `lombok.Data` to generate setters/getters/toString/equals/hashCode
+## Use `lombok.Data` to generate setters/getters/toString/equals/hashCode
 
 On classes that are primarily records that store data (e.g. most `@Entity` classes, most `model` type classes), rather than
 writing setters and getters from scratch, along with `toString`, `equals` and `hashCode`, you can simply annotate the class
@@ -28,7 +30,7 @@ import lombok.Data
 
 For more information, see: <https://projectlombok.org/features/Data>
 
-# Use `@Slf4j` instead of creating logger from scratch
+## Use `@Slf4j` instead of creating logger from scratch
 
 In the Java code, you will sometimes see these imports:
 

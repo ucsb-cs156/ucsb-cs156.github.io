@@ -2,11 +2,13 @@
 parent: Maven
 grand_parent: Topics
 layout: default
-title: "Maven: Adding custom jar dependency"
-description:  "Including a jar file that isn't available as a standard Maven dependency"
+title: "Maven: Publishing to Maven Central"
+description:  "Articles on publishing your own Java library to Maven Central"
 indent: true
 ---
 
-# Articles
+# {{page.title}}
+
+## Articles
 
 * <https://maciejwalkowiak.com/blog/publish-java-library-maven-central/>

@@ -31,7 +31,7 @@ Acceptance Criteria:
 
 Note that the Acceptance Criteria try to stay at a high level; they don't necessarily pin down every implementation detail.
 
-# Acceptance Criteria (ACs) are NOT TODO items
+## Acceptance Criteria (ACs) are NOT TODO items
 
 A common misunderstanding / misconception is revealed when developers put "todo" items in the list of acceptance criteria (ACs).
 

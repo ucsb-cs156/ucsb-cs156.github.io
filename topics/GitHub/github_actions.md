@@ -7,6 +7,8 @@ description:  "CI/CD for GitHub"
 indent: true
 ---
 
+# {{page.title}}
+
 
 GitHub Actions is a feature of GitHub that allows a developer to set up  CI/CD testing completely within GitHub.
 

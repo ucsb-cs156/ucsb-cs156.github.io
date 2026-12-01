@@ -7,6 +7,8 @@ description:  "How to create one deployment from another"
 nav_order: 2
 ---
 
+# {{page.title}}
+
 Once you have one dokku deployment configured, if you are using the same Google OAuth Credentials and 
 other config vars, you can create a new deployment with the following script.
 

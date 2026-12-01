@@ -30,11 +30,11 @@ In `pom.xml`, update the following dependencies to their latest compatible versi
 | `org.springframework.cloud:spring-cloud-gateway-mvc`  | `^4.1`  |                                               |
 | `org.springdoc:springdoc-openapi-starter-webmvc-ui`   | `^2.5`  | Replaces `org.springdoc:springdoc-openapi-ui` |
 
-### Jakarta vs. Javax
+#### Jakarta vs. Javax
 
 Beginning with Java 9, many `javax`-namespaced libraries have been moved to the `jakarta` namespace. Generally speaking, if the compiler complains that a class can't be found in `javax`, try importing it from `jakarta`.
 
-### Security Config
+#### Security Config
 
 Spring Boot 3 overhauled the old method of configuring various security settings. For a full description of how to refactor your code, see <https://spring.io/blog/2022/02/21/spring-security-without-the-websecurityconfigureradapter>. Here are the changes we made in the team03 project:
 
@@ -157,7 +157,7 @@ Spring Boot 3 overhauled the old method of configuring various security settings
 - spring.security.oauth2.client.registration.my-oauth-provider.client-authentication-method=basic
 ```
 
-### Tests
+#### Tests
 
 - Fix abstract class mocks
 
@@ -183,7 +183,7 @@ public class TestConfig {
 
 
 
-# Sample PRs:
+## Sample PRs:
 
 * <https://github.com/ucsb-cs156-f24/STARTER-team03/pull/13>
 * <https://github.com/ucsb-cs156-s24/proj-organic-s24-5pm-2/pull/12>

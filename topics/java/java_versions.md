@@ -7,7 +7,9 @@ description:  "Long Term Support vs. Non Long-Term Support, and why we stick to 
 indent: true
 ---
 
-# As of now, CMPSC 156 uses Java {{site.java_version}}.  Only Java {{site.java_version}}.
+# {{page.title}}
+
+## As of now, CMPSC 156 uses Java {{site.java_version}}.  Only Java {{site.java_version}}.
 
 *Update (Fall 2026): the course now uses Java {{site.java_version}} (`{{site.jdk_distribution}}` from SDKMAN) and Maven 3.9.14 or newer.  The rest of this page was written when the course used Java 17 (and then Java 21), and is kept for its explanation of why we stick to a single LTS version; where it says "Java 17", read "Java {{site.java_version}}".*
 
@@ -20,13 +22,13 @@ That's because we rely on a large number of Java frameworks, including but not l
 Finding a set of versions of these dependencies that all work together isn't easy, and these frameworks
 tend to only work (without problems) on LTS versions that have been out for a while.
 
-# What about Java 21?
+## What about Java 21?
 
 Java 21 is an LTS version scheduled for General Availability release on September 19, 2023.  That's too late to expect that
 we can have all of the course materials migrated for Fall 2023.  When we move from Java 17, it will be to Java 21, but
 only once we are confident that all of the course materials work with Java 21, and we've had enough time to migrate them all.
 
-# But, do I really need Java 17?  
+## But, do I really need Java 17?  
 
 You may be wondering whether it's ok if you have Java 15 or Java 18, or some other version of Java instead of Java 17.    
 
@@ -36,7 +38,7 @@ This short answer is:
 
 So, yes, definitely try to get Java 17 (and not a later or earlier version).
 
-# Why?  LTS vs. Non-LTS
+## Why?  LTS vs. Non-LTS
 
 While Java 20 is the most current version of Java (as of the last update to this page), it's important to 
 note that Oracle supports two different kinds of Java versions:

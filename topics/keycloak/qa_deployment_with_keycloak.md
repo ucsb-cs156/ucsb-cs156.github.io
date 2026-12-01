@@ -6,6 +6,8 @@ title: "Set Up a QA Deployment With Keycloak"
 description:  "directions for a QA deployment with Keycloak"
 ---
 
+# {{page.title}}
+
 ## Deploying a QA App with Keycloak
 This guide assumes you're following the overall steps [here](https://ucsb-cs156.github.io/topics/dokku/deploying_an_app.html) to deploy an app.
 

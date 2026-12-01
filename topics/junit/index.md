@@ -6,23 +6,25 @@ description:  "Unit testing framework for Java"
 has_children: true
 ---
 
+# {{page.title}}
+
 JUnit is a unit testing framework for java.  It supports the practice of [Test Driven Development (TDD)](/topics/test_driven_development).
 
 This page focuses more on JUnit as a piece of software: how to set it up, the syntax and semantics of its features, etc.
 
 For more information on the approaches to testing in general, see the [TDD](/topics/test_driven_development) page on this site.
 
-# References
+## References
 
 
-# JUnit Annotations
+## JUnit Annotations
 
 Several [Java Annotations](/topics/java_annotations) are used by JUnit.  Some of the most commonly used include:
 
 * `@Before` for setup functions ([`org.junit.Before` javadoc](http://junit.sourceforge.net/javadoc/org/junit/Before.html))
 * `@Test` for unit tests [`org.junit.Test` javadoc](http://junit.sourceforge.net/javadoc/org/junit/Test.html)
 
-# Testing for Exceptions
+## Testing for Exceptions
 
 If your code is supposed to thrown an exception under some circumstance, this is something you should test.  For example, if a constructor for a rational number shown throw an `IllegalArgumentException` when the denominator is zero, you should test for that.
 

@@ -8,6 +8,8 @@ indent: true
 category_prefix	: "Gradescope: "
 ---
 
+# {{page.title}}
+
 Once a quarter, an owner of the course GitHub organization must grant Gradescope access to the organization to view student repos.
 
 In order to do so, click your profile photo in the top right of GitHub.

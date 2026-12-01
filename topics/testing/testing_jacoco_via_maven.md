@@ -8,6 +8,8 @@ indent: true
 category_prefix: "Testing:"
 ---
 
+# {{page.title}}
+
 First: read about using Maven at these pages:
 
 * Maven intro: <https://ucsb-cs56-pconrad.github.io/topics/maven/>
@@ -16,7 +18,7 @@ First: read about using Maven at these pages:
 
 Then, here's what you need to do to get Jacoco Test Coverage working for your project.
 
-# You need to have your Maven Project set up for JUnit
+## You need to have your Maven Project set up for JUnit
 
 As a reminder, in a Maven project:
 
@@ -38,7 +40,7 @@ To use JUnit in a Maven project, you need the JUnit dependency in your `pom.xml`
 </project>
 ```
 
-# Next, add in a plug-in for Jacoco:
+## Next, add in a plug-in for Jacoco:
 
 There are many examples online of various ways to get Jacoco support in your pom.xml.  
 
@@ -48,7 +50,7 @@ Here are a few:
 
 * <https://www.javaworld.com/article/2074515/core-java/unit-test-code-coverage-with-maven-and-jacoco.html>
 
-# Troubleshooting Jacoco
+## Troubleshooting Jacoco
 
 1.  Make sure you have the latest version of the jacoco
 2.  Make sure you do `mvn test` then `mvn jacoco:report` then `mvn site:deploy`

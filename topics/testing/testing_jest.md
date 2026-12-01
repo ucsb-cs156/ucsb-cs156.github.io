@@ -8,8 +8,10 @@ category_prefix: "Testing: "
 indent: true
 ---
 
+# {{page.title}}
 
-# Local Conventions
+
+## Local Conventions
 
 To run jest on repos set up using the Spring/React conventions used in CS156, use these commands:
 
@@ -25,7 +27,7 @@ The detailed coverage report (with line-by-line reports for each source file) ca
 * `javascript/coverage/lcov-report/index.html`
 
 
-# Hiding the "Wall Of Red"
+## Hiding the "Wall Of Red"
 
 When testing with Jest, especially when mocking 404 errors, you can get a wall of red error messages, even on a passing test, like this:
 
@@ -36,7 +38,7 @@ so use this sparingly.
 
 * <https://dev.to/martinemmert/hide-red-console-error-log-wall-while-testing-errors-with-jest-2bfn>
 
-# Mocking "today's date" or the "current time"
+## Mocking "today's date" or the "current time"
 
 Suppose you have frontend functionality that depends on "today's date" or the "current time", for example:
 

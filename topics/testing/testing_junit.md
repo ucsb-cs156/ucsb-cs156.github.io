@@ -8,6 +8,8 @@ category_prefix: "Testing: "
 indent: true
 ---
 
+# {{page.title}}
+
 The main framework for testing Java code is JUnit.
 
 Junit has gone through several versions. 
@@ -16,7 +18,7 @@ Junit has gone through several versions.
 
 Eventually, the programming assignments for `MenuItem` and `Menu` will be updated to use JUnit 5 syntax, but for now, it's helpful to be aware of the differences.
 
-# `import` statements for JUnit in JUnit4 vs. JUnit 5
+## `import` statements for JUnit in JUnit4 vs. JUnit 5
 
 The import statements for JUnit 4 look like these (taken from the `MenuItem` and `Menu` assignments):
 
@@ -35,6 +37,6 @@ import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import org.junit.jupiter.api.Test;
 ```
 
-# Testing for Exceptions
+## Testing for Exceptions
 
 This article explains the difference: <https://www.baeldung.com/junit-assert-exception>

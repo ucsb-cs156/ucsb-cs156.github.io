@@ -8,6 +8,8 @@ indent: true
 category_prefix: "git: "
 ---
 
+# {{page.title}}
+
 
 See also, this video: <https://youtu.be/sgW9_D0vK5A>
 

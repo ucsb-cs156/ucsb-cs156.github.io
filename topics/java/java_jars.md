@@ -7,10 +7,12 @@ description:  "Creating and using .jar files"
 indent: true
 ---
 
+# {{page.title}}
+
 A `.jar` file is a *Java Archive*.
 
 
-# Java `.jar` files vs. C/C++ linking
+## Java `.jar` files vs. C/C++ linking
 
 There is one superficial aspect in which creating a `.jar` file in Java and linking C/C++ are similar: that is,they allow us to combine the artifacts
 of separately compiled units of software (`.class` files in Java, or `.o` files in C/C++) into a single unit that is executable.
@@ -40,7 +42,7 @@ can contain 0, 1 or many classes with main() methods.
    into the classpath, and then specifying the class you want to run.  You can also use this method if the .jar has a single class 
    with a `main`, but that class is not specified in the manifest.
   
-# References
+## References
 
 * <https://docs.oracle.com/javase/tutorial/deployment/jar/index.html>
 * <https://docs.oracle.com/javase/tutorial/deployment/jar/manifestindex.html>

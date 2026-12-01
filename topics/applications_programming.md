@@ -14,7 +14,7 @@ direct observation, and conversations with recent graduates at interships and jo
 
 †_compendium_: a collection of concise but detailed information about a particular subject
 
-# Practices
+## Practices
 
 * Acceptance Criteria
 * Code Review
@@ -31,7 +31,7 @@ direct observation, and conversations with recent graduates at interships and jo
 * Standup
 * [Teamwork](/topics/teamwork) including *Team Alliances*
 
-# Concepts/Terminology
+## Concepts/Terminology
 
 * Database Migrations
 * Minimum Viable Product
@@ -41,7 +41,7 @@ direct observation, and conversations with recent graduates at interships and jo
 * Thin Slice
 * User Interface (UI) and User Experience (UX)
 
-# Git Skills
+## Git Skills
 
 * branches and pull requests
 * Amending a commit (`git commit --amend`)
@@ -56,6 +56,6 @@ direct observation, and conversations with recent graduates at interships and jo
 * A decorated graph: `git log --oneline --graph --decorate --all`
    * And a config `git config --global alias.lol 'log --oneline --graph --decorate --all'`
 
-# Unix Skills
+## Unix Skills
 * Manipulating environment variables
 * Using grep to search files

@@ -7,6 +7,8 @@ description:  "The variable like things in Ant files (but they aren't really var
 indent: true
 ---
 
+# {{page.title}}
+
 * Apache Ant Manual page for Properties: <https://ant.apache.org/manual/properties.html>
 
 In an Ant `build.xml` file, you'll often see lines such as these:
@@ -37,7 +39,7 @@ only have to change it in once place.
 
 You can think of the `${}` syntax as a dereference operation.
 
-# A common idiom: `<property name="src" location="src"/>`, etc.
+## A common idiom: `<property name="src" location="src"/>`, etc.
 
 A common idiom, which looks a bit odd at first, is this one:
 
@@ -80,7 +82,7 @@ you can define the property accordingly:
 Note that in this case, the second attribute of the XML element is `location` rather than `value`.   This indicates that the property
 refers to a file or directory.  
 
-# Properties are immutable
+## Properties are immutable
 
 Something that can be confusing is that if you set a property in a build.xml file, and than later set it to something else, the second
 property setting is *simply ignored*.

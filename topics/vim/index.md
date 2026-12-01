@@ -6,7 +6,9 @@ description:  "a widely used text editor among Unix users"
 has_children: true
 ---
 
-# What is vim?
+# {{page.title}}
+
+## What is vim?
 
 Historically, there are two widely used text editors among Unix users: `vi` and `emacs`.  
 
@@ -19,7 +21,7 @@ Historically, there are two widely used text editors among Unix users: `vi` and 
 If you want to learn about emacs instead of vim, visit the [Emacs Page](/topics/emacs/) on this website.
 Since this page is about vim, we won't mention emacs further.   
 
-# Why learn vim?
+## Why learn vim?
 
 Many computing professionals consider at least basic knowledge of `vim` to be a necessary "survival skill" when
 dealing with computing systems:
@@ -29,20 +31,20 @@ dealing with computing systems:
 
 When you are dealing with debugging a problem on a backend system in a real world scenario, that system may or may not have your "favorite editor" installed on it.  But it probably *will* have `vim`.
 
-# The six most important things to know how to do in `vim`
+## The six most important things to know how to do in `vim`
 
 
-# Quick Reference Guides 
+## Quick Reference Guides 
 
 * Vim wiki http://vim.wikia.com/wiki/Category:Getting_started
 * Vim tutorial http://vim.wikia.com/wiki/Tutorial
 
-# How To
+## How To
 
 * Line-numbers on the side: `:set nu`  
     * To make this persist between invocations of vim, see [Vim: Customization](/topics/vim_customization/)
 
-# What do  `:w`, `:wq`, and `:wq!` mean?
+## What do  `:w`, `:wq`, and `:wq!` mean?
 
 * `:w` means "write".  Hit "Escape" and type in the character sequence to write your edits.
 * `:wq` means "write and quit".  Hit "Escape" and type in the character sequence to write and quit from the Vim environment.
@@ -54,7 +56,7 @@ And a bonus:
 
 
 
-# Finding and Replacing
+## Finding and Replacing
 
 * To go to a specific line number: `:[LINE_NUMBER]`
     * For instance, if I was trying to go to line 181 in a file, I would enter `:181`

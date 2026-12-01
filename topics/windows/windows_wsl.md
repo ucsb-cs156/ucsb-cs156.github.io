@@ -15,6 +15,8 @@ nvm_lts_node: v22.22.2
 nvm_lts_npm: v10.9.7
 ---
 
+# {{page.title}}
+
 For advanced users who are looking to have a full Linux command-line interface on their Windows machine (which may be helpful for CMPSC 156 work), we recommend using Windows Subsystem for Linux (WSL). WSL is a tool that basically creates a separate Linux environment alongside your Windows environment, with access to your local filesystem. This will allow you to access package managers (such as `apt-get` for Ubuntu/Debian) and the full suite of UNIX commands.
 
 Note that the reference platform for the course remains "CSIL"; we cannot commit to being "tech support" for every conceivable platform. On your own machine, you *are* your own tech support. But we'll help as best we can, given the time constraints we are under.
@@ -27,7 +29,7 @@ The first step is ensuring that you have a compatible machine. You will need:
    * Windows 10, build 16215 or later (but we recommend 18917 or later to use new [WSL 2 features](https://devblogs.microsoft.com/commandline/announcing-wsl-2/) and the new [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701)).
 * Administrator privileges on your machine
 
-## Install WSL
+### Install WSL
 
 On Windows 11 machines and Windows 10 machines with build 19041 or higher, installing WSL is very simple:
 
@@ -45,7 +47,7 @@ If your machine doesn't meet the criteria to use the one-line install command, y
 
 The better / safer solution is to update your Windows 10 machine to a more recent build, so we recommend doing that and using the one-line install command instead.
 
-## (Recommended) Install Windows Terminal
+### (Recommended) Install Windows Terminal
 
 For users who want a nicer looking terminal, complete with tabs, full Unicode support (for emojis!), custom colors / fonts, and more customization features, you can optionally install the new Windows Terminal.
 
@@ -53,13 +55,13 @@ Windows Terminal is already the default terminal for Windows 11 users, so no fur
 
 For Windows 10 users, you can install Windows Terminal from the [Microsoft Store](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701).
 
-## A note about Line Endings on Windows
+### A note about Line Endings on Windows
 
 Keep in mind that WSL uses UNIX line endings (LF) while Windows uses CRLF line endings. If you check out your code natively in Windows (i.e. using Git Bash or GitHub Desktop), your checked-out code will use CRLF line endings, and therefore may cause Shell scripts (and other programs that parse based on line endings) and Git commits to act differently or fail.
 
 Since most of our work will be done in WSL, you should try to use LF line endings whenever possible.
 
-## Install / Update Git on WSL
+### Install / Update Git on WSL
 
 Ubuntu should come with `git`, but the pre-installed version is usually outdated (you can check by running `git --version`).
 
@@ -85,7 +87,7 @@ git version {{page.git_version}}
 
 You are now ready to set up your Git environment using the steps below.
 
-## Set Up Git on WSL
+### Set Up Git on WSL
 
 One thing to note is that Git on WSL does NOT operate in the same environment as native Git on Windows. This means that you will have to generate a new global config and SSH key specific to the WSL environment.
 
@@ -102,7 +104,7 @@ Next, we will need to generate new SSH keys specific to the WSL environment. For
 
 Note: While it's not entirely necessary to set up SSH keys, since you can always work remotely with repos via HTTPS, using SSH keys just makes using Git easier since you will not have to re-enter your GitHub login information whenever you want to clone a repo or push/pull.
 
-## Install Java on WSL
+### Install Java on WSL
 
 The projects in this class use **Java {{site.java_version}}**, using the recommended `{{site.jdk_distribution}}` distribution from SDKMAN.
 
@@ -146,7 +148,7 @@ OpenJDK Runtime Environment Temurin-25.0.4+...
 OpenJDK 64-Bit Server VM Temurin-25.0.4+...
 ```
 
-## Install Maven on WSL
+### Install Maven on WSL
 
 The projects in this class use Maven 3.9.16, which is necessary for Java 25.0.4.
 
@@ -209,7 +211,7 @@ OS name: "linux", version: "5.4.0-72-generic", arch: "amd64", family: "unix"
 
 Make sure that the version of Java matches the one that you specified with `sdk use java {{site.jdk_distribution}}` (that is, Java {{site.java_version}}), and not an older Java from another installation.
 
-## Install nvm and Node on WSL
+### Install nvm and Node on WSL
 
 Node versions are updated frequently, and it's often a challenge to ensure that the legacy code projects in this course track the latest version.
 
@@ -293,14 +295,14 @@ Your output should say `9.9.0` or something similar.
 
 -->
 
-## Notes on Using WSL
+### Notes on Using WSL
 When using WSL for CS156, it is recommended that you place your projects on your virtual WSL system rather than your main Windows filesystem. If you place projects on your main windows filesystem, you will experience long loading times and slow I/O. You can tell that a project is on your Windows system if when using WSL, the location starts with `/mnt/c/`. If so, you should move them onto your WSL system, like into your home directory.
 
-## WSL with VS Code
+### WSL with VS Code
 
 If you are currently a VS Code user (or are considering becoming one), you can install an extension to be able to access, edit, and track files in the WSL from VS Code. The extension is located [here](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl). The instructions to use it are located [here](https://code.visualstudio.com/docs/remote/wsl)
 
-# Seeing jacoco and pitest output on WSL
+## Seeing jacoco and pitest output on WSL
 
 On WSL, if you have the output of a jacoco or pitest report, for example in an `index.html` file in a directory such as `target/site/jacoco`,
 here is a way you can get access to that in your web browser.

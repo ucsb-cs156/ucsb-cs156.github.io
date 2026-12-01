@@ -6,7 +6,9 @@ title: "Conventions: Tags"
 description:  "Tags (only for course staff)"
 ---
 
-# This page is only for course staff
+# {{page.title}}
+
+## This page is only for course staff
 
 We are using tags/versions/releases as a way to manage the long term development of the legacy code projects.
 
@@ -15,7 +17,7 @@ Accordingly, adding tags/versions/releases should be done only by course staff.
 Students may be interested, though, to know how this works in case they want to incorporate a similar strategy into their own
 independent projects outside the scope of this course.
 
-# Convention for tags
+## Convention for tags
 
 For tags, we follow the conventions of semantic versioning, except that:
 
@@ -32,7 +34,7 @@ For tags, we follow the conventions of semantic versioning, except that:
 
   This allows us to track student work, in contradistinction to work done by course staff.
  
-# Mechanics
+## Mechanics
 
 Adding a tag:
 

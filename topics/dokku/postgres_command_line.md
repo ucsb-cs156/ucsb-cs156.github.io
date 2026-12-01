@@ -24,7 +24,7 @@ The first thing we'll tell you is how to quit out of this: the command is `\q`.
 
 But you probably want to know more.
 
-# What can you do at the postgres command line?
+## What can you do at the postgres command line?
 
 Basically two types of things:
 * backslash commands such as `\q`, `\dt`, `\l` etc.
@@ -35,11 +35,11 @@ We'll document both of these below.
 It's not our intention to make this page a full tutorial on all of the backslash commands and SQL commands, but we will show a few of the most useful ones, and then
 point you to full documentation where you can learn the rest.
 
-# Backslash Commands
+## Backslash Commands
 
 A few useful backslash commands:
 
-## `\dt` lists the tables
+### `\dt` lists the tables
 
 Example:
 ```
@@ -58,7 +58,7 @@ courses_db=# \dt
 courses_db=# 
 ```
 
-## `\d table_name` describes a table
+### `\d table_name` describes a table
 
 You can use `\d table_name` to describe a table, i.e. show the names of the columns (fields in each row).
 
@@ -91,7 +91,7 @@ courses_db=#
 ```
 
 
-# SQL commands
+## SQL commands
 
 The most basic SQL command is this one, which lists all of the data in the table named `tablename`.
 
@@ -159,11 +159,11 @@ You can also drop a table entirely with `DROP TABLE nameOfTable;`
 
 For a full treatement of SQL,see: <https://www.w3schools.com/sql/default.asp>
 
-## More backslash commands
+### More backslash commands
 
 These backslash commands are seldom needed for CS156, but we provide them here for the rare occasions on which they are needed.
 
-## `\l` lists the databases
+### `\l` lists the databases
 
 Note that typically the database that you'll be using for the app is the one called `appname_db`, e.g. `team02_db`, `team03_db`, `courses_db`, `happycows_db` etc.
 and that's typically the only database you need to concern yourself with.   When you use `dokku postgres:connect appname-db` that database is automatically
@@ -193,11 +193,11 @@ e Provider |   Access privileges
 courses_db=# 
 ```
 
-## `\c dbname` connects to a specific database
+### `\c dbname` connects to a specific database
 
 After listing the databases with `\l` you can use `\c dbname` to connect to a specfic database.
 
-## `\?` lists all available backslash commands
+### `\?` lists all available backslash commands
 
 Example:
 

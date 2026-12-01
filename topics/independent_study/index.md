@@ -6,6 +6,8 @@ description:  "CMPSC 192/196 projects related to CMPSC 156"
 has_children: True
 ---
 
+# {{page.title}}
+
 If you took CMPSC 156 and left feeling "I want more!", you may want consider asking your instructors about
 opportunities to do a CMPSC 192 or CMPSC 196 course to continue your learning.
 
@@ -13,7 +15,7 @@ In a 192/196 course, the relationship between student/professsor is typically mo
 than the student/teacher relationship you find in a traditional course.  It resembles the way that professors work with graduate students on research,
 so it is good way to explore whether research and/or graduate study may be something you want to pursue.
 
-# What is a CMPSC 192 course?
+## What is a CMPSC 192 course?
 
 Here's the catalog description
 
@@ -26,7 +28,7 @@ Students must have a minimum 3.0 GPA.
 Projects in computer science for advanced undergraduate students.
 ```
 
-# What is a CMPSC 196 course?
+## What is a CMPSC 196 course?
 
 Here's the catalog description
 
@@ -45,7 +47,7 @@ actively participate in a weekly seminar,
 and prepare at least one written report on their research.
 ```
 
-# What do you do in a 192/196
+## What do you do in a 192/196
 
 For a 192, projects may typically include:
 
@@ -77,7 +79,7 @@ choose to get involved in some of the publishable work done by Prof. Conrad rela
 There are other research questions as well related to CMPSC 156 that can be posed and investigated using artifacts from CMPSC 156 (with informed consent)&mdash; if you have
 ideas, pitch them!
 
-# Can I apply 192/196 to major field electives?
+## Can I apply 192/196 to major field electives?
 
 For CoE Computer Science majors (CMPSC) and 
 College of Creative Studies Computing Majors, the answer is "yes, but only up to four units".
@@ -94,7 +96,7 @@ to major field electives.
 For other majors, e.g. Computer Engineering (CMPEN), please consult your home department's advising staff
 (e.g. ECE for CMPEN majors) before enrolling to determine whether or not the course will satisfy degree requirements. 
 
-# How are 192 / 196 courses evaluated
+## How are 192 / 196 courses evaluated
 
 (Note that the content of this section is a personal view of Prof. Phill Conrad, and not official university policy.)
 
@@ -126,7 +128,7 @@ Before you propose (or agree to) an independent study, both parties should ask t
 extend that level of trust to one another, and proceed only if the answer is enthusiastically yes.
 
 
-# Should I choose 192 or 196?
+## Should I choose 192 or 196?
 
 For most students, 192 is the better choice; it is more flexibile in at least three ways:
 
@@ -136,7 +138,7 @@ For most students, 192 is the better choice; it is more flexibile in at least th
 
 More on each of these below, then a discussion of the limited circumstances where a 196 may be a better choice.
 
-## 192 vs 196: Is it "research"
+### 192 vs 196: Is it "research"
 
 Both courses have an implicit requirement that the student is learning something signifcant and doing work worthy of four units of 
 upper division&mdash;that's a baseline that they both share.
@@ -148,7 +150,7 @@ have a significance beyond just that the student "worked hard and learned someth
 Note that a student *may* still undertake "research-worthy" work as part of a CMPSC 192&mdash;and if that work results in a publication, very
 few people will care whether it was done as part of a 192 or 196 course.
 
-## 192 allows unit/grade tradeoffs in some circumstances.
+### 192 allows unit/grade tradeoffs in some circumstances.
 
 Consider a circumstance that is rare, but can occur, where due to circumstances beyond your control, you are unable to follow
 through on your original committment, and the *quantity* of work is signficantly lower than the expectations 
@@ -166,7 +168,7 @@ Note the scenario described here assumes work of high *quality*.  If the work is
 a reduced number of units for a higher grade that the work deserve is not really an appropriate option.  
 The standard for getting *any* credit for 192 / 196 work is always high.
 
-# 196 requires extra oral/written presentations
+## 196 requires extra oral/written presentations
 
 For 196, there is a specific requirement for a formal written report and formal oral presentations.  
 
@@ -177,7 +179,7 @@ requirement or not.
 By contrast, there's no instructor discretion for a 196; the student must produce a formal written report and
 make an oral presentation of their work.
 
-## When would 196 be the better choice?
+### When would 196 be the better choice?
 
 The only cases I have encountered where taking 196 might be preferred:
 
@@ -185,7 +187,7 @@ The only cases I have encountered where taking 196 might be preferred:
 * If the student really, really, wants "Research" on their transcript (though note that if you end up as a co-author on a publication,
   that's *far* more significant to, for example, potential grad school programs than what's on your transcript.)
 
-# How do I apply?
+## How do I apply?
 
 * Start with an email and/or Slack message to Prof. Conrad.
 * Be persistent; his email gets full, and it's easy for things to get missed
@@ -198,13 +200,13 @@ The only cases I have encountered where taking 196 might be preferred:
 * You must add yourself to the course with the add code! They don't automatically add you.
 * Make sure the course shows up on GOLD
 
-# Once I'm registered, then what?
+## Once I'm registered, then what?
 
 * Contact the instructor to set up a schedule of work.
 * Check in at least once a week&mdash;probably *more often*, but *at least* once at week to report progress, and ask for feedback, and new goals.
   
 
-# End of Quarter Report
+## End of Quarter Report
 
 Here is an outline for an end-of-quarter report in five sections. 
 

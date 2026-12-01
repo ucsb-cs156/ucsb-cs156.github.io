@@ -23,7 +23,7 @@ The parts of the user story answer the questions **who**, **what**, and **why**:
 
 * As a (who?) I can (what?) so that (why?)
 
-# Helpful Links
+## Helpful Links
 
 * [An overview from Mountain Goat Software's Agile Guide](https://www.mountaingoatsoftware.com/agile/user-stories)
     Also read these four pages to which it links:
@@ -35,11 +35,11 @@ The parts of the user story answer the questions **who**, **what**, and **why**:
 * Informal to Formal user stories: <http://www.agilemodeling.com/artifacts/userStory.htm>
 * Various alternatives for the "As-a foo I can bar so that fum" format: <https://en.wikipedia.org/wiki/User_story#Format>
 
-# Videos
+## Videos
 
 * [Introduction to User Stories (52 minute video)](https://www.mountaingoatsoftware.com/presentations/introduction-to-user-stories)
 
-# Advanced Topics, once you have the basic idea:
+## Advanced Topics, once you have the basic idea:
 
 * The three C's: [card, conversation, confirmation](https://www.agilealliance.org/glossary/three-cs/)
 * Levels of competence with user stories: <http://guide.agilealliance.org/guide/user-stories.html>

@@ -7,6 +7,8 @@ description:  "step-by-step instructions"
 indent: true
 ---
 
+# {{page.title}}
+
 Github offers convenient
 free web hosting via a service called "github pages" for sites that are
 
@@ -27,7 +29,7 @@ publish to github pages from a private repo.
 So, our solution will be to create a separate public repo,
 side-by-side with our private one.  Here's how to do it:
 
-# Step 1: Set up public repo
+## Step 1: Set up public repo
 
 Set up a public repo with a name that is similar to, but different from the private repo.  You might simply
 add `javadoc` into the name.  For example, if our private repo is `lab00_jgaucho`, we'll create a
@@ -37,7 +39,7 @@ The repo doesn't need a `.gitignore`, but do give it a `README.md` to make it ea
 
 <div style="clear:both;">&nbsp;</div>
 
-# Step 2: Make master branch your Github pages source
+## Step 2: Make master branch your Github pages source
 
 <div style="clear:both;" />
 <div markdown="1" style="float:right; width:780px;" >
@@ -56,7 +58,7 @@ This involves changing some settings in your repo.
 
 (d) Click "Save" and the page should reload. 
 
-# Step 3: Test it out with some web content.
+## Step 3: Test it out with some web content.
 
 To see if it is working, we can put a small test file, `hello.html` in the public repo on the master
 branch.
@@ -100,7 +102,7 @@ set up our ant build.xml file to copy content into that repo.
 
 <div style="clear:both;" />
 
-# Step 4: Clone the public repo as a *sibling* of the private repo
+## Step 4: Clone the public repo as a *sibling* of the private repo
 
 To simplify the steps of publishing, we'll put the two repos
 *side-by-side* in the same parent directory.  This *side-by-side* part
@@ -135,7 +137,7 @@ nothing to commit, working directory clean
 ```
 
 
-# Step 5: Modify `javadoc` target in private repo 
+## Step 5: Modify `javadoc` target in private repo 
 
 In this step, we add a `property` definiton to your `build.xml` that
 defines a property called `javadoc_dest`.

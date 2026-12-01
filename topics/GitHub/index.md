@@ -6,6 +6,8 @@ description:  "version control, source code configuration and project collaborat
 has_children: true
 ---
 
+# {{page.title}}
+
 See also: [Git](Git)
 
 The software package known as *git* is an open source version control system.  
@@ -16,7 +18,7 @@ The commerical company *github* provides web-based software and cloud-based host
 * [github.com](https://github.com) is the main site for github services
 
 
-# Quick Tips
+## Quick Tips
 
 * [Github Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf)
 

@@ -7,3 +7,5 @@ category_prefix: "Design Patterns: "
 has_children: true
 ---
 
+# {{page.title}}
+

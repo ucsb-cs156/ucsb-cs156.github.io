@@ -8,6 +8,8 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
+# {{page.title}}
+
 If you are trying to do a `@PostMapping` in your Spring Boot application and you are getting
 the error
 
@@ -25,7 +27,7 @@ The solution is to include that magic line in your form.
 
 The reason has to do with preventing cross site request forgery.
 
-# The explanation
+## The explanation
 
 Suppose I was running a virtual online bank, and it had the following endpoint:
 
@@ -43,7 +45,7 @@ You'd think so, but consider the scenario where you encounter the following link
 
 If you hover the above link, you'll notice that it actually navigates you to the malicious endpoint previously discussed. This method of attack is known in security as **Cross Site Scripting** (XSS).
 
-### This seems bad. How do we deal with it?
+#### This seems bad. How do we deal with it?
 
 With CSRF tokens! Imagine now that along with `amount`, `from`, and `to` variables, the `/transfer` endpoint also required a `token` value that would be generated randomly and unpredictably on the bank's server when the client navigates to the bank's website. 
 

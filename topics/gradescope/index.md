@@ -7,6 +7,8 @@ category_prefix	: "Gradescope: "
 has_children: true
 ---
 
+# {{page.title}}
+
 ## Link to Gradescope
 
 <http://gradescope.com>

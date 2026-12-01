@@ -25,11 +25,11 @@ In the Java programming language there is a class [`Socket`](https://docs.oracle
 that depending on the context, may correspond to either of these meanings, but it is close to the second sense of the word
 socket.
 
-# Some Socket Code Examples from Chapter 15 of HFJ
+## Some Socket Code Examples from Chapter 15 of HFJ
 
 * <https://github.com/UCSB-CS56-pconrad/hfj-chap15>
 
-# BindException
+## BindException
 
 A question that sometimes gets asked on Homework and/or Exams is this one:
 

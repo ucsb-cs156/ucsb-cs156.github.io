@@ -18,7 +18,7 @@ You may even find that GitHub is showing that your branch cannot be merged becua
 
 In that case *rebasing on main* can be useful.
 
-# What does it mean to *rebase on main*
+## What does it mean to *rebase on main*
 
 The idea is this: assume that the last three commits on main before you made your feature branch were `A->B->C`
 
@@ -48,7 +48,7 @@ Keep in mind, though that this is a "rewriting of history'.  So when you do it, 
 
 Now that we understand what's going on, here's how to do it.
 
-# Doing a rebase on main
+## Doing a rebase on main
 
 Doing a rebase on main is only possible if you are on a branch other than main. We'll assume your feature branch is called `xy-my-branch`
 

@@ -6,16 +6,18 @@ description:  "Visual Studio Code, a lightweight free editor from Microsoft with
 has_children: true
 ---
 
-# How to get it
+# {{page.title}}
+
+## How to get it
 
 * On CSIL, type `code` to access the VS Code editor.
 * For your own machine, download it from here: <https://code.visualstudio.com/>
 
-# Customizing it
+## Customizing it
 
 You'll likely need to add some "extensions" for the programming languages that you want to use (Java, C++, etc.)
 
-# Tips and Tricks
+## Tips and Tricks
 
 * Multiline Editing: (copied [from here](https://stackoverflow.com/a/30039968))
    * On Windows, you hold Ctrl+Alt while pressing the up ↑ or down ↓ arrow keys to add cursors. 
@@ -36,7 +38,7 @@ You'll likely need to add some "extensions" for the programming languages that y
   * On Windows and Linux: Shift + Alt + O (the letter O, not zero)
   * On Mac: Shift + Option + O (the letter O, not zero).
    
-# Settings for Java Formatting
+## Settings for Java Formatting
 
 If you want to use the "fluent" format for code such as:
 
@@ -64,7 +66,7 @@ If you want to use the "fluent" format for code such as:
 
 then check out this post: <https://github.com/redhat-developer/vscode-java/issues/1126>
 
-# Mac OS Specific
+## Mac OS Specific
 
 On MacOS, if you want to be able to type `code .` at the Terminal command line
 to open vscode in the current directory, here's what you need to do:
@@ -73,7 +75,7 @@ to open vscode in the current directory, here's what you need to do:
 * You will need to open a new Terminal window to see that take effect.
 * Source: <https://code.visualstudio.com/docs/setup/mac>
 
-# Windows Specific
+## Windows Specific
 
 On Windows, if you are using the "Git Bash Shell", and you want to be able to use VSCode by typing `code .` 
 a the shell prompt, there are several approaches to getting that to work.

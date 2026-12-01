@@ -7,6 +7,8 @@ description:  "Making your pom.xml do different things on localhost vs heroku, f
 indent: true
 ---
 
+# {{page.title}}
+
 Sometimes you want your pom.xml to do different things on `localhost` vs. when running on heroku.
 
 Maven profiles, along with the Spring Boot `*.properties` files are one way to acheive this.
@@ -81,7 +83,7 @@ Additionally, Maven profiles differ from Spring profiles in that Maven profiles 
     </profiles>
 ```    
 
-# How can I tell which profile(s) is/are active?
+## How can I tell which profile(s) is/are active?
 
 This command tells you which profile(s) are active:
 
@@ -90,7 +92,7 @@ mvn help:active-profiles
 ```
 
 
-# More on Profiles
+## More on Profiles
 
 Maven profiles have limitations: As the jar is usually packaged and run separately at runtime, the profile will behave however it is configured at packaging/build time rather than runtime, when the jar is already fully built. 
 

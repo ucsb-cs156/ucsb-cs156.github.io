@@ -13,7 +13,7 @@ code_branch: ex09
 
 {% include student_tutorial_header.html %}
 
-# Overview
+## Overview
 
 In this example we show how to use the 
 code coverage and mutation testing reports
@@ -32,7 +32,7 @@ tests, and other times, it's important not to waste time
 getting test coverage for code where it isn't really
 adding any value.
 
-# Starting where we left off
+## Starting where we left off
 
 Let's start by running the mutation
 testing report on the code in branch `ex08`

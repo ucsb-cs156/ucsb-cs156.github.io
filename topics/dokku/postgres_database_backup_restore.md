@@ -6,7 +6,9 @@ title: "Dokku: Postgres Database: Backup/Restore"
 description:  "How to deploy a postgres database"
 ---
 
-# Backup/Restore
+# {{page.title}}
+
+## Backup/Restore
 
 In development and qa instances of an application, the data in the database is only for testing, so it's
 not a big deal if it gets corrupted or lost.  
@@ -20,7 +22,7 @@ that you know how to restore the data from one of these backups; otherwise, back
 than useless; without a proper restore protocol that's been documented and tested, backups give the illusion
 of safety without providing any actual benefit in a data loss scenario.
 
-# Tools for accessing data on dokku
+## Tools for accessing data on dokku
 
 As you may already know, you can access the postgres command line for a database service (e.g. `happycows-db` by typing <code>dokku postgres:connect <i>service-name</i></code> (using `\q` to quit):
 
@@ -93,7 +95,7 @@ SELECT pg_catalog.set_config('search_path', '', false);
 ...
 ``` 
 
-# When making backups, note the SHA of the commit the production app is running at the time you make the backup
+## When making backups, note the SHA of the commit the production app is running at the time you make the backup
 
 When making a backup, it's a good idea to store the sha of the commit that the app is running at the time the backup was made; you'll need this information later if you want to restore the application to the state it was in when the backup was made.
 
@@ -123,9 +125,9 @@ Note that while it is helpful to know that the branch that was deployed was `mai
 
 The value marked` Git last updated at:`, which in this case is `1696979162` is a date/time stamp; you can use a tool such as <https://www.epochconverter.com/> to convert this to a human readable date/time.  In this case, `1696979162` corresponds to `Tuesday, October 10, 2023 4:06:02 PM GMT-07:00 DST`.   This can be helpful information as well.
 
-# How do you restore the data?
+## How do you restore the data?
 
-## Practice Run
+### Practice Run
 
 If you are restoring data to a production application, it's a good idea to practice first on a separate qa instance.
 
@@ -212,7 +214,7 @@ To check the database at the `dokku postgres:connect ...` prompt:
 
 If everything looks as it should, and the qa version of the app works properly, you are ready to try this with the production app.
 
-## Production app
+### Production app
 
 Assuming you were successful with the practice run above:
 

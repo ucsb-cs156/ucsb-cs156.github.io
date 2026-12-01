@@ -6,6 +6,8 @@ title: "Graphql: GitHub Explorer"
 description:  "An interactive web based interface for exploring the GitHub Graphql API"
 ---
 
+# {{page.title}}
+
 
 The GitHub Graphql Explorer can be found at this web page:
 
@@ -34,7 +36,7 @@ It is important to note that you need to copy the JSON after the word `variables
 <img width="444" alt="screenshot showing copying the variables part into a separate pane" src="https://user-images.githubusercontent.com/1119017/202026249-80798f98-9dc8-4ed6-b780-14602e50830d.png">
 
 
-# Queries
+## Queries
 
 
 This query will get information about the viewer, and about a single repo:

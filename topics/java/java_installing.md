@@ -7,7 +7,9 @@ description:  "Installing Java 11"
 indent: true
 ---
 
-# Java 11 on Ubuntu
+# {{page.title}}
+
+## Java 11 on Ubuntu
 
 (Also: Ubuntu Linux Shell on  Chromebooks)
 

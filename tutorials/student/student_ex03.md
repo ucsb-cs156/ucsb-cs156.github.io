@@ -14,7 +14,7 @@ code_branch: ex03
 {% include student_tutorial_header.html %}
 
 
-# Overview
+## Overview
 
 In this example we introduce the use of Maven for compiling.
 
@@ -27,7 +27,7 @@ If you have already cloned this repo and are at the command line, you can switch
 * <tt>git checkout {{page.code_branch}}</tt>
 
 
-# Converting to Maven
+## Converting to Maven
 
 While it's good to know how to work with plain old Java code using `java` and `javac`, once
  you get beyond relatively small projects, you need more powerful tools.
@@ -46,7 +46,7 @@ repo to using Maven.
 
 We are also not yet introducing *packages*, that too will be done in a later tutorial.
 
-# What do you need to convert to Maven?
+## What do you need to convert to Maven?
 
 To convert a regular Java project to a Maven project, you really only need to do three things:
 
@@ -54,7 +54,7 @@ To convert a regular Java project to a Maven project, you really only need to do
 * Put the code into that directory structure
 * Create a `pom.xml` for the project.
 
-# The directory structure
+## The directory structure
 
 The directory structure needed by Maven is shown here:
 
@@ -193,7 +193,7 @@ s2 = [name: Chris, perm: 1234567]
 pconrad@Phillips-MacBook-Pro student-tutorial % 
 ```
 
-# If we want to pass a first and last name
+## If we want to pass a first and last name
 
 To run with a student name that has a space in it such as `Mary Ann` or a full name like `Chris Gaucho`, we can use `""` on the 
 command line, as shown below.   As you can see, if you don't,

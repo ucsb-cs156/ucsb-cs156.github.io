@@ -8,6 +8,8 @@ category_prefix	: "MongoDB: "
 indent: true
 ---
 
+# {{page.title}}
+
 This article will show the process of setting up a MongoDB Database on MongoDB.com, which holds MongoDB Collections.
 
 {% include mongodb.com_warning.md %}

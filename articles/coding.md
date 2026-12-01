@@ -7,7 +7,7 @@ description:  "Articles about coding"
 
 # {{page.title}}
 
-<b>{{page.description}}</b>
+## {{page.description}}
 
 
 * George V. Neville-Neil. 2025. Analyzing Krazy Kode. Commun. ACM 68, 6 (June 2025), 26–27. <https://doi.org/10.1145/3726485>

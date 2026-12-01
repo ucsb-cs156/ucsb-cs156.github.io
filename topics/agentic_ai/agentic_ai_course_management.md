@@ -6,7 +6,7 @@ title: "Agentic AI: Course Management"
 description:  "Agentic AI prompts for the staff"
 ---
 
-# {{page.topic}} - {{page.description}}
+# {{page.title}} - {{page.description}}
 
 On this page, we list some prompts that the staff have found useful for managing the course.
 

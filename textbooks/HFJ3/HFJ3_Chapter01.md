@@ -9,6 +9,8 @@ description: "Breaking The Surface"
 layout: default
 ---
 
+# {{page.title}}
+
 The big picture
 ---------------
 

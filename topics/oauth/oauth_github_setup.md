@@ -8,6 +8,8 @@ category_prefix: "OAuth: "
 indent: true
 ---
 
+# {{page.title}}
+
 To configure an OAuth App for Github:
 
 First note that you need to set up a "Github App", not an "OAuth App".  The difference is subtle, but important.

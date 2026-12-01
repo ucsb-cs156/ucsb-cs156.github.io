@@ -16,7 +16,7 @@ LLMs are particularly well-suited for small focused tasks such as generating a d
 Here's an example from `proj-frontiers`.
 
 
-# Gemini Interaction for Spring Boot Database Migration
+## Gemini Interaction for Spring Boot Database Migration
 
 This document chronicles an interaction with Gemini to generate a database migration file for a Spring Boot project. The goal was to document how to use an AI assistant to produce appropriate database migration files based on changes to a Java entity class.
 
@@ -131,7 +131,7 @@ public class Course {
 Please call the database migration file 002-update-course.json
 
 
-### Reply 1: Initial Migration File
+#### Reply 1: Initial Migration File
 
 To address the changes made to the `Course` entity, which involved removing the `creator` field and adding a new `instructorEmail` field, you'll need to create a database migration file that modifies the `course` table accordingly.
 
@@ -162,7 +162,7 @@ After applying this migration, you will need to manually update the data in the 
 
 -----
 
-### Prompt 2: Refining the Migration
+#### Prompt 2: Refining the Migration
 
 ```
 Is there a way to modify this database migration so that it will populate the new `instructor_email`
@@ -170,7 +170,7 @@ column with the email value from the `user` entity that the old `user_id` referr
 ```
 
 
-### Reply 2: Migration with Data Population
+#### Reply 2: Migration with Data Population
 
 Yes, you can modify the database migration to automatically populate the new `instructor_email` column with the email from the `user` table. This involves two separate steps in your migration: first, adding the new `instructor_email` column, and second, updating that new column with the data from the `user` table based on the old `user_id` foreign key.
 
@@ -213,14 +213,14 @@ Here's the modified JSON for the database migration file, **002-update-course.js
 
 -----
 
-### How the Migration Works
+#### How the Migration Works
 
 1.  **Add `instructor_email` column**: The first step uses `addColumn` to create the new `instructor_email` column in the `course` table. This column is initially empty.
 2.  **Populate `instructor_email`**: The `sql` block then runs a raw SQL `UPDATE` statement. This statement joins the `course` table with the `user` table on the `user_id` foreign key and populates the new `instructor_email` column with the corresponding `email` value from the `user` table.
 3.  **Drop `user_id` column**: The final step uses `dropColumn` to remove the old `user_id` foreign key column, as it's no longer needed after the data has been migrated.
 
 
-## Prompt to get a Gemini Session in Markdown
+### Prompt to get a Gemini Session in Markdown
 
 I used the following prompt to get all of this in a format suitable for 
 inclusion on this page:

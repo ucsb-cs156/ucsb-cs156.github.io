@@ -7,6 +7,8 @@ category_prefix: "Spring React: "
 has_children: true
 ---
 
+# {{page.title}}
+
 The basic framework for web applications in CMPSC 156 from F20 forward is a particular way of combining:
 * A Spring Boot backend
 * A React frontend

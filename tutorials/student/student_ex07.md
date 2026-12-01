@@ -13,12 +13,12 @@ code_branch: ex07
 
 {% include student_tutorial_header.html %}
 
-# Overview
+## Overview
 
 We move our code into a package in this example.
 
 
-# Introducing Packages
+## Introducing Packages
 
 Real world Java code typically involves code from many authors, including
 third-party Java code; code written by others that you use in your project.

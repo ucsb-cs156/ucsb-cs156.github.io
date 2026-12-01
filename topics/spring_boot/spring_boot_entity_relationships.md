@@ -6,6 +6,8 @@ title: "Spring Boot: Entity Relationships"
 description:  "One to One, One to Many, Many to One, Many to Many, and Hibernate"
 ---
 
+# {{page.title}}
+
 ## Getting Started
 
 In Spring Boot, Entities can have relationships to one another.

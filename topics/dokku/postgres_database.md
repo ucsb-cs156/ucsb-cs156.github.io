@@ -34,7 +34,7 @@ You should see a config variable called `DATABASE_URL` that has the credentials 
 
 Note that we **do not put the `DATABASE_*` values in `.env`** since that file is used for `localhost`, and we do not typically use postgres when running on localhost (we use H2, an database embedded in the Spring Boot server instead).
 
-# Postgres command line
+## Postgres command line
 
 From the dokku server, you can access the postgres command line where you can:
 * List the database tables (relations)
@@ -54,7 +54,7 @@ At this command:
 A cheatsheet of other `psql` commands can be found here:  <https://www.geeksforgeeks.org/postgresql-psql-commands/>
 
 
-# Resetting the Database
+## Resetting the Database
 
 During development, sometimes you may find that the database tables get corrupted, and this leads to SQL errors, even when your code is correct.
 
@@ -66,7 +66,7 @@ There are two ways to reset the database:
 
 More details on each way below
 
-## Dropping a Single Table
+### Dropping a Single Table
 
 To drop a single table:
 
@@ -80,7 +80,7 @@ To drop a single table:
 5. Use `\q` to quit the postgres command line
 6. Restart the application with: `dokku ps:restart app-name`
 
-## Dropping all tables
+### Dropping all tables
 
 To drop all tables without having to reconfigure postgres:
 
@@ -97,7 +97,7 @@ To drop all tables without having to reconfigure postgres:
 4. Use `\dt to double check that there are no tables (relations) in the database.
 5. Then, restart your app with `dokku ps:rebuild appname`
 
-## Resetting the entire database
+### Resetting the entire database
 
 This is the heavyweight approach.  It best to use this only as a last resort, since it's time consuming.
 

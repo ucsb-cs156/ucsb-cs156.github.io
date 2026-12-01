@@ -8,11 +8,13 @@ category_prefix: "Testing: "
 indent: true
 ---
 
-# Test Coverage (aka Code Coverage)
+# {{page.title}}
+
+## Test Coverage (aka Code Coverage)
 
 It's helpful to be able to measure how much of our code is covered by tests.  This metric is known as "test coverage" or "code coverage".
 
-# Line Versus Branch Coverage
+## Line Versus Branch Coverage
 
 Two common metrics are
 
@@ -35,7 +37,7 @@ Suppose we have a test that covers the case where `x<10` evaluates to true.   Th
 do not necessarily have 100% branch coverage unless we ALSO have a test that covers the case when `x<10` evaluates to false.   That means
 that there is a branch into calling `foo(color)` when `color` still has the value "blue", and that branch is untested.
 
-# Tools for measuring test coverage
+## Tools for measuring test coverage
 
 One such tool is `Jacoco` (http://www.jacoco.org/jacoco/index.html)
 

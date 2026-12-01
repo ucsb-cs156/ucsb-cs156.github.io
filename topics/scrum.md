@@ -9,7 +9,7 @@ description:  "A Software Development Methodology"
 
 The ["Scrum Guide"](http://www.scrumguides.org/scrum-guide.html) at <http://www.scrumguides.org> is a good resource to understand Scrum.
 
-# What is Scrum?
+## What is Scrum?
 
 Their definition of Scrum from the ["Scrum Guide"](http://www.scrumguides.org/scrum-guide.html) is:
 
@@ -21,13 +21,13 @@ And they add that Scrum is:
 * Simple to understand
 * Difficult to master
 
-# Scrum Roles
+## Scrum Roles
 
 * Scrum Team
 * Product Owner
 * Scrum Master
 
-# Scrum Meetings ("Ceremonies")
+## Scrum Meetings ("Ceremonies")
 
 * Scrum ("standup")
 * Sprint Review

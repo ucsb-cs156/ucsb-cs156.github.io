@@ -6,6 +6,8 @@ description:  "version control, source code configuration and project collaborat
 has_children: true
 ---
 
+# {{page.title}}
+
 The software package known as *git* is an open source version control system.  
 
 A *git repository* is a collection of files (a directory tree) for a software project, along with the entire version history of those files over time.
@@ -19,13 +21,13 @@ The article [git: overview](/topics/git_overview/) explains more.  In addition t
 See also: [GitHub](GitHub)
 
 
-# Windows
+## Windows
 
 If you find that when you type `git status` you see every single file is modified, it might be because of line endings.
 
 Type `git config --global core.autocrlf true` to fix it
 
-# Resources
+## Resources
 
 * [YouTube Video: Introduction to Git with Scott Chacon of GitHub](https://www.youtube.com/watch?reload=9&v=ZDR433b0HJY)
 

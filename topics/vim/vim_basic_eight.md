@@ -7,6 +7,8 @@ description:  "eight things you need to know how to do for your survival"
 indent: true
 ---
 
+# {{page.title}}
+
 Here are eight things you should know how to do in `vim` to be able to "survive" with `vim` as your text editor if you 
 absolutely have to.
 
@@ -21,18 +23,18 @@ absolutely have to.
 
 Each of these is explained below.    But first, step "0" is to learn three basic vim concepts: escape, modes, and the `vim` command line.
 
-# 0. Escape, modes, and the `vim` command line
+## 0. Escape, modes, and the `vim` command line
 
 You gotta learn these three things first.
 
-## a. The "esc" key ("escape")
+### a. The "esc" key ("escape")
 
 The "escape" key, sometimes labelled "esc" is at the upper left hand corner of your keyboard.  You are gonna need that a lot.
 Find it now.  Ok, good.
 
 Bonus tip: "CTRL-&#91;" can be used instead of the escape key if that's more comfortable for your fingers.
 
-## b. "insert mode" vs. "command mode"
+### b. "insert mode" vs. "command mode"
 
 `vim` is always in one of two modes:
 
@@ -50,7 +52,7 @@ Here's the basic way of moving between the modes:
 
 There are a few others ways to move between the modes, but that's enough for "survival vim".
 
-## c. The command line (`:`)
+### c. The command line (`:`)
 
 There are some things you do in `vim` at the command line.  
 
@@ -63,16 +65,16 @@ either:
 * (a) typing in a command and hitting enter
 * (b) just hitting enter without typing in a command (which does nothing.)
 
-# The basic eight
+## The basic eight
 
-## 1. quit without saving: `:q!`
+### 1. quit without saving: `:q!`
 
 To quit *without saving* in vim:
 * Type the "escape" key to make sure you are in "edit mode"
 * Type `:` to put yourself at commmand line (cursor jumps to bottom of screen)
 * Type `q!` and hit enter.   The `q` means "quit" and the `!` means "don't ask me about unsaved changes, just do it."
 
-# 2. enter code
+## 2. enter code
 
 To enter code:
 
@@ -85,7 +87,7 @@ Bonus tip:
 * The "old school" way of moving around in vim command mode is to use the letters `h`, `j`, `k`, and `l`.
 * `h`, `j`, `k`, and `l` are the equivalent of ←, ↓, ↑, →, respectively.
 
-# 3. save and quit
+## 3. save and quit
 
 To save changes and quit:
 
@@ -94,7 +96,7 @@ To quit *with saving* changes in vim:
 * Type `:` to put yourself at the commmand line (cursor jumps to bottom of screen)
 * Type `wq` and hit enter.   The `w` means "write" (as in "write to disk", i.e. "save")  and `q` means "quit".
 
-# 4. copy/paste or cut/paste
+## 4. copy/paste or cut/paste
 
 From [this Stack Overflow answer](https://stackoverflow.com/questions/13447066/vi-editor-copy-a-block-not-usual-action)
 
@@ -106,7 +108,7 @@ From [this Stack Overflow answer](https://stackoverflow.com/questions/13447066/v
 * Move to where you would like to paste.
 * Press `P` to paste before the cursor, or `p` to paste after.
 
-# 5. search/replace 
+## 5. search/replace 
 
 To repeatedly search for a string:
 
@@ -152,7 +154,7 @@ To search/replace foo to bar one occurance at a time:
 
 
 
-# 6. show line numbers
+## 6. show line numbers
 
 (From [this article](https://kb.iu.edu/d/afcx))
 
@@ -165,7 +167,7 @@ To search/replace foo to bar one occurance at a time:
    ```
 * A column of sequential line numbers will then appear at the left side of the screen. Each line number references the text located directly to the right.
 
-## 7. goto a line number
+### 7. goto a line number
 
 (From [this article](https://kb.iu.edu/d/adxw))
 
@@ -179,7 +181,7 @@ Bonus tips:
 * Use `:1` to get to top of a file
 * Use `:$` to get to the bottom of a file (`$` in place of a line number means "the last line in the file")
 
-# 8. save as
+## 8. save as
 
 * Press the Esc key if you are currently in insert or append mode.
 * Press : (the colon). The cursor should reappear at the lower left corner of the screen next to a : prompt.
@@ -189,15 +191,15 @@ Bonus tip:
 
 * The name given can be a full path, e.g.  `:w ~/cs16/lab04/foo.cpp`
 
-# Even more bonus tips
+## Even more bonus tips
 
 For now these are not part of the basic eight, though we might add them in future quarters.   They arguably should have made the list.
 
-## Undo is the `u` key 
+### Undo is the `u` key 
 
 When you are in "Command Mode", the `u` keystroke will undo.  Type it multiple times to do multiple levels of undo.
 
-### CTRL-Z does NOT undo
+#### CTRL-Z does NOT undo
 
 Note that if you are used to typing `CTRL-Z` **this does not work in vim**.  Instead, it will "put vim to sleep" and put you back at the Unix command line.  To bring it back to life, use `fg` at the command line.
 

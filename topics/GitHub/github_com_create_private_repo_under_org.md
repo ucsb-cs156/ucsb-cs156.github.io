@@ -7,13 +7,15 @@ description:  "for closed source class assignments"
 indent: true
 ---
 
+# {{page.title}}
+
 We use github.com organizations such as <https://github.com/UCSB-CS56-M16> and <https://github.com/UCSB-CS56-F16> to set up a space
 on github.com where every repo that you create can automatically be seen by your instructors and TAs without you having to add them manually as collaborators.
 
 To create a private repo for a Java assignment on github.com, follow this procedure.
 
 
-# Choosing a name
+## Choosing a name
 
 * Unless you are told otherwise, the naming convention is `labxx-githubusername`
 * For example, `lab00-jgaucho`
@@ -24,7 +26,7 @@ If you don't use the right letters, punctuation, capitalization, etc. it makes y
 may therefore decide to make your life difficult by giving you a lower grade for "not following directions". 
 They will have my full support.                         
 
-# Filling in the rest
+## Filling in the rest
 
 -   Under description, you may write anything you like, within reason.                           
     -   For example, something like "lab00 for Joe Schmoe" (if your name is Joe Schmoe) would be reasonable.                                                                                     

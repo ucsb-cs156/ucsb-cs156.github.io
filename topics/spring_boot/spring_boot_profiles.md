@@ -13,7 +13,7 @@ Spring Boot has a concept of `profiles`, which are different contexts in which y
 The first thing to note is that *Maven profiles* and *Spring Boot* profiles are **different concepts
 with the same name**, which can be very confusing!   Be sure, before you read on, that you aren't confusing the two!
 
-# The use case for Spring Profiles
+## The use case for Spring Profiles
 
 For example, we might define profiles for:
 
@@ -33,9 +33,9 @@ This is specifically useful in a couple of cases:
 1. You have dependencies (`@Bean`, `@Service`, etc) or configuration classes that only need to be active at specific times.
 2. You have properties that you'd like to be available at particular times.
 
-# Defining which Spring Boot profile runs
+## Defining which Spring Boot profile runs
 
-## Maven
+### Maven
 
 We have the ability to define which Spring Profiles are set via a Maven property. We can use maven profiles (which differ from Spring profiles) to decide which Spring profiles are active during a given time. For example, most of our codebases as of 10/2026 use some version of the following code:
 
@@ -76,7 +76,7 @@ spring.profiles.active=@springProfiles@
 The value of `springProfiles` will be substituted for `@springProfiles` with at *packaging time*, rather than runtime.
 
 
-## Localhost
+### Localhost
 
 
 On localhost: you can can include an option on the `mvn spring-boot:run` command [as documented here](https://docs.spring.io/spring-boot/docs/2.0.1.RELEASE/maven-plugin/examples/run-profiles.html).  For example, to run with the `production` and `postgres` profiles,
@@ -86,7 +86,7 @@ you can use:
 mvn -Dspring-boot.run.profiles=production,postgres spring-boot:run
 ```
 
-## Heroku
+### Heroku
 
 For Heroku, the command that runs your application by default (unless you override it in a Procfile) (as documented [here](https://devcenter.heroku.com/articles/java-support#default-web-process-type)) is: 
 
@@ -101,7 +101,7 @@ set the active profiles to `production` and `postgres`:
 -Dspring.profiles.active=production,postgres
 ```
 
-## Dynamically adding a Spring Profile at Runtime
+### Dynamically adding a Spring Profile at Runtime
 Maven is a useful way to add spring profiles at packaging time; however, sometimes, like on Dokku, the environmental variables are not available at packaging time. As a result, Spring Boot offers a way to add profiles at runtime. 
 
 It requires two pieces: an `EnvironmentPostProcessor`, which is a Spring-Boot Provided interface that allows you to manage and change the system and Spring Boot environment, and a listing in `spring.factories`. The `spring.factories` listing points Spring Boot at the `EnvironmentPostProcessor`, allowing it to run, inspect environment variables, and change profiles at the appropriate time.

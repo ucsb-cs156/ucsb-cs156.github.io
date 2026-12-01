@@ -73,7 +73,7 @@ For advice from industry folks, see also:
 * <https://code-review.tidyverse.org/>
 * <https://google.github.io/eng-practices/review/developer/> but note that everywhere you see `CL` think `PR` instead (`CL` is Google's internal terminology and stands for "Change List", i.e. a list of the changes in the Pull Request.)
 
-## Code Review Phase
+### Code Review Phase
    
 Now you are ready for code review, so next steps:
 
@@ -87,14 +87,14 @@ Now you are ready for code review, so next steps:
     - Doing what the code reviewer asks
     - Presenting a good case why you are not going to do that (e.g. "that's a good point, but let's do that in a different issue", or "I see the situation differently; here's my point of view; let's discuss.")
    
-# Keeping PRs small and focused
+## Keeping PRs small and focused
 
 It's good to avoid PRs that have changes to many files in them; fewer than 10 files is ideal.    Especially true if the files span both front and backend.
 
 Sometimes though, it's unavoidable.  In that case, a guide to the changes, as shown in this PR description, can be really helpful to your code reviewers:
 * <https://github.com/ucsb-cs156/proj-courses/pull/9>
 
-# Linking a PR to an issue
+## Linking a PR to an issue
 
  You can link to an issue automatically with certain magic words such as `Closes #15`, `Fixes #27`.
  
@@ -103,7 +103,7 @@ Sometimes though, it's unavoidable.  In that case, a guide to the changes, as sh
 ![link-PR](https://user-images.githubusercontent.com/1119017/202532386-2108c4b7-3d01-4594-9a50-665d07556c35.gif)
  
  
-# Doing a Code Review
+## Doing a Code Review
  
 Many companies use "branch protection" rules in GitHub for their `main` branch (or `master` branch, if using the older convention).
 
@@ -116,7 +116,7 @@ Here's what that looks like.
 ![LGTM-Code-Review](https://user-images.githubusercontent.com/1119017/202532159-d2ea281f-873f-45fc-8c44-b338f3e4f244.gif)
 
 
-# What to look for in a Code Review?
+## What to look for in a Code Review?
 
 Students often ask what they should look for in a code review.  
 
@@ -129,7 +129,7 @@ In general, you are looking for any opportunities to make the code better, and/o
 
 These are just a few examples to give the idea of the kinds of things you can be looking for.
 
-# Did I mention: Keep them small?
+## Did I mention: Keep them small?
 
 I want to strongly encourage everyone on all teams to submit smaller PRs.
 
@@ -154,11 +154,11 @@ It requires dedicated concentration by one of the staff members for perhaps up t
 Plus: if there are rounds of "revise and resubmit" for your PRs after code reviews find issues, these go much faster on smaller PRs.
 Please, please, please take this to heart!
 
-# PR Descriptions
+## PR Descriptions
 
 See also: <https://ucsb-cs156.github.io/topics/GitHub/github_pull_requests.html#pr-descriptions>
 
-## PR Descriptions are an important professional skill
+### PR Descriptions are an important professional skill
 
 One of the things you have an opportunity to practice and master in this class is a super important professional skill.
 
@@ -186,7 +186,7 @@ The point is: it if takes me 5 minutes of reading to figure out what you were tr
 Whereas, if you help me by writing a very clear concise summary of what I need to know in order to review and test your code, with me having to click on another page where the issue is described, that's super helpful, again, not just to you, but to *everyone in the course*.
 
 
-## PR Descriptions need to start with non-technical language
+### PR Descriptions need to start with non-technical language
 
 Furthemore, in many organizations, PR descriptions are read by both programmers and non-programmers.
 
@@ -202,19 +202,19 @@ It's ok if you then go on to provide some technical details.   But lead with the
 
 See also: <https://code-review.tidyverse.org/author/submitting.html#sec-body>
 
-## PR Descriptions should include whatever is needed for Testing, Review
+### PR Descriptions should include whatever is needed for Testing, Review
 
 If your PR involves any kind of complex functionality or interaction between backend and frontend, it will need to be tested before it's merged.  That means:
 * creating a dev deployment, and linking to it in the PR.
 * explaing, step-by-step, how to test your change
 
-## Merge order
+### Merge order
 
 If your PR should be merged before or after another PR, please put that *right at the top*, e.g. 
 
 > Merge after PR #12, and before PR #17.
 
-## Screenshots, Storybook, Swagger, etc.
+### Screenshots, Storybook, Swagger, etc.
 
 When doing a frontend PR, you should include, where applicable (and it almost always is):
 * Active before and after links to the published storybook.  
@@ -229,7 +229,7 @@ When doing a backend PR that involves changes to backend API endpoints, especial
 * Screen shots of the swagger api endpoints affected (before and after if applicable, or just after if it's new)
 * Advice on a suggested sequence of actions to test the backend endpoints (e.g. sample values to use).
 
-# PR Titles
+## PR Titles
 
 On the left are PR titles submitted by actual CMPSC 156 students (with small details 
 changed to protect student identity).

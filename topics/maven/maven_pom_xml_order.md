@@ -8,6 +8,8 @@ category_prefix: "Maven: "
 indent: true
 ---
 
+# {{page.title}}
+
 The `pom.xml` can have many elements inside.   The order likely doesn't matter, but for organization purposes, to be sure that you don't 
 duplicate an element, it's helpful to have a *canonical order*.  Here *canonical order* just means a particular order that is agreed upon and always the same.  (If you insist on precision, a more rigorous definition can be found on the [Wikipedia article for Canonical form](https://en.wikipedia.org/wiki/Canonical_form).)
 
@@ -51,7 +53,7 @@ from separate examples into one working product.
   <!-- (28) <profiles/> -->
  ```
 
-# A minimal `pom.xml`
+## A minimal `pom.xml`
 
 A minimal `pom.xml` has one required top level element, `<project>`, and four
 required nested elements, as in this example:
@@ -70,7 +72,7 @@ We have marked the four required elements in the list below.
 This example is taken from the [Apache Guide: Introduction to the Project Object Model (POM)](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html), which you might to be a helpful reference.
 
 
-# Explanation of each section
+## Explanation of each section
 
 Having this canonical order gives us an opportunity to write documentation explaining each section of the pom.xml.   
 
@@ -81,9 +83,9 @@ To make this easier to study from, we've divided it into two sections:
 * In the second section, we list only those sections that were omitted the
   first time around.
 
-# All elements 
+## All elements 
 
-## (0) `modelVersion` (required)
+### (0) `modelVersion` (required)
 
 The `modelVersion` refers to the version of the Project Object Model.  As of Winter Quarter 2020, the current version is `4.0.0`.  So this element should always be:
 
@@ -92,7 +94,7 @@ The `modelVersion` refers to the version of the Project Object Model.  As of Win
   <modelVersion>4.0.0</modelVersion>
 ```
 
-## (1) `parent` (optional)
+### (1) `parent` (optional)
 
 If a large number of `pom.xml` project files share common elements, in
 order to promote the principle of "Don't Repeat Yourself", it is
@@ -124,7 +126,7 @@ The documentation for the Maven POM notes that just as in Java we have a concept
 
 The Super POM is documented here: <https://maven.apache.org/pom.html#The_Super_POM>.
 
-## (2) `groupId` (required)
+### (2) `groupId` (required)
 
 Together, the `groupId` and `artifactId` (item (3)) give a unique name to the project you a building.   The `groupId` provides additional scope.  For example,
 we might use `edu.ucsb.cs56.w20` as our groupId.   
@@ -142,7 +144,7 @@ Together, the `groupId`, `artifactId`, and `version` form what is called the `co
 
 For the syntax, and more info, see: <https://maven.apache.org/pom.html#Maven_Coordinates>
 
-## (3) `artifactId` (required)
+### (3) `artifactId` (required)
 
 The artifact id identifies what you are building.   For example, `lab02`
 
@@ -167,7 +169,7 @@ and special characters.
 
 For the syntax, and more info, see: <https://maven.apache.org/pom.html#Maven_Coordinates>
 
-## (4) `version` (required)
+### (4) `version` (required)
 
 The version specifies the version of the artifact you are building, for example
 version `0.1.0`.   It is customary to use [Semantic Versioning](https://ucsb-cs56.github.io/topics/semantic_versioning/) as a scheme for choosing version numbers.
@@ -179,7 +181,7 @@ version `0.1.0`.   It is customary to use [Semantic Versioning](https://ucsb-cs5
 
 For the syntax, and more info, see: <https://maven.apache.org/pom.html#Maven_Coordinates>
 
-## (5) `packaging` (optional)
+### (5) `packaging` (optional)
 
 We can specify here how the artifact is to be built.   For example, this specifies that we want to build a `jar` file:
 
@@ -194,7 +196,7 @@ In CMPSC 56, since we will nearly always be using `jar` as our packaging, we cou
 
 For the syntax, and more info, see: <https://maven.apache.org/pom.html#packaging>
 
-## (6) `name` (optional)
+### (6) `name` (optional)
 
 `name` is a place we can specify an alternative name for the project, different from the `artifactId`, that doesn't have to adhere to the restrictions that
 it be a reasonable filename for the `.jar` file.  For example, the `name` may contain spaces.
@@ -221,7 +223,7 @@ Some `pom.xml` files for CMPSC 56 have the `name` element included, but it is li
 As we update these `pom.xml` files, if the `name` element is simply a copy of the `artifactId`, it is likely a good idea to remove it.
 
 
-## (7) `description` (optional, but recommended)
+### (7) `description` (optional, but recommended)
 
 The description is a free form field that can be used for
 any additional information about the project.  It is only for documentation
@@ -240,31 +242,31 @@ inherited from the parent `pom.xml`.
 
 Therefore it is strongly encouraged to include it.
 
-## (8) `url` (Not used in CMPSC 56)
+### (8) `url` (Not used in CMPSC 56)
 
-## (9) `inceptionYear` (Not used in CMPSC 56)
+### (9) `inceptionYear` (Not used in CMPSC 56)
 
-## (10) `organization` (not used in CMPSC 56)
+### (10) `organization` (not used in CMPSC 56)
 
-## (11) `licenses` (not used in CMPSC 56)
+### (11) `licenses` (not used in CMPSC 56)
 
-## (12) `developers` (not used in CMPSC 56)
+### (12) `developers` (not used in CMPSC 56)
 
-## (13) `contributors` (not used in CMPSC 56)
+### (13) `contributors` (not used in CMPSC 56)
 
-## (14) `mailingLists` (not used in CMPSC 56)
+### (14) `mailingLists` (not used in CMPSC 56)
 
-## (15) `prerequisites` (not used in CMPSC 56)
+### (15) `prerequisites` (not used in CMPSC 56)
 
-## (16) `modules` (not used in CMPSC 56)
+### (16) `modules` (not used in CMPSC 56)
 
-## (17) `scm` (Not used in CMPSC 56)
+### (17) `scm` (Not used in CMPSC 56)
 
-## (18) `issueManagement` (Not used in CMPSC 56)
+### (18) `issueManagement` (Not used in CMPSC 56)
 
-## (19) `ciManagement` (not used in CMPSC 56)
+### (19) `ciManagement` (not used in CMPSC 56)
 
-## (20) `distributionManagement` (optional, but important)
+### (20) `distributionManagement` (optional, but important)
 
 This section is used in CMPSC 56 to specify that the website should be published to the `docs` folder. This allows us to use GitHub pages to publish our documentation.
 
@@ -283,7 +285,7 @@ This element has other uses as well, but we are unlikely to see any of those in 
 
 For the syntax, and more info, see: <https://maven.apache.org/pom.html#Distribution_Management>
 
-## (21) `properties` (optional, but important)
+### (21) `properties` (optional, but important)
 
 The properties section allows us to define variables that can be used
 in later sections of the file to factor out common values, and DRY up the
@@ -315,10 +317,10 @@ Java 11:
 
 For the syntax, and more info, see: <>
 
-## (22) `dependencyManagement` (not used in CMPSC 56)
+### (22) `dependencyManagement` (not used in CMPSC 56)
 
 
-## (23) `dependencies` (optional, but important)
+### (23) `dependencies` (optional, but important)
 
 Although this is, strictly speaking, an "optional" section of the `pom.xml`, *it is arguably the most important part*.
 
@@ -329,7 +331,7 @@ So it is worth spending some time to understand this section of the `pom.xml`.  
 For the syntax, and more info, see: <https://maven.apache.org/pom.html#Dependencies>
 
 
-## (24) `repositories` (optional)
+### (24) `repositories` (optional)
 
 The `repositorires` element is used to specify where Maven looks for dependencies.
 
@@ -357,13 +359,13 @@ The `repositories` element in the Super POM looks like this:
 
 For the syntax, and more info, see: <https://maven.apache.org/pom.html#Repositories>
 
-## (25) `pluginRepositories` (optional)
+### (25) `pluginRepositories` (optional)
 
 This optional element can be used to specify an alternate repository to look specifically for plugins.  It is possible, but unlikely, that we will use this in CMPSC 56.
 
 For the syntax, and more info, see: <https://maven.apache.org/pom.html#Plugin_Repositories>
 
-## (26) `build` (optional, but important)
+### (26) `build` (optional, but important)
 
 Although optional, this is one of the most important parts of the `pom.xml`, second only in importance to the `dependencies` section.
 
@@ -371,7 +373,7 @@ This is where we control aspects of how the project is built.
 
 For the syntax, and more info, see: <https://maven.apache.org/pom.html#Build>
 
-## (27) `reporting` (optional, but important)
+### (27) `reporting` (optional, but important)
 
 This section is used to generate the `site`, i.e. the website directory that is created under the `target` directory.  In CMPSC 56 this is used to control two important things:
 
@@ -430,7 +432,7 @@ Note that `mvn site:deploy` also requires the `distributionManagement` element (
 
 For more details on the syntax, and more info, see: <https://maven.apache.org/pom.html#Reporting>
 
-## (28) `profiles` (optional, but important)
+### (28) `profiles` (optional, but important)
 
 Profiles are used in CMPSC 56 to allow us to vary the way we build the project for different targets.
 
@@ -438,11 +440,11 @@ In CMPSC 56, we use Profiles to allow us to build the project differently when w
 
 For the syntax, and more info, see: <https://maven.apache.org/pom.html#Profiles>
 
-# Elements not used in CS56
+## Elements not used in CS56
 
 
 
-## (8) `url` (Not used in CMPSC 56)
+### (8) `url` (Not used in CMPSC 56)
 
 The [documentation for this field](https://maven.apache.org/pom.html#More_Project_Information) says:
 
@@ -450,7 +452,7 @@ The [documentation for this field](https://maven.apache.org/pom.html#More_Projec
 
 We will likely not use this field in CMPSC 56.
 
-## (9) `inceptionYear` (Not used in CMPSC 56)
+### (9) `inceptionYear` (Not used in CMPSC 56)
 
 The [documentation for this field](https://maven.apache.org/pom.html#More_Project_Information) says:
 
@@ -458,14 +460,14 @@ The [documentation for this field](https://maven.apache.org/pom.html#More_Projec
 
 We will likely not use this field in CMPSC 56.
 
-## (10) `organization` (not used in CMPSC 56)
+### (10) `organization` (not used in CMPSC 56)
 
 The [documentation for this field](https://maven.apache.org/pom.html#Organization) says:
 
 > Most projects are run by some sort of organization (business, private group, etc.). Here is where the most basic information is set.
 
 
-## (11) `licenses` (not used in CMPSC 56)
+### (11) `licenses` (not used in CMPSC 56)
 
 See section "Elements not used in CMPSC 56" below.
 
@@ -476,13 +478,13 @@ creating the repo, so there is likely no need to use this optional
 `pom.xml` element.
 Unless/until we start distributing our software via Maven Central, we will likely not use this field in CMPSC 56.
 
-## (12) `developers` (not used in CMPSC 56)
+### (12) `developers` (not used in CMPSC 56)
 
 This optional element may be used to describe who developed the project.  For the syntax and more info, see: <https://maven.apache.org/pom.html#Developers>
 
 In CMPSC 56, we are tracking this through GitHub, so there is likely no need touse this optional pom.xml element.
 
-## (13) `contributors` (not used in CMPSC 56)
+### (13) `contributors` (not used in CMPSC 56)
 
 This optional element may be used to describe, in more detail, the roles of individual contributors to the project. For the syntax and more info, see: <https://maven.apache.org/pom.html#Contributors>.
 
@@ -490,7 +492,7 @@ In CMPSC 56, we are tracking this through GitHub, so there is likely
 no need to use this optional pom.xml element.
 
 
-## (14) `mailingLists` (not used in CMPSC 56)
+### (14) `mailingLists` (not used in CMPSC 56)
 
 This optional element can be used to specify a mailing list for contributors to a project, or users of a library.
 
@@ -498,7 +500,7 @@ For the syntax, and more info, see: <https://maven.apache.org/pom.html#Mailing_L
 
 In CMPSC 56, we are not setting up mailing lists for individual projects; instead we are using Slack for team communications. So there is likely no need for this optional element.
 
-## (15) `prerequisites` (not used in CMPSC 56)
+### (15) `prerequisites` (not used in CMPSC 56)
 
 This field was used in Maven 2, but from Maven 3 going forward, the purpose of this field is replaced by a piece of software called the [Maven Enforcer Plugin's](https://maven.apache.org/enforcer/enforcer-rules/requireMavenVersion.html) `requireMavenVersion` rule.
 
@@ -507,13 +509,13 @@ Since we are using Maven 3, we will not need this field in CMPSC 56.
 
 For the syntax, and more info, see: <https://maven.apache.org/pom.html#Prerequisites>
 
-## (16) `modules` (not used in CMPSC 56)
+### (16) `modules` (not used in CMPSC 56)
 
 This element is used in a more complex strategy for decomposing `pom.xml` files called *aggregation*.  It is unlikely that we will need to go into this in CMPSC 56.
 
 For the syntax, and more info, see: <https://maven.apache.org/pom.html#Aggregation>
 
-## (17) `scm` (Not used in CMPSC 56)
+### (17) `scm` (Not used in CMPSC 56)
 
 SCM stands for "Software ConfiguratLion Mangement", and is another way to say "version Control System".
 
@@ -525,7 +527,7 @@ to use this element in CMPSC 56.
 
 https://maven.apache.org/pom.html#SCM
 
-## (18) `issueManagement` (Not used in CMPSC 56)
+### (18) `issueManagement` (Not used in CMPSC 56)
 
 According to the documentation at <https://maven.apache.org/pom.html#Issue_Management>, this optional element:
 
@@ -538,7 +540,7 @@ In CMPSC 56 we are using GitHub issues for this purpose.  There is likely no par
 
 For the syntax, and more info, see: <>
 
-## (19) `ciManagement` (not used in CMPSC 56)
+### (19) `ciManagement` (not used in CMPSC 56)
 
 This optional element allows the developer to specify what kind of [Continuous Integration](https://ucsb-cs56.github.io/topics/ci/) system such as [TravisCI](https://ucsb-cs56.github.io/topics/travis_ci/), etc. is being used for this project.
 
@@ -546,7 +548,7 @@ In an complex environment where many different projects used different CI system
 
 For the syntax and more info, see: <https://maven.apache.org/pom.html#Continuous_Integration_Management>
 
-## (22) `dependencyManagement` (Not used in CMPSC 56)
+### (22) `dependencyManagement` (Not used in CMPSC 56)
 
 This element, likely not used in CMPSC 56, refers to how dependencies are resolved when inheritance and aggregation are used.  We will likely not need to go into this level of detail.
 

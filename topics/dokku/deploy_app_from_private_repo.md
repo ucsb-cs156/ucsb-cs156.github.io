@@ -17,7 +17,7 @@ on the [Getting Started](https://ucsb-cs156.github.io/topics/dokku/getting_start
 
 
 
-# Important Note!
+## Important Note!
 
 PLEASE NOTE: this will *not work* unless the instructor has set up your private keys to be able to push to dokku.
 
@@ -25,7 +25,7 @@ For CMPSC 156, we *typically do not do this*, since we only work with web apps t
 
 Please check with the instructor before proceeding to make sure this instructions are applicable to your use case.
 
-# Deploying an app from a private repo
+## Deploying an app from a private repo
 
 
 To deploy an app from a private repo, first, create the app the same way as described above for public repos, i.e. 
@@ -50,7 +50,7 @@ instead of using `dokku git:sync app-name ...` and `dokku ps:rebuild app-name`, 
 
     <p><tt>git remote add dokku dokku@dokku-<b><i>xx</i></b>.cs.ucsb.edu:<b><i>my-app-name</i></b></tt></p> 
 
-### Deploying Private Repo: Each time you deploy
+#### Deploying Private Repo: Each time you deploy
 
 1. Make sure the branch you want to deploy is up-to-date on Github.  Typically, you'll be working on your own machine (i.e. not on CSIL), and
    you'll push from there to github:

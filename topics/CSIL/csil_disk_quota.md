@@ -7,7 +7,9 @@ description:  "How to diagnose and fix"
 indent: true
 ---
 
-# CSIL disk quota Troubleshooting
+# {{page.title}}
+
+## CSIL disk quota Troubleshooting
 
 If you are having trouble with your account you may be over quota.
 
@@ -35,7 +37,7 @@ There are two parts to being limited on CSIL. You are limited by your blocks (di
 
 If you are wondering what a disk quota or file quota is, you can scroll down to the section with the title "Why Quotas?".
 
-# Block limit problems (too many bytes)
+## Block limit problems (too many bytes)
 
 To see what is causing the problem with we can do two commands:
 
@@ -174,7 +176,7 @@ Two very important things about this step:
 
 2) Make sure that you are in your home directory or you wont delete any of your `.thunderbird` files.
 
-# Number Of Files Problems (too many files)
+## Number Of Files Problems (too many files)
 
 
 Now if you are being limited by number of files, you can run the command `countfiles` from Phill Conrad's `bin` directory as follows:
@@ -210,7 +212,7 @@ If you've taken a number of CS classes and are not bumping up against the blocks
 [goodman@booboo ~]$ tar -cvzf cs24.tar.gz cs24
 ```
 
-# Why Quotas?
+## Why Quotas?
 
 On large shared systems, it's important to make sure that users share the resource fairly.   If any user has unrestricted access to create files without limit, any user could block *all* users from the system by simply filling up the disk.  It woudl essentially be a "denial of service" attack, whether intentional or unintentional.
 

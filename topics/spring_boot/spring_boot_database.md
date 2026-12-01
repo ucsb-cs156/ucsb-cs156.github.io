@@ -8,6 +8,8 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
+# {{page.title}}
+
 To set up a new SQL database table in Spring Boot, you need to add two files:
 
 * An `@Entity` class.  Each instance of this class represents one row in the database, and the fields in this class are the columns in the database
@@ -17,7 +19,7 @@ The `@Repository` file is an interface rather than a class, because Spring Boot 
 It writes most of the code that you need, without you having to do anything other than specify any custom queries you might perform beyond the default
 ones.
 
-# The `@Entity` class
+## The `@Entity` class
 
 Here's an example of a simple `@Entity` class for type `Student` with three attributes, `perm`, `firstName`, `lastName`:
 
@@ -58,7 +60,7 @@ As you can see, if your needs are simple, it's pretty simple: just copy this tem
   private String lastName;
 ```
 
-# The `@Repository` class
+## The `@Repository` class
 
 The basic repository class is quite simple. If our `@Entity` class is `Thing`, then the `@Repository` class, at a minimum, looks like this:
 
@@ -112,7 +114,7 @@ Iterable<Thing> findByLastName(String lastName);
 
 The official documentation has a [section that explains the naming rules](https://docs.spring.io/spring-data/data-jpa/docs/current/reference/html/#jpa.query-methods).
 
-# Special Case: Records "owned" by a user; an intro to *foreign keys*
+## Special Case: Records "owned" by a user; an intro to *foreign keys*
 
 One special case is when we want to express that certain rows in a database table "belong to" a particular user.
 
@@ -227,7 +229,7 @@ For more information:
 * <https://www.baeldung.com/hibernate-one-to-many>
 * <https://www.baeldung.com/jpa-hibernate-associations>
   
-# Timestamps on Database Rows
+## Timestamps on Database Rows
 
 It is possible for Spring Data's JPA to automatically put created at and last modified time stamps on database rows as explained in [this article](https://www.baeldung.com/hibernate-creationtimestamp-updatetimestamp).
 

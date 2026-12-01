@@ -7,6 +7,8 @@ description:  "Including a jar file that isn't available as a standard Maven dep
 indent: true
 ---
 
+# {{page.title}}
+
 One of the main advantages of Maven is not having to deal with jar files directly.  
 
 If you depend on JUnit, you just add it as a dependency in your `pom.xml`,  you just add the magic words to specify
@@ -26,7 +28,7 @@ This is the best solution I've found:
 * https://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html
 
 
-# Other resources
+## Other resources
 
 * <https://devcenter.heroku.com/articles/local-maven-dependencies>
 * <http://blog.valdaris.com/post/custom-jar/>

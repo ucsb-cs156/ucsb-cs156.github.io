@@ -12,7 +12,7 @@ indent: true
 
 Jackson is one of the most commonly used Java packages for dealing with JSON.
 
-# Example Code
+## Example Code
 
 * <https://github.com/ucsb-cs56-pconrad/jackson-baeldung-demo>
    * This goes along with this tutorial: <https://www.baeldung.com/jackson-object-mapper-tutorial>
@@ -20,11 +20,11 @@ Jackson is one of the most commonly used Java packages for dealing with JSON.
 * <https://github.com/ucsb-cs56-pconrad/simple-json-jackson-demo>
 
 
-# Documentation
+## Documentation
 
 * <https://github.com/FasterXML/jackson-docs/wiki/Finding-Javadoc>
 
-# Tutorials
+## Tutorials
 
 * <https://www.journaldev.com/2324/jackson-json-java-parser-api-example-tutorial>
 * <https://www.tutorialspoint.com/jackson/>

@@ -40,16 +40,14 @@ First, let's understand this point:
 
 Most of the rest of this article will focus on server side code for dynamic web apps.   We'll deal with client side code for dynamic web apps in another article later one.
 
-HTTP Requests
--------------
+### HTTP Requests
 
 When you bring up a web page in a browser, your browser sends a message to a web server with a *request* for the URL that you put
 in the address bar, or the URL that was in the link that you clicked.
 
 The server looks at the URL and then determines whether it is a request&mdash;from the server's perspective&mdash;for static content, or dynamic content.
 
-HTTP Requests for Static Content
---------------------------------
+### HTTP Requests for Static Content
 
 It if is static content:
 * The server simple sends back the file requested.  That file is typically an HTML file.
@@ -59,8 +57,7 @@ It if is static content:
   as a dynamic web page.   
 * Whether or not there are JavaScript files, though, from the server's perspective though, this scenario is considered "static", since the server provides the same answer to the same request, every single time, and does *no* computation other than locating the file on the server's disk space that is to be transmitted back to the requester (whether that file is HTML, CSS, an image, or some JavaScript.)
 
-HTTP GET requests
------------------
+### HTTP GET requests
 
 The request to a web app may also be of several different types, with GET and POST being the most common types of requests.
 
@@ -87,8 +84,7 @@ A note about this word "method":
 * HTTP methods are not methods in an OOP sense; rather they are  different ways (different "methods") of making an HTTP request.
 
 
-A simple static Web Page
-------------------------
+### A simple static Web Page
 
 A **static web page** is what you get when you make a .html file, and put it in your public\_html directory on CSIL. As an example, you might:
 
@@ -111,7 +107,7 @@ A **static web page** is what you get when you make a .html file, and put it in 
     </html>
 ```
 
-# What happens when you do a GET request for a static page
+## What happens when you do a GET request for a static page
 
 When you put the URL <http://www.cs.ucsb.edu/~yourname/sample.html> into your browser and hit enter, the browser sends an HTTP message to the server called a"GET" request, and the server responds with the contents of the requested file. It's up to your browser to make sense of the HTML that is returned, and display it properly.
 
@@ -127,7 +123,7 @@ In summary, we have:
 -   Browser opens HTTP connection to HOST and sends "GET" requestfor RESOURCE
 -   Server finds the file that corresponds to RESOURCE, and responds with HTTP response, containing file contents.
 
-# GET requests made to a web app
+## GET requests made to a web app
 
 By contrast, a <b>web app</b> is some code that the web server runs in response to a GET request to <em>calculate</em> the response that will be sent back.
 
@@ -137,7 +133,7 @@ Perhaps the most familiar and commonly used "web app" is Google Search. Consider
     https://www.google.com/search?q=pupplies
 ```
 
-# GET parameters
+## GET parameters
 
 Let's break this URL [`https://www.google.com/search?q=pupplies`](https://www.google.com/search?q=pupplies) down into its pieces:
 
@@ -162,7 +158,7 @@ In the case of the Google.com home page at <http://google.com>, the HTML for tha
 -   put that input into the appropriate parameters to the GET request
 -   send that along with the GET request to the server.
 
-### To review: What does a web app do?
+#### To review: What does a web app do?
 
 A web app:
 
@@ -171,7 +167,7 @@ A web app:
 -   sends that response back to the requester in an HTTP response message
 
 
-### Other kinds of requests made to a web app `POST`, `PATCH`, `DELETE`, etc.
+#### Other kinds of requests made to a web app `POST`, `PATCH`, `DELETE`, etc.
 
 A `GET` request is only one kind of request that can be made to a webapp.  There are a variety of others, the most important one being
 `POST`.    A complete list can be found in the specification for the HTTP protocol, here: 

@@ -8,9 +8,11 @@ category_prefix: "Legacy Code: "
 indent: true 
 ---
 
+# {{page.title}}
+
 This page is intended for course staff.  Having said that, there's no harm in reading it if you are student and interested in the process.
 
-# Epic Planning
+## Epic Planning
 
 The design of the course is based on teams of students working on legacy code projects.   A few baseline assumptions:
 
@@ -19,7 +21,7 @@ The design of the course is based on teams of students working on legacy code pr
 * Students will complete issues and get the code for the issue merged into `main`, and in doing so they earn points for their teams.
 * Teams need to earn 100 points over the course of the project.
 
-# Point Values
+## Point Values
 
 Issues are estimated by staff in terms of their point value.  
 - The most trivial issues that require almost no research and can be done quickly are worth 5 points.
@@ -42,7 +44,7 @@ perhaps one of those is a 10 point story, and another is a 20 points story.  In 
 story level, we are still sticking to 5,10,20,40 as our point values.
 
 
-# "Starter Stories"
+## "Starter Stories"
 
 We typically look for two kinds of issues/stories that students can work on:
 

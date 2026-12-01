@@ -8,6 +8,8 @@ category_prefix	: "MongoDB: "
 indent: true
 ---
 
+# {{page.title}}
+
 
 {% include mongodb.com_warning.md %}
 
@@ -18,7 +20,7 @@ different setup.
 This page is intended for the course staff as documentation on how to do this setup.
 
 
-# proj-ucsb-courses-search
+## proj-ucsb-courses-search
 
 For the courses search application, the MongoDB database is used as a data warehouse for historical data.  The same data can always be obtained through the UCSB Courses Search API, however the API limits searches to only a single quarter at a time.   Thus searches across multiple quarters are quite inefficient.
 
@@ -36,7 +38,7 @@ In the future, it may be helpful to implement some new features that would requi
   into the app as an Admin only feature.
   
   
-## Onboarding new teams and devs
+### Onboarding new teams and devs
 
 There is a MongoDB Organization called "ucsb-cs156", which has under it, a project `ucsb-courses-search`.  The production database for `ucsb-courses-search` is shared by all instances of the repo (prod, qa, dev) since it is read only.    To onboard a new course instance:
 
@@ -61,7 +63,7 @@ There is a MongoDB Organization called "ucsb-cs156", which has under it, a proje
   You should substitute in the username and password into the Url.  Remove the <> characters around the words <username>  and <password> as well. 
   ```
 
-# proj-ucsb-cs-las
+## proj-ucsb-cs-las
 
 In proj-ucsb-cs-las, the MongoDB database is used to track logins.   MongoDB is used because of the feature of a "capped collection", where the most recent
 data is retained, and older data is automatically deleted.
@@ -69,7 +71,7 @@ data is retained, and older data is automatically deleted.
 For proj-ucsb-cs-las, we need to create new databases for each quarter, and for each team, since read/write access is required.
 
 
-## Onboarding new teams and devs
+### Onboarding new teams and devs
 
 1. Create a new organization for the quarter, e.g. `ucsb-cs156-s21`.  Add all staff members with admin access.
 2. Create a project for each team, e.g. `team-s21-6pm-1`, `team-s21-6pm-2`, etc. and then immediately create a cluster. (You can skip adding users for now)
@@ -95,7 +97,7 @@ For proj-ucsb-cs-las, we need to create new databases for each quarter, and for 
    * Reply 3 will have the password, and comes after step 8.
 8. For each project, reset the password for the `dbuser`, copy it, and paste it into each of the reply 3's  
 
-# proj-mapache-search
+## proj-mapache-search
 
 For mapache-search, the MongoDB database is used to store information from a Slack workspace.   MongoDB is chosen because the data originates as hierarchical data in JSON; flattening it into data suitable for a relational database (i.e. flat tables) would be quite cumbersome.
 
@@ -105,7 +107,7 @@ A new database instance should be created for each quarter, since the database c
 
 For proj-mapache-search, the app has read-only access to the data; the data is updated by a script run by the staff.   
 
-## Onboarding new teams and devs
+### Onboarding new teams and devs
 
 1. Set up a new cluster for the Mapache database under the current quarter organization.
 2. Set up database called `slack` and regular collections called `channels` and `messages` and `users` (not capped).

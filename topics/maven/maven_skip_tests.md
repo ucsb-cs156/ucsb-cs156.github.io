@@ -8,6 +8,8 @@ indent: true
 category_prefix: "Maven: "
 ---
 
+# {{page.title}}
+
 To skip tests when running Maven commands that would normally invoke them, such as `mvn package` you can use:
 
 * `-Dmaven.skip.tests` or `-DskipTests`

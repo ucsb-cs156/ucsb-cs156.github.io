@@ -8,6 +8,8 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
+# {{page.title}}
+
 Sometimes there are credentials that instructions tell you should be put into your `application.properties` file, however those
 credentials are sensitive information that should NOT go into Github, such as:
 * passwords

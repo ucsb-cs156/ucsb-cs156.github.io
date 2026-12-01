@@ -8,6 +8,8 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
+# {{page.title}}
+
 In each Spring Boot application, there are values that can be configured without having to recompile the Java code. 
 
 These are typically configured in a file called `application.properties` which lives under:
@@ -21,7 +23,7 @@ because you still have to run `mvn:package` or `spring-boot:run` which packages 
 in the `jar` file or `target` directory. However, no actual Java source get recompiled to make the changes that you make
 in `application.properties` take effect.
 
-# Examples of things that go in `application.properties`
+## Examples of things that go in `application.properties`
 
 The most common thing you'll see in `application.properties` are these two lines:
 
@@ -30,12 +32,12 @@ server.port: ${PORT:8081}
 logging.level.org.springframework.web: DEBUG
 ```
 
-# What about `application.yml`
+## What about `application.yml`
 
 Note that some applications will use `src/main/resources/application.yml` which serves the same function, but uses
 a different syntax.
 
-# Should `application.properties` go into git?
+## Should `application.properties` go into git?
 
 Typically we do put `application.properties` into git, but we *need to be careful*.   
 * Some things that go into `application.properties` are meant to be kept secret such as database passwords
@@ -43,7 +45,7 @@ Typically we do put `application.properties` into git, but we *need to be carefu
 
 We'll discuss more how to handle these cases as they arise.  The most important one is handling secrets, which is discussed below.
 
-# Handling Secrets
+## Handling Secrets
 
 Note that some instructions will tell you to put certain things in the `application.properties` that should really NEVER go into git.
 
@@ -59,6 +61,6 @@ by Spring Boot to override `application.properties` values is called `SPRING_APP
 
 An example of this is illustrated in the repo: <https://github.com/ucsb-cs56-pconrad/spring-boot-app-config>
 
-# More on `application.properties`
+## More on `application.properties`
 
 * <https://www.tutorialspoint.com/spring_boot/spring_boot_application_properties.htm>

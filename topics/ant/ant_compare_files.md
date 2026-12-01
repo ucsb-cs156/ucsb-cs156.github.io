@@ -7,6 +7,8 @@ description:  "Doing something like a unix 'diff -q' via Ant"
 indent: true
 ---
 
+# {{page.title}}
+
 There are three approaches you can use in Ant to compare two files:
 
 * Use built-in features of Ant, with no add-ons, and no external dependencies
@@ -16,7 +18,7 @@ There are three approaches you can use in Ant to compare two files:
 This file will focus on the first approach: a way of doing file comparison that uses ONLY features built into standard
 Apache Ant, with no extra add ons.
 
-# Example of how to implement something like `diff -q`
+## Example of how to implement something like `diff -q`
 
 Below is an excerpt from an example `build.xml` that shows how to make an Ant file do different things depending on whether
 two files match or not.   This example uses this to check whether the output of a program matches the expected output.

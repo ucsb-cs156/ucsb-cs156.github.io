@@ -8,6 +8,8 @@ category_prefix: "OAuth: "
 indent: true
 ---
 
+# {{page.title}}
+
 Sometimes, you may want to use  GitHub OAuth for third party apps with an organization, such as:
 * Gradescope
 * Apps that you are developing yourself
@@ -16,7 +18,7 @@ When you do this, you may find that the app doesn't work unless and until you ei
 * Remove all restrictions from the Organization
 * Get an admin for the organization to authorize the specific app
 
-# Removing all restrictions from the organization
+## Removing all restrictions from the organization
 
 Removing all restrictions from the organization for third-party apps may not be advisable, in general. But if you are trying to rule
 out this as the source of problem, it may be something you want to do at least temporarily.
@@ -25,7 +27,7 @@ To do it, go to this link (substituting your own organization in place of `ucsb-
 
 * <https://github.com/organizations/ucsb-cs56-f19/settings/oauth_application_policy>
 
-# Requesting Third Party Access for a specific app to an organization
+## Requesting Third Party Access for a specific app to an organization
 
 On that same link, i.e. <https://github.com/organizations/ucsb-cs56-f19/settings/oauth_application_policy>, it is
 possible for organization owners to allow third-party access for specific apps.  This is a better solution.

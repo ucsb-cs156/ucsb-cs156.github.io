@@ -8,32 +8,34 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
-# What is Postgres
+# {{page.title}}
+
+## What is Postgres
 
 There are many SQL based database systems.   *Postgres* is one particular implementation (MySQL, SQLite, and Oracle, being three others, with H2 being a commonly used
 "in memory" only database.)
 
-# Why use Postgres?
+## Why use Postgres?
 
 The main reason we prefer Postgres in CMPSC 56 is that it comes for free with the free tier of Heroku, and is automatically provisioned.
 
 No other database system comes in the free tier and is so easy to provision.
 
-# What are Hibernate, JPA, JDBC
+## What are Hibernate, JPA, JDBC
 
 Hibernate, JPA and JDBC are parts of the "middleware" that connect your Spring Boot application to 
 a relational database.   A deeper discussion is beyond the scope of this short article, but is is helpful
 to at least have that context, so that if/when you run into problems, you are aware that searches
 that include these keywords may be relevant.
 
-# Postgres Spring Boot Tutorials
+## Postgres Spring Boot Tutorials
 
 * <https://dzone.com/articles/bounty-spring-boot-and-postgresql-database>
 * <http://blog.michalszalkowski.com/java/spring-boot-switch-from-h2-to-postgresql/>
 * <http://clouddatafacts.com/heroku/heroku-spring-boot-psql/spring_boot_psql_short.html#clone-the-source-code/>
 
 
-# Trouble connecting to Postgres on Heroku
+## Trouble connecting to Postgres on Heroku
 
 If you were successful at connecting to Postgres on localhost, but then have trouble when running on Heroku:
 
@@ -62,7 +64,7 @@ spring.datasource.password=${JDBC_DATABASE_PASSWORD}
 Note that as explained in the [Heroku Documentation on connecting to JDBC Databases from Heroku](https://devcenter.heroku.com/articles/connecting-to-relational-databases-on-heroku-with-java#using-the-jdbc_database_url-in-a-spring-boot-app) the `JDBC_DATABASE_URL`, `JDBC_DATABASE_USERNAME`, and `JDBC_DATABASE_PASSWORD` are defined from the values in the `DATABASE_URL` whenever the Heroku "Dyno" (server) starts up whenever Heroku detects a Java Application.
 
 
-# Disabling contexutal LOB exception
+## Disabling contexutal LOB exception
 
 The following error sometimes occurs when using relational databases with Hibernate.
 

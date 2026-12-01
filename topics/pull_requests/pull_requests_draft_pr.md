@@ -21,7 +21,7 @@ some help.
 
 In this case a *draft PR* is a useful tool.
 
-# How do I create a draft PR?
+## How do I create a draft PR?
 
 To create a draft PR, start exactly the same way as when creating a normal PR.  
 
@@ -29,7 +29,7 @@ However, in the button to create the PR, look for a drop down, and select Draft 
 
 ![draft-pr](https://github.com/ucsb-cs156/ucsb-cs156.github.io/assets/1119017/67387b2a-176d-4389-a812-e4a32cc9adf7)
 
-# How do I convert a regular PR to a draft
+## How do I convert a regular PR to a draft
 
 To convert a regular PR to a draft:
 
@@ -38,7 +38,7 @@ To convert a regular PR to a draft:
 
 ![convert-draft-to-regular-pr](https://github.com/ucsb-cs156/ucsb-cs156.github.io/assets/1119017/4f3c0522-2094-42bb-b876-0b64430a071d)
 
-# Convert a regular PR to a draft:
+## Convert a regular PR to a draft:
 
 * Find the area at right where you can request reviewers
 * Click the text that says: `Convert to draft`

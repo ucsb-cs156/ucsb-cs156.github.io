@@ -8,6 +8,8 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
+# {{page.title}}
+
 
 * OAuth2 Login Basics
    * <https://www.baeldung.com/spring-security-5-oauth2-login>

@@ -7,6 +7,8 @@ description:  "generating public/private key pair, uploading public key to githu
 indent: true
 ---
 
+# {{page.title}}
+
 This is a tutorial on how to:
 
 * set up your computer (i.e. your laptop) or your CSIL account with an ssh public/private key pair
@@ -15,7 +17,7 @@ This is a tutorial on how to:
 
 See also: [github's own tutorial on the same topic](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)
 
-# Why would I want to do that?
+## Why would I want to do that?
 
 Because it allows you to do push operations
 to repos, and pulls from private repos, without having type in your username and password.
@@ -23,7 +25,7 @@ to repos, and pulls from private repos, without having type in your username and
 That's a lot more convenient.  (If you choose to protect your ssh public/private key pair with a passphrase,
 you may to type that in, but its up to you whether to set that up or not.)
 
-# Ok, how do I do it?
+## Ok, how do I do it?
 
 It's a two step process.
 
@@ -34,7 +36,7 @@ It's a two step process.
 Note that you need to do this step separately for each computer you work on (i.e. once for your laptop, another time for your desktop,
 and yet again if/when you work from the CSIL command line).
 
-# What's a public/private key pair?
+## What's a public/private key pair?
 
 In a nutshell, the idea of a public/private key pair is this:
 
@@ -65,8 +67,7 @@ If you see files called `id_ed25519.pub` and `id_ed25519`, then you have a publi
 If you don't even have a `.ssh` directory, or if you have one, but don't see the `id_ed25519` and `id_ed25519.pub` files,
 then you'll need to set up one up, as explained below.
 
-Step 1: Create a public/private key pair
-=========================================
+## Step 1: Create a public/private key pair
 
 The UNIX command to create a public/private key pair is: `ssh-keygen`
 
@@ -105,7 +106,7 @@ The key's randomart image is:
 -bash-4.3$
 ```
 
-# Troubleshooting
+## Troubleshooting
 
 If you encounter problems using your SSH keys, try typing one or both of these command into your command shell:
 
@@ -115,7 +116,7 @@ If you encounter problems using your SSH keys, try typing one or both of these c
 
 The first command changes the permissions on your private key, ensuring that you personally have all access. The second command adds your new private key to your SSH keyring.
 
-**Should I make a passphrase, or just hit enter?**
+### Should I make a passphrase, or just hit enter?
 
 The advantage of making a passphrase is more security. If someone gets a copy of your private key, then they can pretend to "be you", and do anything you've authorized your private key to be able to do. However, if your private key is protected with a passphrase, then it can't be used unless the thief knows your passphrase.
 
@@ -130,8 +131,7 @@ Host github.com
 ```
 `UseKeychain` should only be present if you have a passphrase on your key. Ensure that file listed after `IdentityFile` is the private key pair to the public key uploaded to GitHub.
 
-Step 2: Upload your public key to your github account
------------------------------------------------------
+### Step 2: Upload your public key to your github account
 
 VERY IMPORTANT: you want to upload your `id_ed25519.pub` file to `github.com`
 
@@ -173,6 +173,6 @@ Click on that, and you'll be taken to this screen, where you can upload a new pu
 Once the key is uploaded, you're all set to be able to use github.com in the most streamlined way possible. What you do is simply use the SSH version of the URL instead of the https version of the URL when you first clone your repository.
 
 
-# References:
+## References:
 
 * <https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/>

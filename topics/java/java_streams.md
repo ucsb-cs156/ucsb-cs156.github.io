@@ -7,6 +7,8 @@ description:  "A whole new style of programming"
 indent: true
 ---
 
+# {{page.title}}
+
 Java 8 introduced many new feature that support a more functional programming style.
 
 These features allow Java programmers to write code that looks more like code in Ruby, Scheme, LISP, and certain other languages.
@@ -19,7 +21,7 @@ Check out these links:
 * <http://www.leveluplunch.com/java/examples/java-util-stream-intstream-example/>
 
 
-# Contrary Opinions
+## Contrary Opinions
 
 Not everyone is fully on the bandwagon with the new functional programming style.  And that's probably a good thing.  We want to make sure to avoid treating every problem as a nail just because we have a shiny new hammer.
 

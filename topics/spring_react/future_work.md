@@ -8,6 +8,8 @@ category_prefix: "Spring React: "
 indent: true
 ---
 
+# {{page.title}}
+
 
 We have identified several projects that could be undertaken to extend the current framework in support of one or more of these goals:
 * Providing students with a more authentic experience of widely used industry practices
@@ -15,7 +17,7 @@ We have identified several projects that could be undertaken to extend the curre
 * Improving the code base
 
 
-# End to end testing with Playwright
+## End to end testing with Playwright
 
 The main idea is this: currently the CMPSC 156 legacy code projects (Gauchoride, Happy Cows, Courses Search) all have unit testing for both the frontend (Javascript) and backend code.  But there is no end to end testing, which means that bugs that involve incorrect integration of front and backend units, or even incorrect integration of units within the front and backend may go undetected.   A solution to this problem is  end to end testing , which typically involves:
 
@@ -29,7 +31,7 @@ See also:
 * <https://www.youtube.com/watch?v=B2bGxIqkuIM>
 * <https://www.lukegjpotter.com/2024/07/spring-boot-testcontainers-with.html?m=1>
 
-# Database Migrations
+## Database Migrations
 
 Currently, whenever we make a change to a CMPSC 156 project that alters the database schema, the application breaks unless we rebuild the database from scratch.
 
@@ -40,24 +42,24 @@ The work here is to:
 * Construct examples and programming exercises for first staff, then students, to get comfortable with the technology.
 * Incorporate it into our actual practice.
 
-# Speeding up Stryker 
+## Speeding up Stryker 
 
 Folks in m23-10am-4 (esp. Iain) worked on a workflow that would only do stryker mutation testing on the changed files in the PR.
 
 We should review this, and consider establishing this as the new workflow for all of our STARTER code bases, and each of our legacy projects.
 
-# Paged database queries
+## Paged database queries
 
 The proj-happycows app has a new example of how to do paged database queries and present those to the user with a paged frontend; there
 are likely many other places in our code bases where this could be done as well.
 
-# Autograders for team01, team02, team03
+## Autograders for team01, team02, team03
 
 There is an autograder for team01 ([ucsb-cs156/team01-autograder](https://github.com/ucsb-cs156/team01-autograder), private; Java 25 / F26 as of September 2026). Note that the team01 lab page still says that team01 is graded manually, so decide each quarter whether the Gradescope assignment is used and keep the lab page consistent with that.
 
 It would be great to have autograders for team02 and team03 as well.  This may require some updates to the assignments, but that's ok.
 
-# Speed up Dokku Deploys
+## Speed up Dokku Deploys
 
 Figure out the mystery of this: https://dokku.com/docs/deployment/zero-downtime-deploys/
 
@@ -66,6 +68,6 @@ No CHECKS file found. Simple container checks will be performed.
 For more efficient zero downtime deployments, create a CHECKS file. See https://dokku.com/docs/deployment/zero-downtime-deploys/ for examples
 ```
 
-# Add more observability 
+## Add more observability 
 
 * <https://codeline24.com/spring-boot-observability-tracing-monitoring-logging/>

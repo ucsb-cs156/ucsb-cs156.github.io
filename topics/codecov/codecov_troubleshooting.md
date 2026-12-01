@@ -6,7 +6,9 @@ title: "Codecov: Troubleshooting"
 description:  "Solutions to problems that commonly arise with Codecov"
 ---
 
-# I cannot find my upload token
+# {{page.title}}
+
+## I cannot find my upload token
 
 Try navigating to <https://codecov.io/gh/organization-name/repo-name>
 
@@ -23,7 +25,7 @@ If you get a `401` or a `404`, then there are a few things you may need to try:
 
 
 
-# Adding Private Scope
+## Adding Private Scope
 
 When you log in to codecov.io with your GitHub account, you are using OAuth.   Codecov.io is
 an "OAuth Application" that you authorize to access your GitHub repositories.

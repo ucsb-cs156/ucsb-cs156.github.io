@@ -1,7 +1,7 @@
 ---
 parent: Strategies
 layout: default
-title: Testing 
+title: Testing Strategies
 description:  "Hints for writing good tests and getting them to pass"
 ---
 

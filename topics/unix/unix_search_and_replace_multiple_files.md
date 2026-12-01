@@ -32,6 +32,6 @@ Replace old-word with new-word in every file in current directory tree (based on
 grep -rli 'old-word' . | xargs -i@ sed -i 's/old-word/new-word/g' @
 ```
 
-# Longer articles
+## Longer articles
 
 * Replace a String in Multiple Files in Linux Using Grep and Sed: <http://vasir.net/blog/ubuntu/replace_string_in_multiple_files>

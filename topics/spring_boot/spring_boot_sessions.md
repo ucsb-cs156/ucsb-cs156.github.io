@@ -8,7 +8,9 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
-# Sessions, in General 
+# {{page.title}}
+
+## Sessions, in General 
 
 The HTTP protocol is, by design, a *stateless* protocol.
 * Recall that HTTP is the protocol by which web clients (e.g. browsers) communicate with web servers (e.g. a Spring Boot application).
@@ -26,13 +28,13 @@ But in reality, many web applications actually *need* some state, typically in t
    
 Most web frameworks have some way of maintaining user sessions, and Spring Boot is no exception.
 
-# Sessions in Spring Boot
+## Sessions in Spring Boot
 
 Sessions in Spring Boot can be "backed" by some kind of persistent storage.  Some options include:
 * an SQL database
 * a service such as Redis
 
-# Why we prefer JDBC/SQL for Spring Sessions in CS56 
+## Why we prefer JDBC/SQL for Spring Sessions in CS56 
 
 We don't want CS56 student to have to have a credit card to do their homework.
 
@@ -42,7 +44,7 @@ That includes Heroku Postgres, but leaves our Heroku Redis.
 
 So, while Redis may have some advantages over SQL databases for this purpose, for *our* purposes in CS56, we will use an SQL database.
 
-## References
+### References
 
 * <https://www.baeldung.com/spring-session-jdbc>
 * <https://www.javainuse.com/spring/springboot_session>

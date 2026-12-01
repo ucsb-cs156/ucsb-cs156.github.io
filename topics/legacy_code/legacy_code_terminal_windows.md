@@ -27,7 +27,7 @@ you keep your work organized, and is especially helpful when communicating with 
 what you are working on.
 
 
-# MacOS Script
+## MacOS Script
 
 The following script can be used on MacOS to open up these 6 windows.  
 

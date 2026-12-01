@@ -8,21 +8,23 @@ indent: true
 category_prefix: "Node: "
 ---
 
+# {{page.title}}
+
 You can install node (which installs `npm` and `npx` along with it) either by
 * Directly obtaining an installer from: <https://nodejs.org/en/download/>
 * With the `brew` package manager (see below).
 
-# Installing node via brew
+## Installing node via brew
 
 One of the easiest ways to do this on MacOS is via the brew package manager.
 
-## Installing `brew`
+### Installing `brew`
 
 * To install `brew`, visit <https://brew.sh> and follow the instructions
 * Before installing anything with `brew`, it's good practice to run `brew update` first.
 * If your `brew` install is messed up, `brew doctor` can help restore a proper install.
 
-## Using `brew` to install node
+### Using `brew` to install node
 
 This command will install `node` using `brew`
 
@@ -36,7 +38,7 @@ To test if it worked, you can try:
 npm --version
 ```
 
-# Error: `gyp: No Xcode or CLT version detected!`
+## Error: `gyp: No Xcode or CLT version detected!`
 
 If you get an error like this one when you try to do `npm install`, then you may need to reinstall your XCode tools.
 
@@ -63,13 +65,13 @@ If that doesn't work, here's another option:
 >
 >    This uses the full Xcode CLT and node-gyp works.
 
-# Install npm packages globally without sudo on macOS 
+## Install npm packages globally without sudo on macOS 
 
 These instructions work for Linux too.
 
 <https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md>
 
-# Should I install npm or nvm?
+## Should I install npm or nvm?
 
 Most node tutorials suggest installing node and then using the tool `npm`.
 
@@ -78,11 +80,11 @@ different projects.
 
 This StackOverflow answer explains more: <http://stackoverflow.com/questions/16151018/npm-throws-error-without-sudo>
 
-# Installing `nvm`
+## Installing `nvm`
 
 See: <https://github.com/creationix/nvm#install-script>
 
-# npm install wants root / sudo.  What should I do?
+## npm install wants root / sudo.  What should I do?
 
 See this StackOverflow answer: <http://stackoverflow.com/questions/16151018/npm-throws-error-without-sudo>
 

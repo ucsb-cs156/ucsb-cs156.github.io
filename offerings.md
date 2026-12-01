@@ -5,6 +5,8 @@ nav_order: 1
 description: "Past offerings of CS156/CS56"
 ---
 
+# {{page.title}}
+
 ## Past Offerings of CMPSC 156
 
 | Term | Instructor |

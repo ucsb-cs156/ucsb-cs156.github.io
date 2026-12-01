@@ -7,6 +7,8 @@ category_prefix: "Maven: "
 has_children: true
 ---
 
+# {{page.title}}
+
 The short version:
 
 * Just as `make` and `CMake` are build tools for C/C++, there are a variety of build tools for Java.
@@ -17,7 +19,7 @@ The short version:
   
 In this course, we'll concentrate on Maven.
 
-# Similarity with `npm`, `pip`, `gem`
+## Similarity with `npm`, `pip`, `gem`
 
 We can compare Maven to Makefiles in C++, but there is another comparison if you've worked with package managers in languages such as:
 * JavaScript (node/yarn), 
@@ -31,7 +33,7 @@ your project may depend on (and the .jars that *those* files depend on, and so o
 
 You add *dependencies* to the file `pom.xml`
 
-# How Maven works, in a nutshell
+## How Maven works, in a nutshell
 
 * You create a file called `pom.xml` in the top level of your project
 * You arrange your source code (and other files, such as configuration files) strictly according to a particular directory structure required by Maven
@@ -43,7 +45,7 @@ You add *dependencies* to the file `pom.xml`
 
 
 
-# References:
+## References:
 
 * [Apache Maven home page](https://maven.apache.org/)
 * [Apache Maven FAQ](https://maven.apache.org/general.html)

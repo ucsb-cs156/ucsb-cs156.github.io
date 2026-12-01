@@ -8,6 +8,8 @@ indent: true
 category_prefix: "github: "
 ---
 
+# {{page.title}}
+
 Pull Requests are a feature of GitHub that allows a developer to request that work in one branch into another branch.
 
 Pull Requests can be made:
@@ -20,7 +22,7 @@ However, the usual use case for pull requests in this course
 
 A PR is typically associated with one or more issues (see: <https://ucsb-cs156.github.io/topics/github_issues/>)
 
-# PR Descriptions
+## PR Descriptions
 
 See also: <https://ucsb-cs156.github.io/topics/pull_requests/#pr-descriptions>
 
@@ -36,11 +38,11 @@ for example, a PR that adds a new kind of CRUD operation to an application might
 a developer wants to add a CRUD operation to the same product.   So having a good description, along with good commit messages is 
 key to helping the next wave of developers understand the changes that were made to the product.
 
-# What should be in a PR description?
+## What should be in a PR description?
 
 It depends on the type of PR, but here are a few specifics:
 
-## Backend only changes
+### Backend only changes
 
 If you are adding a new API endpoint for the backend, include the urls and HTTP methods for the new endpoints.
 
@@ -54,17 +56,17 @@ It is also helpful to have a test plan. For example:
 2. to Courses List and make sure there are a couple of courses for that personal schedule id.
 3. Go to the endpoint in the screenshot above and enter the personal schedule id.  You should see the information for the course.s
 
-## New React Components (not yet available in the app)
+### New React Components (not yet available in the app)
 
 If the change is to add some new React components that have not yet been integrated into the app, then a good thing to put in the PR description is some screenshots, and links to the Storybook for the component.
 
-## Other Cases
+### Other Cases
 
 There are many cases, but there are a few things that are generally helpful where applicable:
 * "before and after" screenshots, or animated gifs produced with a tool such as [Licecap](https://www.cockos.com/licecap/) 
 * a test plan with step by step instructions 
 
-# PR Description Examples
+## PR Description Examples
 
 From: <https://github.com/ucsb-cs156-w21/proj-ucsb-courses-search/pull/132>
 
@@ -72,7 +74,7 @@ From: <https://github.com/ucsb-cs156-w21/proj-ucsb-courses-search/pull/132>
 >
 > This change is only being made in `BasicCourseSearchForm` for now, since the MongoDB archive doesn't have anything for S21 yet. I'll make a separate PR for the dropdowns of the archived course searches, which we can merge in when the MongoDB archive is made.
 
-# PR Description Prompts
+## PR Description Prompts
 
 At a minimum, you can write something like this 
 
@@ -98,7 +100,7 @@ For refactorings:
 In this PR, we refactor the code so that (describe the refactoring here, and what benefits it is intended to acheive)
 ```
 
-# "This branch is out-of-date with the base branch"
+## "This branch is out-of-date with the base branch"
 
 When you get this message, what do you do?
 

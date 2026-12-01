@@ -1,7 +1,11 @@
 ---
 layout: default
+title: "VerySimpleChatServer.java"
 skipIndex: true
+nav_exclude: true
 ---
+
+# {{page.title}}
 
 `VerySimpleChatServer.java` from Chapter 15 of [Head First Java, 2nd Edition](/textbooks/HFJ/)
 

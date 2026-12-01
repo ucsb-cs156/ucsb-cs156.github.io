@@ -7,6 +7,8 @@ description:  "making the github web UI easier to use"
 indent: true
 ---
 
+# {{page.title}}
+
 For a complete current list of Github keyboard shortcuts, visit: 
 * <https://help.github.com/articles/using-keyboard-shortcuts/>
 
@@ -18,7 +20,7 @@ From that page:
 
 A few of the most useful:
 
-# When editing source code directly in github
+## When editing source code directly in github
 
 You can use find, and search/replace!
 

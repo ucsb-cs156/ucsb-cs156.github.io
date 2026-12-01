@@ -8,6 +8,8 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
+# {{page.title}}
+
 Resources:
 
 * <https://www.callicoder.com/spring-boot-flyway-database-migration-example/>

@@ -6,6 +6,8 @@ title: "github: GitHub Pages"
 description:  "Setting up hosting for frontend only websites"
 ---
 
+# {{page.title}}
+
 GitHub has an option to publish a website from any repo that contains either:
 * just Plain HTML/CSS/JS
 * code for a jekyll site (a static site creator based on Markdown and Ruby)

@@ -8,6 +8,8 @@ category_prefix	: "MongoDB: "
 indent: true
 ---
 
+# {{page.title}}
+
 {% include mongodb.com_warning.md %}
 
 
@@ -32,7 +34,7 @@ When you replace the values, do not include the `<>` characters.
 
 Note that the `<dbname>` is typically just `database` (if you follow the instructions in the next step).
 
-# Creating the database
+## Creating the database
 
 One person on the team will need to create the database.  Here's how that looks.
 
@@ -46,14 +48,14 @@ Now you have a database called "database"
 ![mongodb-create-db](https://github.com/ucsb-cs156/ucsb-cs156.github.io/assets/1119017/f9a751dc-b7e4-4c56-a778-e3f290889eab)
 
 
-# Get the value for the connection URI
+## Get the value for the connection URI
 
 This shows how to get the value for the connection string:
 
 ![get-connection-string](https://github.com/ucsb-cs156/ucsb-cs156.github.io/assets/1119017/a1200926-bae6-468f-954b-ea3453e4eb82)
 
 
-# Getting the value for password (from mongodb.com)
+## Getting the value for password (from mongodb.com)
 
 To get the value for password for a MongoDB database hosted on [MongoDB.com](https://mongodb.com),
 
@@ -75,7 +77,7 @@ which is why the save doesn't work the first time):
 
 
 
-# Configure for network access from anywhere
+## Configure for network access from anywhere
 
 You may need to configure your MongoDb.com database for network access from anywhere.
 

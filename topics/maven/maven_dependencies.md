@@ -31,7 +31,7 @@ There are thousands of these.   You can look them up at <https://search.maven.or
 Obviously, we'll only cover a small handful in this article; the ones most often used in CS156.
 
 
-# JUnit 5
+## JUnit 5
 
 JUnit 5 is a testing framework for testing our Java code.   While previous versions (notably JUnit 4) were pulled in with a single dependency, JUnit 5 had grown so large that
 it is broken up into multiple dependencies.  

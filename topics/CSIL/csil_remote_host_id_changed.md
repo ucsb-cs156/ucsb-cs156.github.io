@@ -7,7 +7,9 @@ description:  "The scary REMOTE HOST ID CHANGED message with mention of SOMETHIN
 indent: true
 ---
 
-# What does this mean?
+# {{page.title}}
+
+## What does this mean?
 
 Suppose you are trying to ssh into `csil.cs.ucsb.edu`, and you see the following
 thing pop up on your screen:
@@ -54,7 +56,7 @@ Here's what you should do:
     Find this file on your system, and delete it.
 
 
-# What is this `known_hosts` file, and why am I deleting it?
+## What is this `known_hosts` file, and why am I deleting it?
 
 What this file contains are numbers that get cached when you answer `yes`
 to this question, which you get asked, once, the first time you connect to

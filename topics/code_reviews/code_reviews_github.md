@@ -14,7 +14,7 @@ There is another page that talks about the _content_ of a code review here:
 This page talks about the _process_ of doing a code review in GitHub, meaning the series of mouseclicks in the GitHub web interface that you need to 
 do so that the code review "counts".
 
-# Doing it properly
+## Doing it properly
 
 Do it like this:
 * Go to the `Files Changed` menu
@@ -27,13 +27,13 @@ The animation below shows the process for doing a correct "LGTM" code review.
 
 ![lgtm-code-review](https://github.com/ucsb-cs156/ucsb-cs156.github.io/assets/1119017/494d9027-bc9b-40b6-a8f8-cac4d3899207)
 
-# Requesting Changes (properly)
+## Requesting Changes (properly)
 
 Here's how to do a code review that requests changes:
 
 ![request-changes-code-review](https://github.com/ucsb-cs156/ucsb-cs156.github.io/assets/1119017/0114dcdf-4474-44ef-a60b-1ca99cd6be1b)
 
-# A _comment_ that says `LGTM` is _not_ a code review.
+## A _comment_ that says `LGTM` is _not_ a code review.
 
 Not a code review:
 

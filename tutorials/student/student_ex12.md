@@ -79,7 +79,7 @@ A snapshot of the mutation coverage report can be found here:
 * [/target/pit-reports/202201051554/index.html`](https://ucsb-cs156.github.io/tutorials/student/student_ex11/target/pit-reports/202201051554/index.html)
 
 
-# Uncovered lines in `Student.java` 
+## Uncovered lines in `Student.java` 
 
 We can see that there are three places in `Student.java` that are not covered by tests; we've marked those lines with comments `//RED` below, based on the [report for `Student.java`](https://ucsb-cs156.github.io/tutorials/student/student_ex11/target/pit-reports/202201051554/edu.ucsb.cs156.student/Student.java.html)
 
@@ -262,7 +262,7 @@ mvn test org.pitest:pitest-maven:mutationCoverage
 
 This gets us 100% coverage in `Student.java`
 
-# The `main` function in `Luhn.java` 
+## The `main` function in `Luhn.java` 
 
 We see first that the `main` function
 in `Luhn.java` is not covered by
@@ -286,7 +286,7 @@ This gets us *almost* to 100% code coverage
 
 
 
-# `Luhn.java` still has pink on the opening line of the class
+## `Luhn.java` still has pink on the opening line of the class
 
 The `Luhn.java` file still shows, after all this, that the first
 line of the class is "uncovered".
@@ -310,7 +310,7 @@ the developer has considered the test coverage of `Luhn.java` and ruled out the 
 
 In any case, this gets us to 100% test coverage
 
-# Could we do something else instead of commenting out the main?
+## Could we do something else instead of commenting out the main?
 
 Note that leaving commented out code in the source code files
 is a controversial choice here.  Some organizations would frown on this
@@ -320,7 +320,7 @@ in production code.   So here are two other options we could have chosen:
 
 * Just remove the main method completely.  
 
-# What's next?
+## What's next?
 
 That's it for ex12.   In the next exercise, we start to look at reading
 student records from files into an `ArrayList`, as preparation for sorting.

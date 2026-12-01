@@ -7,6 +7,8 @@ category_prefix: "Kanban: "
 has_children: true
 ---
 
+# {{page.title}}
+
 Kanban is a system for visualizing work in progress. 
 * It's origins are in systems for improving efficiency and quality in Japanese manufacturing 
 * In Software Development, it is often associated with Agile, Lean and eXtreme Programming (XP) approaches.
@@ -30,7 +32,7 @@ of github:
 If you want to reference the slides from the videos, they are here: 
 * [From User Story Mapping to Kanban in Github](https://docs.google.com/presentation/d/1UD5qIm5njZFF2s8OvCJdJPnsR_VvnavcZRP9cXRqRNw/edit?usp=sharing), a presentation by Phill Conrad and John Cutler
 
-# For further study
+## For further study
 
 * <https://help.github.com/articles/configuring-automation-for-project-boards/>
 * <https://help.github.com/articles/about-automation-for-project-boards/>

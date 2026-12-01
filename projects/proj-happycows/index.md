@@ -14,7 +14,7 @@ prod_url: "https://happycows.dokku-00.cs.ucsb.edu"
 <details markdown="1">
 <summary markdown="1">Click the triangle for more details about HappyCows</summary>
 
-### [<tt>{{page.title}}</tt>] allows instructors to:
+## [<tt>{{page.title}}</tt>] allows instructors to:
 
 * Create Games
 * Manage Course rosters

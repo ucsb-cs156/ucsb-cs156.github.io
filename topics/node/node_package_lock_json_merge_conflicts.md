@@ -8,6 +8,8 @@ indent: true
 category_prefix: "Node: "
 ---
 
+# {{page.title}}
+
 A merge conflict in package-lock.json is a special case.  It looks like this:
 
 <img width="950" alt="image" src="https://user-images.githubusercontent.com/1119017/154364907-01b9e567-72ab-4745-88c4-0958045c2f92.png">

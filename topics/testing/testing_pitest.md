@@ -6,8 +6,10 @@ title: "Testing: Pitest"
 description:  "Mutation testing for Java"
 ---
 
+# {{page.title}}
 
-# What is Mutation Testing?
+
+## What is Mutation Testing?
 
 If you want to check whether your code works, you can run your test cases.
 
@@ -35,7 +37,7 @@ If a mutant survives, it likely means that one of the following is true:
 
 That's what mutation testing does: in short, it *doesn't test our code; instead, it tests our tests*.
 
-# Mutation Coverage with `pitest`
+## Mutation Coverage with `pitest`
 
 We can perform mutation testing on our Java test code using software called pitest.
 
@@ -59,7 +61,7 @@ mvn pitest:mutationCoverage -DmutationThreshold=100 -DcoverageThreshold=100
 
 Note that jacoco does line coverage only, and runs much faster, but we can also get line coverage from pitest.
 
-# Pitest reports
+## Pitest reports
 
 The report from pitest can be found in `target/pit-reports/index.html`
 

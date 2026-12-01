@@ -8,6 +8,8 @@ category_prefix: "Testing: "
 indent: true
 ---
 
+# {{page.title}}
+
 * <https://dev.to/liviufromendtest/how-to-test-emails-with-selenium-5c5m|https://dev.to/liviufromendtest/how-to-test-emails-with-selenium-5c5m>
 * <https://www.baeldung.com/mockito-series>
 * <https://pedrorijo.com/blog/intro-mutation/>

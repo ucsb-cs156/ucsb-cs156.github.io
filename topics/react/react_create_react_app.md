@@ -8,6 +8,8 @@ category_prefix: "React: "
 indent: true;
 ---
 
+# {{page.title}}
+
 A tool known as `Create React App` (documented at <https://create-react-app.dev/>) 
 can be used to create a new React web application.  
 
@@ -36,7 +38,7 @@ The only modification is to add a few lines to the top of the `README.md` explai
 
 The `README.md` file in that repo explains how to start up the application on `http://localhost:3000`.
 
-# Modified versions of the Create-React-App base
+## Modified versions of the Create-React-App base
 
 The staff of CMPSC 156 have created several modified version of the basic `Create React App` application
 that illlustrate how to incorporate additional conventions and tools into the basic structure.

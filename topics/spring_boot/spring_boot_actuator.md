@@ -8,6 +8,8 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
+# {{page.title}}
+
 When building a web app it is useful to be able to:
 * See a list of all the endpoints in your application, and what controller they map to (similar to a `rails routes` in the Ruby on Rails framework)
 * Check on the health of your application
@@ -38,7 +40,7 @@ These work best if you have loaded a JSON formatter extension to your browser su
 or [JSONView for Firefox](https://addons.mozilla.org/en-US/firefox/addon/jsonview/)
 since those will allow you to see the JSON in an easily readable format.
 
-# More information
+## More information
 
 * <https://www.callicoder.com/spring-boot-actuator/>
 * <https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-endpoints.html#production-ready-endpoints>

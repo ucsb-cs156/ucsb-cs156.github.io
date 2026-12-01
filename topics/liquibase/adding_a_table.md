@@ -15,9 +15,9 @@ When using liquibase, there is an additional step: you must generate the changel
 
 You can generate the changelog by hand, but it is easier to use a tool to do it.   This guide walks you through the process with an example.
 
-# Example: Adding a `course` table
+## Example: Adding a `course` table
 
-## Step 1: Create the `@Entity` and `@Repository` classes
+### Step 1: Create the `@Entity` and `@Repository` classes
 
 As an example, suppose you are adding the following `@Entity` (imports omitted to save space):
 
@@ -52,7 +52,7 @@ public interface CourseRepository extends CrudRepository<Course, Integer> {
 
 Create these files first. Then you are ready for the next step.
 
-## Step 2: Temporarily modify `application.properties` so that the table is created
+### Step 2: Temporarily modify `application.properties` so that the table is created
 
 Next, find this section in `src/main/resources/application.properties`:
 
@@ -88,7 +88,7 @@ Click on the link for the h2-console and connect.  You should see the new databa
 
 <img width="211" alt="image" src="https://github.com/ucsb-cs156/ucsb-cs156.github.io/assets/1119017/75abb587-12ff-4498-be46-d5d962f9cd55">
 
-## Step 3: Change `application.properties` back
+### Step 3: Change `application.properties` back
 
 Now CTRL/C to stop the backend running, and change the value in `src/main/resources/application.properties`: back to:
 
@@ -97,7 +97,7 @@ spring.jpa.hibernate.ddl-auto=none
 # spring.jpa.hibernate.ddl-auto=update 
 ```
 
-## Step 4: Choose a filename for the change log
+### Step 4: Choose a filename for the change log
 
 
 We next want to generate a change log, so we much choose a filename.  The choice is important, because change logs in multiple file are applied
@@ -112,7 +112,7 @@ The next available number is `0005_` and we are defining the course table, so we
 
 The full name is `src/main/resources/db/migration/changes/0005_CreateCourseTable.json`.
 
-## Step 5: Generate the full migration change log
+### Step 5: Generate the full migration change log
 
 The next step is to generate a full change log that represents the entire database; we'll then edit it down to only the change that we want.
 
@@ -122,7 +122,7 @@ We can do that with the following command:
 mvn liquibase:generateChangeLog -Dliquibase.outputChangeLogFile=src/main/resources/db/migration/changes/0005_CreateCourseTable.json
 ```
 
-## Step 6: Edit the full change log into the one you need
+### Step 6: Edit the full change log into the one you need
 
 Now look over the file `0005_CreateCourseTable.json` that was generated. You'll see that it is actually now a set of changes that
 would produce the entire database.  You'l need to:
@@ -341,7 +341,7 @@ We are left with the following as our changeset:
 ]}
 ```
 
-## Step 7: Add pre-conditions
+### Step 7: Add pre-conditions
 
 The first four lines of each of our changesets for adding a new table now looks like this:
 
@@ -510,7 +510,7 @@ Copy and paste this into your migrations, changing the value of the `tableName` 
 ]}
 ```
 
-## Step 8: Test by running `mvn spring-boot:run` on localhost
+### Step 8: Test by running `mvn spring-boot:run` on localhost
 
 Next, on localhost, run `mvn spring-boot:run`.  This will check your syntax; if there's an error in your JSON, you'll find out now and hopefully
 you can fix it and try again.
@@ -540,14 +540,14 @@ CTRL/C and run `mvn spring-boot:run` on localhost a second time.  The second tim
 
 This output shows that all of the migrations were processed in order with no errors.
 
-## Step 9: Test the migration on a dokku qa instance starting from a clean main
+### Step 9: Test the migration on a dokku qa instance starting from a clean main
 
 You are now ready to try the migrations on a dokku instance, which is where they really matter. A localhost instance is only for development and testing; we typically don't store important real data there. But when we deploy to a dokku qa or dev instance, it's a practice run for when we roll out the new changes to a production database.  So if the database migration doesn't go smoothly when you roll it out to a dokku instance, it's a sign that things may go awry when your PR is merged into production, and the migration hits the production database.
 
 So, pay close attention to whether the migration succeeds when rolling out to dokku.  A good way to start is with a clean database that matches what's on main.  You can do that by first resetting the database of your qa instance, and then redeploying the main branch to it, like this:
 
 
-### Step 9a: Stop your qa instance
+#### Step 9a: Stop your qa instance
 
 First, stop your qa instance.  This is necessary, because otherwise you won't be able to drop the database and recreate it (because the app will be using it.)
 
@@ -557,7 +557,7 @@ Stopping organic-qa
 pconrad@dokku-00:~$
 ```
 
-### Step 9b: Reset qa database to an empty database
+#### Step 9b: Reset qa database to an empty database
 
 Next, connect to the postgres console, drop the database, and recreate it.
 
@@ -607,7 +607,7 @@ organic_qa_db=# \q
 pconrad@dokku-00:~$  
 ```
 
-### Step 9c: Deploy main branch to qa site to create database via existing migrations
+#### Step 9c: Deploy main branch to qa site to create database via existing migrations
 
 Next, git:sync the main branch and deploy:
 
@@ -615,7 +615,7 @@ Next, git:sync the main branch and deploy:
 dokku git:sync organic-qa https://github.com/ucsb-cs156/proj-organic main
 dokku ps:rebuild organic-qa
 ```
-### Step 9d: Verify that qa database has correct starting tables (before your new migrations)
+#### Step 9d: Verify that qa database has correct starting tables (before your new migrations)
 
 
 Once the deploy is finished, use the postgres command line to verify that your tables were created by the main branch; the purpose is to get
@@ -682,7 +682,7 @@ organic_qa_db=# \q
 pconrad@dokku-00:~$ 
 ```
 
-### Step 9e: Commit the migrations and push to your github branch
+#### Step 9e: Commit the migrations and push to your github branch
 
 If you haven't already, commit the files for the entities, repository, and the change set to github.  You need them on your branch 
 so that you can deploy to the qa site.
@@ -690,7 +690,7 @@ so that you can deploy to the qa site.
 <img width="1372" alt="image" src="https://github.com/ucsb-cs156/ucsb-cs156.github.io/assets/1119017/5e4651b2-6305-4bd6-b075-73d46cdaeb0c">
 
 
-### Step 9f: Deploy new branch to qa site
+#### Step 9f: Deploy new branch to qa site
 
 Now, you are ready to deploy your branch with the migrations to the qa site: 
 
@@ -712,7 +712,7 @@ pconrad@dokku-00:~$
 Then it's time to check the database. No need to fire up the app at first; we can check it directly 
 as shown in the next step.
 
-### Step 9g: Examine the new qa database to see if migrations worked.
+#### Step 9g: Examine the new qa database to see if migrations worked.
 
 
 After this is deployed, repeat the command to examine the database: 
@@ -768,14 +768,14 @@ organic_qa_db=# \q
 pconrad@dokku-00:~$ 
 ```
 
-### Step 9h: Try the app
+#### Step 9h: Try the app
 
 Now, try the app itself by visiting the url (e.g. <https://organic-qa.dokku-00.cs.ucsb.edu>).  At the end of the day, if the database
 tables look perfect, but the app is broken, that's not good, so be sure to check that too.
 
 But as long as everything seems to be working, then you are finished.
 
-# Done!
+## Done!
 
 If everything looks as it should, congratualations: you have successfully built a liquibase migration to create a new table.
 

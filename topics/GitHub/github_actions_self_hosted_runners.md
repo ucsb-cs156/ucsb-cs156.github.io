@@ -7,9 +7,11 @@ description:  "If you run out of GitHub minutes, you can set up your own servers
 indent: true
 ---
 
+# {{page.title}}
+
 If you run out of GitHub actions minutes, you can set up your own servers until the minutes reset.
 
-# How do I know if I'm out of minutes
+## How do I know if I'm out of minutes
 
 You'll see something like this on your organization's billing page:
 
@@ -23,11 +25,11 @@ You can also monitor when you are getting close here:
 
 Self Hosted Runners can be either on your own hardware, or on a platform such as AWS
 
-# Setting up a self hosted runner on your own hardware
+## Setting up a self hosted runner on your own hardware
 
 TODO: Update this for java 17, and other version changes...  Perhaps make it generic to say "version of X being used in the course".
 
-## Prerequisites
+### Prerequisites
 
 * A computer with a fresh installation of [Ubuntu 20.04 LTS](https://ubuntu.com/download)
   * If this computer is a dedicated computer for GitHub Actions, I recommend Ubuntu Server
@@ -40,7 +42,7 @@ This tutorial assumes that you have basic Unix CLI skills and you have a fresh i
 
 These are the installation steps I followed, there may be other ways to do the steps below.
 
-## Step 1: Download Java JDK 11
+### Step 1: Download Java JDK 11
 
 First, visit [this website](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) in your browser to download Java JDK 11. You'll likely want the "Linux x64 Debian Package" variant of JDK 11.
 
@@ -48,7 +50,7 @@ Note that since we are downloading JDK directly from Oracle, and this isn't the 
 
 If you're using Ubuntu Server or otherwise don't have access to a web browser, use another computer to download the file, then use SCP to transfer it over to the original computer.
 
-## Step 2: Install and Setup Java JDK 11
+### Step 2: Install and Setup Java JDK 11
 
 Extract the JDK
 
@@ -99,7 +101,7 @@ Java(TM) SE Runtime Environment 18.9 (build 11.0.10+8-LTS-162)
 Java HotSpot(TM) 64-Bit Server VM 18.9 (build 11.0.10+8-LTS-162, mixed mode)
 ```
 
-## Step 3: Install Maven
+### Step 3: Install Maven
 
 Use the following commands to install Maven
 
@@ -120,7 +122,7 @@ Default locale: en_US, platform encoding: UTF-8
 OS name: "linux", version: "5.4.0-72-generic", arch: "amd64", family: "unix"
 ```
 
-## Step 4: Install Node and npm
+### Step 4: Install Node and npm
 
 Visit the [NodeSource distributions page](https://github.com/nodesource/distributions/blob/master/README.md#installation-instructions) and find the Ubuntu installation commands for Node.js v14.x. As of the time of writing, it looks like this:
 
@@ -133,7 +135,7 @@ Run those commands on your machine.
 
 Then, use `node -v` and `npm -v` to verify successful installs. Your Node version should be `v14.16.1`, and your npm version should be `6.14.12` (or above for both).
 
-## Step 5: Install the GitHub Actions Runner
+### Step 5: Install the GitHub Actions Runner
 
 Visit your organization on GitHub, and click "Settings". Then, on the left bar, click on "Actions".
 
@@ -158,7 +160,7 @@ Once you run `./run.sh`, your Actions runner should start and you should see the
 
 You have now set up your Actions runner!
 
-## (Optional) Step 6: Run the Actions Runner Automatically on Boot
+### (Optional) Step 6: Run the Actions Runner Automatically on Boot
 
 First, run `pwd` in your `actions-runner` directory and copy the output path.
 
@@ -196,6 +198,6 @@ tail -f output.txt
 
 You now have an Actions runner that runs on its own!
 
-# Setting up a self hosted runner on AWS
+## Setting up a self hosted runner on AWS
 
 TODO

@@ -8,6 +8,8 @@ category_prefix: "Spring React: "
 indent: true
 ---
 
+# {{page.title}}
+
 When you get a merge conflict in `package-lock.json`, the best way to resolve it is to simply regenerate the `package-lock.json`.
 
 Steps:

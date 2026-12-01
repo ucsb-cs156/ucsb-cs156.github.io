@@ -7,7 +7,9 @@ category_prefix: "csil: "
 has_children: true
 ---
 
-# What is CSIL?
+# {{page.title}}
+
+## What is CSIL?
 
 The term CSIL (pronounced "see sill") is used by members of the Computer Science community at UCSB to refer to two different things:
 
@@ -17,14 +19,14 @@ The term CSIL (pronounced "see sill") is used by members of the Computer Science
 
 Here's a bit more information on each of these
 
-# The CSIL network 
+## The CSIL network 
 
 * Includes 48 machines numbered: `csil-01.cs.ucsb.edu`, `csil-02.cs.ucsb.edu`, `csil-03.cs.ucsb.edu`... through `csil-48.cs.ucsb.edu`.
 * Includes the main time-sharing machine `csil.cs.ucsb.edu`
 * Includes the 36 machines in Phelps 3525 lab, named `cstl-00.cs.ucsb.edu` (instructor lectern), and `cstl-01.cs.ucsb.edu` through
   `cstl-35.cs.ucsb.edu` (student workstations).
    
-# Remote Access via ssh:    
+## Remote Access via ssh:    
 
 The machines of the CSIL network can be accessed remotely using an SSH connection.   The following articles
 have more information about connecting via ssh from various operating systems:
@@ -35,7 +37,7 @@ have more information about connecting via ssh from various operating systems:
 
   
   
-# The Physical CSIL Lab
+## The Physical CSIL Lab
     
 * This lab has 48 computers running the Linux operating system.
 * During regular quarters, it is available from early morning until rather late at night, most days.    
@@ -48,7 +50,7 @@ have more information about connecting via ssh from various operating systems:
        two outside doors on your right.
 
 
-# Support Information 
+## Support Information 
 
 * All of the CSIL network machines (`csil-nn.cs`, `csil.cs` and `cstl-nn.cs`) are supported by the ECI system staff [https://eci.ucsb.edu/eci/](https://eci.ucsb.edu/eci/).  
 * All of these machines mount the same home directories.
@@ -59,7 +61,7 @@ drivers, etc., there can be cases where the `csil-xx.cs`, `cstl-xx.cs`, and `csi
     * (a) a temporarily situation while a rolling upgrade is being made (e.g. to patch a security vulnerability, or address a bug)
     * (b)  an inadvertent oversight.
     
-# Reporting system issues
+## Reporting system issues
 
 Students/TAs/Instructors are encouraged, if/when they find significant differences between/among systems, or other unexpected
 behavior, to report these problems.

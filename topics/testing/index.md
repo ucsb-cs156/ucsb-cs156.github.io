@@ -10,7 +10,7 @@ has_children: true
 # Testing
 
 
-# Test Coverage
+## Test Coverage
 
 It's helpful to be able to measure how much of our code is covered by tests.  This metric is known as "test coverage" or "code coverage".  
 
@@ -23,7 +23,7 @@ If a very large portion of our code base is not covered by tests, that's not goo
 However, 100% code coverage is *not* a guarantee that our code won't have bugs; it's easy to write tests that "cover" the code (i.e. execute it) but lack
 any assertions about whether the code is, or is not, correct.  For that, we can use a more powerful tool called *mutation testing* (see below).
 
-# Mutation Testing
+## Mutation Testing
 
 Mutation testing is another way to check the quality of our tests.
 
@@ -37,13 +37,13 @@ Mutation testing creates dozens or even hundreds copies of our code base, each w
 
 Mutation testing frameworks typically also calculate line coverage as part of their process, but go beyond it, reporting also on the percentage of mutants that were killed or survived.
 
-# Timeouts of individual mutation tests
+## Timeouts of individual mutation tests
 
 Note that as a consequnce of the [Halting Problem](https://en.wikipedia.org/wiki/Halting_problem) (discussed in CMPSC 138) it is not possible to write an general algorithm to determine whether some code represnents an infinite loop or not; accordingly, there is a third outcome beyond "killed" and "survived".  A mutation, may inadvertantly introduce an infinite loop into the code that is being run by a test, and there is no known way to deal with this other to simply set an arbitrary upper limit on how long each test is given to run, and at some point, assuming the test is in an infinite loop.
 
 These mutants are reported as having "Timed Out", and the results of these tests are inconclusive, and generally ignored.  This is a known weakness of mutation testing, but one that is generally outweighed by its advantages.
 
-# Timeouts of the entire mutation run
+## Timeouts of the entire mutation run
 
 If you are running mutation testing in a Github Actions script, you may find that the overall time allocated to the job is not enough.  This is not the same as the "halting problem" issue discussed above, but is more a consequence of the fact that mutation testing makes dozens or hundreds of copies of your entire code base, and runs the whole test suite on each one of them.
 
@@ -56,7 +56,7 @@ If you find that a Github Action doing mutation testing is timing out, look for 
 Each time you experience a timeout, consider doubling this time, e.g. replacing `timeout: 30` with `timeout: 60`.
 
 
-# Test Coverage vs. Mutation Testing
+## Test Coverage vs. Mutation Testing
 
 * Test coverage is much, much faster than mutation testing (like 100 or 1000 times faster), so it's usually good to run coverage first, before running mutation testing.
   - If you see uncovered parts of the code, you know where to start writing tests.
@@ -66,7 +66,7 @@ Each time you experience a timeout, consider doubling this time, e.g. replacing 
   - While it cannot guarantee that your code is bug free, it can catch many things that simple test coverage doesn't.
   
 
-# Testing Strategies
+## Testing Strategies
 
 Sometimes a developer can get lost in a sea of failing tests (backend or frontend), and get get really frustrated and unable to make progress.
 
@@ -93,10 +93,10 @@ In that situation, consider the following strategy:
   - it passes all of the unit tests (`mvn test` for backend, `npm test` for the frontend)
   - 100% on both test coverage (jacoco/coverage) and mutation coverage (pitest/stryker) 
 
-# Flaky Tests
+## Flaky Tests
 
 The term *flaky tests* refers to tests that have an unpredictable outcome. Typically, these tests sometimes pass and sonetimes fail, even when neither the test has changed, nor has the code being tested changed.
 
-## Articles about flaky tests
+### Articles about flaky tests
 
 * <https://semaphoreci.com/blog/flaky-react>

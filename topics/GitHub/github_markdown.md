@@ -8,7 +8,9 @@ indent: true
 category_prefix: "Git/Github: "
 ---
 
-# Emacs Tip
+# {{page.title}}
+
+## Emacs Tip
 
 If you have lots of images in your Markdown that were the result of
 pasting images into `.md` files in GitHub that look like this:

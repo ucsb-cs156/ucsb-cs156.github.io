@@ -9,10 +9,10 @@ indent: true
 
 # {{page.title}}
 
-# Basics
+## Basics
 The basics of the `@Nested` annotation are well-covered by Baeldung here: https://www.baeldung.com/junit-5-nested-test-classes
 
-# Spring and CS156-specific Notes
+## Spring and CS156-specific Notes
 For our purposes, nested annotations are useful when attempting to test a class that requires multiple different configuration annotations to test fully.
 
 For example, if I had a class that had a different `Bean` for two separate profiles, I could test it in one file like so:

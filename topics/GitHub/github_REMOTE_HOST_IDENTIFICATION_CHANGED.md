@@ -7,6 +7,8 @@ description:  "The scary message and what to do about it"
 indent: true
 ---
 
+# {{page.title}}
+
 If you've used ssh to connect to GitHub in the past (specifically, before 05:00 UTC on March 24, 2023)
 then the first time you connect to GitHub using ssh after 05:00 UTC on March 24, 2023 (e.g. doing a `git clone`, `git pull` or
 `git push` operation), you'll get this scary message:
@@ -33,11 +35,11 @@ and the repository exists.
 
 The rest of this page explains why this is happening, and what to do to fix it.
 
-# Why is this happening?
+## Why is this happening?
 
 Basically, someone at GitHub goofed, and they had to update their public/private key pair: <https://github.blog/2023-03-23-we-updated-our-rsa-ssh-host-key/>
 
-# How to fix it
+## How to fix it
 
 On the system where you are trying to use GitHub (be that CSIL, or your own machine), you need to locate a file called `known_hosts`.
 
@@ -71,7 +73,7 @@ Are you sure you want to continue connecting (yes/no/[fingerprint])?
 
 This is the dialog that recreates the correct line to put in the `known_hosts` file.
 
-# A few more little security details
+## A few more little security details
 
 Should we have just said `yes` to that dialog?  Well, it depends.
 

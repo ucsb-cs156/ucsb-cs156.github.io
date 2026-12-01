@@ -17,7 +17,7 @@ Before you set up your first Google OAuth application you need to do these one-t
 
 If you've already done these, then you are ready to set up a Google OAuth app so that you can get a `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` as described below:
    
-# Steps
+## Steps
 
 1. Login to the Google Developer Console at <https://console.cloud.google.com/>
    - You probably want to open this in a separate tab so that you can still see these instructions.

@@ -8,6 +8,8 @@ indent: true
 category_prefix: "git: "
 ---
 
+# {{page.title}}
+
 Sometimes you are going to merge a pull request, and you see this:
 
 <img width="1014" alt="image" src="https://user-images.githubusercontent.com/1119017/154364581-a88d01e5-665d-45ef-911d-9dba6903aae4.png">

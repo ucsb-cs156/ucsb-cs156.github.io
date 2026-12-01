@@ -8,6 +8,8 @@ indent: true
 category_prefix: "Maven: "
 ---
 
+# {{page.title}}
+
 In a Maven `pom.xml`, the author specifies dependencies such as:
 
 ```
@@ -36,14 +38,14 @@ These typically have version numbers specified.  How do you know which version t
 
 Here are two ways:
 
-# Getting Versions from Maven Central
+## Getting Versions from Maven Central
 
 At this site, you can search for dependencies and plugins and find the various versions, along with the Maven xml element to copy past and
 put into your `pom.xml`:
 
 * <https://mvnrepository.com/repos/central>
 
-# A plugin to help manage dependency versions
+## A plugin to help manage dependency versions
 
 This plugin helps manage dependency versions:
 
@@ -53,7 +55,7 @@ This Stack Overflow answer offers one example of how to use it:
 
 * <https://stackoverflow.com/a/19324681>
 
-# Using the `org.codehaus.mojo.versions-maven-plugin`
+## Using the `org.codehaus.mojo.versions-maven-plugin`
 
 (These instructions are from <https://stackoverflow.com/a/19324681>)
 

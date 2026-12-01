@@ -8,6 +8,8 @@ category_prefix: "Design Patterns: "
 indent: true
 ---
 
+# {{page.title}}
+
 See:
 * HFDP Chapter 1
 * `java.util.Comparator` as an example: <https://www.journaldev.com/1754/strategy-design-pattern-in-java-example-tutorial>

@@ -19,14 +19,14 @@ being webapps (based on HTML5) and mobile apps, i.e. Android).
 But, if one accepts that notion of developing GUIs on a desktop as a reasonable thing to do, then JavaFX seems preferable to
 Swing. 
 
-# Tutorials
+## Tutorials
 * Oracle's official JavaFX tutorial <https://docs.oracle.com/javafx/2/get_started/jfxpub-get_started.htm>
 * Quora answer with list of tutorials <https://www.quora.com/What-are-the-best-tutorials-to-learn-JAVAFX>
 * <http://www.javafxtutorials.com/>
 * <http://www.guigarage.com/javafx-training-tutorials/>
 * <http://www.canoo.com/blog/2013/01/08/learning-javafx-by-example/>
 
-# Discussion of whether JavaFX is worth learning, dead or not, etc.
+## Discussion of whether JavaFX is worth learning, dead or not, etc.
 
 * <https://www.quora.com/Is-JavaFX-worth-learning>
 * <http://code.makery.ch/blog/javafx-vs-html5/>

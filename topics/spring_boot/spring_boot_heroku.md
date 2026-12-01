@@ -8,7 +8,9 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
-# Error: `failed to bind to $PORT within 90 seconds`
+# {{page.title}}
+
+## Error: `failed to bind to $PORT within 90 seconds`
 
 Symptom:
 
@@ -19,7 +21,7 @@ Symptom:
 2019-11-21T00:07:44.939776+00:00 heroku[web.1]: Process exited with status 137
 ```
 
-## Solution: 
+### Solution: 
 
 In `src/main/resources/application.properties` you need:
 

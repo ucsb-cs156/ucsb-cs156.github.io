@@ -6,16 +6,18 @@ title: Mocking APIs
 description:  "Mocking the backend for a React component that expects one"
 ---
 
+# {{page.title}}
+
 Sometimes you may have a React component in your storybook that make calls to a backend API, and will not function properly if that API
 is unreachable.
 
 Just as we mock backend API endpoints in unit tests for React components, we can do the same in React Storybook.
 
-# Using Axios
+## Using Axios
 
 * <https://rafaelrozon.medium.com/mock-axios-storybook-72404b1d427b>
 
-# Other approaches
+## Other approaches
 
 Here are some articles on how to do it in various ways:
 

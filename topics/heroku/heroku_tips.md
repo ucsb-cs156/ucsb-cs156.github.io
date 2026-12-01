@@ -8,7 +8,9 @@ category_prefix: "Heroku:"
 indent: true
 ---
 
-# Postgres SQL command line
+# {{page.title}}
+
+## Postgres SQL command line
 
 Use:
 

@@ -7,6 +7,8 @@ description:  "And HttpsURLConnection; a Java object for retrieving content from
 indent: true
 ---
 
+# {{page.title}}
+
 If you are trying to retrieve content via 
 [`HttpURLConnection`](https://docs.oracle.com/javase/8/docs/api/java/net/HttpURLConnection.html) or 
 [`HttpsURLConnection`](https://docs.oracle.com/javase/8/docs/api/java/net/HttpsURLConnection.html), there is
@@ -24,7 +26,7 @@ the URL works fine--and that your code can access other URLs with no trouble.
 The issue might be the `User-Agent` header.
 
 
-# When accessing a URL in code doesn't work, what do you do?
+## When accessing a URL in code doesn't work, what do you do?
 
 If you having trouble accessing web content, you may occassionally run into problem with access, where
 you get "Forbidden", or "Access Denied" or "Too many requests" errors.
@@ -77,7 +79,7 @@ at the HTTP headers that are being sent along with successful requests, and then
 a bit "dirty", and it should not be abused.    It is important to respect the terms of service and limitations of data
 providers.
 
-# As an aside, here's the same issue in Python
+## As an aside, here's the same issue in Python
 
 Incidentally, in Python this would be:
 

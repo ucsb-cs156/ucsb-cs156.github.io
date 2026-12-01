@@ -7,9 +7,11 @@ description:  "e.g. ArrayList&lt;Integer&gt; to int []"
 indent: true
 ---
 
-# A Q/A from Piazza on this topic
+# {{page.title}}
 
-## Question from Student: *Pain with Primitives*
+## A Q/A from Piazza on this topic
+
+### Question from Student: *Pain with Primitives*
 
 I'm trying to use the `ArrayList.toArray(new int[0])` method to get an array of ints for my arithmetic methods (plus, minus, etc).
  

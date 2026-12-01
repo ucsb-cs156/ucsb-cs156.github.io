@@ -7,11 +7,13 @@ description:  "step-by-step instructions"
 indent: true
 ---
 
+# {{page.title}}
+
 This workflow is used when you want to publish JavaDoc from a public repository. This will be the case when you are working on your legacy code projects, but it is NOT the case when working on your labs because those repositories are PRIVATE.
 
 If you have already been through the steps of [publishing to github pages from a private repo](https://ucsb-cs56-pconrad.github.io/topics/javadoc_publishing_to_github_pages_from_private_repo/), these instructions should seem familiar and, hopefully, simpler. If not, don't worry! You aren't missing anything.
 
-# Before Beginning
+## Before Beginning
 
 Move to the top directory of your repository (we will run ALL commands in this tutorial from this directory), and make sure you are on the correct branch. This is likely `master`, but if you are working on a legacy project, you may have your own development branch. In any case, you should NOT be on the `gh-pages` branch. To check which branch you are currently working on, you can run
 
@@ -25,7 +27,7 @@ This will pop up a list of branches, with the one you are currently on highlight
 git checkout <branch name>
 ```
 
-# Step 1: Modify or Create the Ant JavaDoc Target
+## Step 1: Modify or Create the Ant JavaDoc Target
 
 Open the `build.xml` file in your favorite text editor. Then find the javadoc target, which should start with something like:
 
@@ -59,7 +61,7 @@ Since we no longer want to copy the javadoc files to another directory, we can r
 
 To test your changes, run `ant javadoc`. This should generate a `javadoc` directory containing a bunch of HTML files.
 
-# Step 2: Modify .gitignore to Ignore the JavaDoc Directory
+## Step 2: Modify .gitignore to Ignore the JavaDoc Directory
 
 Now that we are placing our documentation in the `javadoc` directory of the current repository, we want to prevent these files from being committed to the master branch (or your working branch; see above). One of the principles of source control systems (like Git) is that machine-generated files should not be placed in source control. Since your JavaDoc files are generated automatically by `ant javadoc`, this principle applies to them. To prevent yourself from accidentally adding and committing this folder, open the file `.gitignore.` and add this on a new line at the end of the file:
 
@@ -81,7 +83,7 @@ git commit -m "<message>"
 git push origin <branch, probably master>
 ```
 
-# Step 3: Create the gh-pages Branch
+## Step 3: Create the gh-pages Branch
 
 Previously, you may have made your JavaDoc available on GitHub Pages by creating a separate public repository with a `gh-pages` branch. Now, we are going to use a `gh-pages` branch in the SAME REPOSITORY, removing the complication of copying the `javadoc` directory around. The reason we can do this now but not before is that your legacy code repositories are PUBLIC while you lab repositories are PRIVATE, and we can only use GitHub Pages from a public repository. If you are not familiar with GitHub Pages, read the introduction of [publishing to github pages from a private repo](https://ucsb-cs56-pconrad.github.io/topics/javadoc_publishing_to_github_pages_from_private_repo/) to get up to speed. Since we do not need to create a new repository in this case, we can do everything from the command line. To create a gh-pages branch, run:
 
@@ -102,7 +104,7 @@ Now that we have a `gh-pages` branch locally, we need to make sure this branch i
 git push origin gh-pages
 ```
 
-# Step 4: Make the JavaDoc Available on gh-pages
+## Step 4: Make the JavaDoc Available on gh-pages
 
 So we have a gh-pages branch and, as a result, a GitHub Pages site. However, because we removed the `javadoc` directory there is nothing on that site. Darn it! Well, now that we're on the `gh-pages` branch, we can just put the JavaDoc back, right?
 

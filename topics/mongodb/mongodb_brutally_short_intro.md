@@ -6,8 +6,10 @@ title: "MongoDB: Brutally Short Intro"
 description:  "If you have never heard of MongoDB or NoSQL databases before"
 ---
 
+# {{page.title}}
+
  
-# A brutally short intro to MongoDB
+## A brutally short intro to MongoDB
 
 This article tries to answer these questions?
 
@@ -16,11 +18,11 @@ This article tries to answer these questions?
 * What do I need to know to get started?
 
 
-## What is MongoDB
+### What is MongoDB
 
 MongoDB is a popular "NoSQL" database.  The easiest way to think of it is as a way to store JSON objects in the cloud.
 
-## Why would I want/need MongoDB instead of SQL tables
+### Why would I want/need MongoDB instead of SQL tables
 
 If you already have the ability to create database tables based on the relational database model (e.g. with an SQL-based database such as H2/Postgres,
 as illustrated with the `@Entity` and `@Repository` annotations in the example Spring projects in CMPSC 156, you may wonder why a MongoDB database is
@@ -104,7 +106,7 @@ As you can see, the overall shape of the JSON is that:
 By contrast, with MongoDB, we can just store this entire object, *as is* as a single object, what MongoDB calls a *document*.
 
 
-## Basic Terminology
+### Basic Terminology
 
 First, some basic terminology:
 
@@ -125,7 +127,7 @@ a database can have many collections, and a collection can have many documents.
     * Document (e.g. the JSON representation of a specific reddit post, e.g. )
 
 
-# What do I need to know to get started?
+## What do I need to know to get started?
 
 The basic unit of data in MongoDB is a *document*.  A document is any JSON value, which can be as simple as a scalar value (e.g. `true`, `Michelle`, `24`),
 or an array, or a deeply nested JSON object.
@@ -135,7 +137,7 @@ Documents are grouped into what are known as *Collections*.
 It's not a requirement, but a typical good practice is that all documents in a particular store documents with the same json "shape" (i.e. the same
 keys, and same nesting structure, sometimes called a JSON *schema*.
 
-# Where can I learn more?
+## Where can I learn more?
 
 There's lots more to learn about MongoDB.  Here are some resources:
 * <https://ucsb-cs156.github.io/topics/mongodb/>
@@ -143,7 +145,7 @@ There's lots more to learn about MongoDB.  Here are some resources:
 * MongoDB online course (longer): <https://learn.mongodb.com/learning-paths/introduction-to-mongodb>
 
 
-# Javadoc
+## Javadoc
 
 * [MongoDB 3.7 Javadoc](http://mongodb.github.io/mongo-java-driver/3.7/javadoc/)
 

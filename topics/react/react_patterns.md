@@ -8,6 +8,8 @@ category_prefix: "React: "
 indent: true
 ---
 
+# {{page.title}}
+
 <style>
 
 
@@ -43,7 +45,7 @@ We explains, among other things:
 
 We have a separate article for implementing a top level page
 
-# First a bit about the word *pattern*
+## First a bit about the word *pattern*
 
 We are abusing the term *pattern* a bit here.  Our usage doesn't exactly correspond to the usage of *pattern*
 as it is used in the phrase *design patterns* in discussions of software engineering.
@@ -88,32 +90,32 @@ What this does *not* have in common with the usual accepted definition of patter
 
 </details>
 
-# Implementing a data entry form
+## Implementing a data entry form
 
 * TODO: Point to react-hook-form examples in STARTER-team02
 
-## Implement a Boolean in Data Entry Form
+### Implement a Boolean in Data Entry Form
 
 <img width="579" height="278" alt="Screenshot 2025-10-30 at 6 03 28 PM" src="https://github.com/user-attachments/assets/3979464e-a09d-4b3c-83ef-164ff23b1b32" />
 
 
-# Implementing a data table
+## Implementing a data table
 
 * TODO: Point to react-bootstrap-table-next examples in STARTER-team02
 
-# Implementing a look ahead selector
+## Implementing a look ahead selector
 
 * TODO: Point to examples in STARTER-team02
 
-# Implementing a drop down selector
+## Implementing a drop down selector
 
 * TODO: Point to example in proj-ucsb-courses-search
 
-# Implementing a multiple-stage selector
+## Implementing a multiple-stage selector
 
 * TODO: Point to example in proj-ucsb-cs-las
 
-# Simple component to just factor out some HTML
+## Simple component to just factor out some HTML
 
 * TODO: Point to examples in proj-ucsb-courses-search
 

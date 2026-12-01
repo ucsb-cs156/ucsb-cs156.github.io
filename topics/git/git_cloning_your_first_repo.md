@@ -7,6 +7,8 @@ description:  "A guide for those new to git"
 indent: true
 ---
 
+# {{page.title}}
+
 The instructions below are written from the standpoint of someone that has never used git before on CSIL. 
 If you have never used git before, then just follow the instructions as given.
 
@@ -23,7 +25,7 @@ given. We'll cover ssh keys in the next lab. Above all, don't show off
 and confuse any git noobs by trying to bring up ssh keys before
 they've gotten used to the basics.
 
-### Locate your first repo
+## Locate your first repo
 
 Go back to web browser where you have github open.
 
@@ -37,7 +39,7 @@ you can use SSH.  Otherwise, choose HTTPS.
 
 You'll come back to this link in a moment.
 
-# Cloning the repo on CSIL
+## Cloning the repo on CSIL
 
 Open a shell on your CSIL account, and create a directory for your course, e.g. cs56:
 

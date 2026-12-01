@@ -11,7 +11,7 @@ description: "One time step to get started with Google Developer Console"
 Before you [set up your first Google OAuth application](/topics/oauth/oauth_google_setup.html) or do any other actions with the Google Developer
 Console, you need to **create a new project**.  This page describes how to do that.
 
-# Steps to Create a New Project
+## Steps to Create a New Project
 
 1. Navigate to <https://console.cloud.google.com/cloud-resource-manager> and login with your UCSB Google Account.
       
@@ -29,7 +29,7 @@ Console, you need to **create a new project**.  This page describes how to do th
 
    * Click `Create`
 
-# What's next
+## What's next
 
 Typical next steps are: 
 

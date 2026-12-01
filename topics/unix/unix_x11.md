@@ -22,7 +22,7 @@ to it.
 
 The way you make this happen is different on Linux, Mac, and Windows.
 
-# Linux
+## Linux
 
 If you are running a linux laptop, probably all you have to do to make things work is add the `-X` or `-Y` flag to your ssh command,
 like this:
@@ -34,7 +34,7 @@ like this:
 If you ask me the difference between the `-X` and the `-Y`, I'll just shrug and say: sometimes one works, sometimes the other.  Try one,
 and if it does work, try the other one.
 
-# Mac
+## Mac
 
 Same answer as for Linux, except on recent versions of Mac OS, you might also have to download and install XQuartz.
 
@@ -42,7 +42,7 @@ You get that from here: https://www.xquartz.org/
 
 Note that unlike most Mac Software, you really *do* need to *reboot* after you install before the software will work properly.
 
-# Windows
+## Windows
 
 For Windows, the best solution currently is a program called [MobaXTerm](http://mobaxterm.mobatek.net/).  You use this instead of PuTTY, and it all just works.
 

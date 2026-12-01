@@ -8,7 +8,9 @@ textbook: JN7
 description: "Introduction to the Java Environment"
 ---
 
-# The big picture
+# {{page.title}}
+
+## The big picture
 
 This chapter gives a good overview of the Java programming environment.
 

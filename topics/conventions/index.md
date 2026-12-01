@@ -6,6 +6,8 @@ description:  "The conventions we use in our code"
 has_children: true
 ---
 
+# {{page.title}}
+
 This part of the website explains the conventions used in various aspects of the software design life cycle in CMPSC 156.
 
 Note that these are *conventions*, not necessarily "the one true and right way".  Each software development organization will have its

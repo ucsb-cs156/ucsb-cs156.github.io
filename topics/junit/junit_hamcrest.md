@@ -11,7 +11,7 @@ indent: true
 
 Hamcrest Matchers are an alternative to the ordinary style of writing asserts for JUnit testing.
 
-# Using Hamcrest with Maven
+## Using Hamcrest with Maven
 
 ```xml
 <project>
@@ -26,7 +26,7 @@ Hamcrest Matchers are an alternative to the ordinary style of writing asserts fo
 </project>
 ```
 
-# Using Hamcrest with Gradle
+## Using Hamcrest with Gradle
 
 ```groovy
 dependencies {
@@ -37,6 +37,6 @@ dependencies {
 }
 ```
 
-# Additional Resources
+## Additional Resources
 
 * Tutorial on using Hamcrest with JUnit <http://www.vogella.com/tutorials/Hamcrest/article.html>

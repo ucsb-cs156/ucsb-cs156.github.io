@@ -6,6 +6,8 @@ title: "vscode: CR/LF"
 description:  "CR/LF issues with VS Code, especially on Windows and WSL"
 ---
 
+# {{page.title}}
+
 There are different conventions on different systems for line endings.
 
 | Symbol | Name | Escape Sequence | ASCII/Unicode Value | Control Char |
@@ -18,7 +20,7 @@ There are different conventions on different systems for line endings.
 * Windows systems usually put a CR followed by an LF at the end of every line.
 * With WSL, it's anyone's guess.
 
-# Why do we care?
+## Why do we care?
 
 This can create havoc.  One thing we do in this course that is particularly vulnerable to this 
 problem is the way we set environment variables for Heroku by doing:
@@ -31,7 +33,7 @@ If the `.env` file has `LF` line endings, this works fine.  But if it has `CR/LF
 it will not work; you'll get an extra newline character at the end of every variable value, and this
 causes OAuth to simply not work.
 
-# How to fix it
+## How to fix it
 
 Fortunately, in VSCode, there's a handy way to tell which line endings a file is using.
 
@@ -49,7 +51,7 @@ If you click on that LF, you can switch the line endings.  A pop-up appears at t
 <img alt="CRLF vs LF selector box in VS code" src="https://user-images.githubusercontent.com/1119017/150618113-270e8ac4-2977-4bcd-b940-ffe1ad339eec.png" width="500" />
 
 
-# Why is it is like this?
+## Why is it is like this?
 
 This is a throwback to the very early days of computing.
 

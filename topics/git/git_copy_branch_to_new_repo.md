@@ -7,9 +7,11 @@ description:  "Creating a new repo with a branch from another repo"
 indent: true
 ---
 
+# {{page.title}}
+
 Thanks for Chris Hundhausen for writing this up.  Additional notes added by P. Conrad
 
-# Copying a Branch from a Repo to a Branch in Another Repo
+## Copying a Branch from a Repo to a Branch in Another Repo
 
 Sometimes, you might want to establish a new repository whose main branch points to a copy of a branch (“desired-branch”) 
 from another repository (the “source” repository). 

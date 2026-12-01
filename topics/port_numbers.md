@@ -29,7 +29,7 @@ Here's what you should know about port numbers for working with web servers (or 
   to use port 8080.  However, sometimes other ports are used, including 3000, 4000, 5000, 8000, or 8081.    You can use any port number
   as long as it isn't being used for another purpose.
   
-# Error `Port already in use`  
+## Error `Port already in use`  
   
 On any given host, only one process can use a port at a time.  So if you already have a webserver running on 8080 in one window, and
 you try to start up a second one, you'll get an error message such as `Port already in use`.  
@@ -38,7 +38,7 @@ Solutions:
 * Shut down the other process before starting a new one using the same port
 * Use a different port
 
-# Ports and Spring Boot
+## Ports and Spring Boot
 
 When running a Spring Boot server, we typically define the port to be used in the file `src/main/resources/application.properties` with the following
 line of code:

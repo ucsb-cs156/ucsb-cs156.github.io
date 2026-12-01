@@ -8,6 +8,8 @@ category_prefix: "React: "
 indent: true
 ---
 
+# {{page.title}}
+
 React Hook Form is a library for creating forms in React.
 
 Documentation: <https://react-hook-form.com/get-started/>

@@ -7,6 +7,8 @@ description:  "Logging in via ssh without a password"
 indent: true
 ---
 
+# {{page.title}}
+
 This article explains how you can set things up to automatically login to your CSIL account without having to type a password.
 
 This is a tradeoff off between convenience and security:
@@ -16,7 +18,7 @@ This is a tradeoff off between convenience and security:
 
 So proceed at your own risk.
 
-# Background
+## Background
 
 To connect to the CSIL machines from Linux, you just use the `ssh` command at command line.
 
@@ -28,7 +30,7 @@ In general, this works for any `username@host` (e.g. `username@host`).
 
 Normally, this will prompt you for a password.  If you follow the instructions below, the password prompt goes away.
 
-# First, generate a public/private key pair
+## First, generate a public/private key pair
 
 If you already have a public/private key pair, you'll see it when you use `ls ~/.ssh` as the files `id_rsa` and `id_rsa.pub`. For example:
 
@@ -44,7 +46,7 @@ If you don't already have one, use the command `ssh-keygen` to create one.   If 
 * If you want to learn more about the other options available to you, you can do a web search on `ssh public private key` and there are many articles that will explain the various 
 options.
 
-# Next, login to CSIL (or whatever the target machine is)
+## Next, login to CSIL (or whatever the target machine is)
 
 You'll need to login at least once the old fashioned way.  You need to go to the `~/.ssh` directory on the target machine.
 
@@ -79,7 +81,7 @@ chmod 600 ~/.ssh/authorized_hosts
 
 At this point, you should be able to ssh from your laptop to CSIL without having to type in a password.
 
-# For more information
+## For more information
 
 Here are several articles with more details.  The above instructions are just one approach; there are others, as you'll learn if you do the reading below.
 

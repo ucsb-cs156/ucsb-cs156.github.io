@@ -13,7 +13,7 @@ code_branch: ex15
 
 {% include student_tutorial_header.html %}
 
-# NOTE: NOT YET UPDATED FOR JAVA 17 and JUNIT 5 (TODO for W22, 01/05/22)
+## NOTE: NOT YET UPDATED FOR JAVA 17 and JUNIT 5 (TODO for W22, 01/05/22)
 
 
 In ex14, we looked at implementing the `java.lang.Comparable<T>` interface.  This allows us to define what Java calls a *natural order* for a class.   
@@ -42,7 +42,7 @@ In our first attempt at a comparator, we'll define it as a separate named class.
 
 But, for this exercise, defining it as a separate named class will give us a good basis to understand how a comparator works, using methods that are familiar to us.
 
-# Looking Ahead
+## Looking Ahead
 
 Our `Student` class is kind of boring at the moment; it just has `name` and `perm`; and we've already built ways to sort on both of those.
 

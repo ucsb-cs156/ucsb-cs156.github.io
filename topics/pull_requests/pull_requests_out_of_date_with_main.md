@@ -94,7 +94,7 @@ Neither button moves `main`. Both only move the `feature` pointer. The differenc
 
 <img width="680"  alt="Commit graph after Update with merge commit: new commit U has parents B and N2; feature now points to U; main still points to N2" src="https://github.com/user-attachments/assets/f18da5f4-412f-4f15-8446-f88ed28aa20c" />
 
-**Update with merge commit**
+#### Update with merge commit
 - GitHub creates one new commit, `U`, with two parents: `B` (your old tip) and `N2` (current `main`).
 - `feature` moves from `B` to `U`. Since `U` is a child of `B`, this is a normal forward move.
 - `A` and `B` are unchanged and keep their SHAs. `M` stays in your branch's history as the place where you forked.
@@ -102,7 +102,7 @@ Neither button moves `main`. Both only move the `feature` pointer. The differenc
 
 <img width="680"  alt="Commit graph after Update with rebase: copies A′ and B′ follow N2; feature now points to B′; original A and B remain but no branch points to them" src="https://github.com/user-attachments/assets/f657f707-bb9d-46b0-af24-7ac300bc0e13" />
 
-**Update with rebase**
+#### Update with rebase
 - GitHub replays your changes on top of `N2`. This creates new commits `A′` and `B′`. They have the same diffs and messages as `A` and `B` but different SHAs, because their parents are different.
 - `feature` moves from `B` to `B′`. `B` is not an ancestor of `B′`, so this is a force-push style update.
 - `A` and `B` still exist, but no branch points to them anymore. `M` is no longer special for your branch. As far as `feature` is concerned, it's just an ordinary commit in `main`'s history.

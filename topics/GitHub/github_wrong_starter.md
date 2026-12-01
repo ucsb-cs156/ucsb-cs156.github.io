@@ -8,12 +8,14 @@ indent: true
 category_prefix: "github:"
 ---
 
+# {{page.title}}
 
-# Help! I pulled from the wrong starter
+
+## Help! I pulled from the wrong starter
 
 Here is an example of what it might look like if you pulled from the wrong starter repo, and *how to fix it*.
 
-# First, the part that's correct
+## First, the part that's correct
 
 Here, we clone a `jpa01-fakeStudent` repo, and we see that the `origin` remote is correct:
 
@@ -28,7 +30,7 @@ origin	git@github.com:ucsb-cs156-s22/jpa01-fakeStudent.git (push)
 pconrad@Phillips-MacBook-Pro jpa01-fakeStudent % 
 ```
 
-# Now, we set up the wrong starter
+## Now, we set up the wrong starter
 
 We intended to set up STARTER-jpa01 as our starter, but instead we set up STARTER-jpa00:
 
@@ -46,7 +48,7 @@ Ouch!   `starter` refers to `git@github.com:ucsb-cs156-s22/STARTER-jpa00.git ` w
 
 We can see that when we type `git remote -v`
 
-# Doubling down
+## Doubling down
 
 Now suppose we double down on the error and populate the repo with the wrong code
 
@@ -81,7 +83,7 @@ Now, the wrong code is in our repo.  What to do!?!?  Should we just delete the r
 
 We could.  But there's a better way.
 
-# Fixing it
+## Fixing it
 
 The first step in fixing it is to remove the old remote:
 
@@ -112,7 +114,7 @@ pconrad@Phillips-MacBook-Pro jpa01-fakeStudent %
 
 Hooray! The `starter` remote now points to the right place!
 
-# But I still have the wrong code?!?
+## But I still have the wrong code?!?
 
 First, we need to be on the `main` branch:
 

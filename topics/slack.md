@@ -12,7 +12,7 @@ Slack ([slack.com](https://slack.com)) is a chat-based communication tool for te
 In this course, we are trying to mirror real-world practice where practical, so we'll be using Slack rather than tools that are more oriented towards 
 academic courses (e.g. Piazza.) 
 
-# `#help-lecture-discussion`
+## `#help-lecture-discussion`
 
 When posting to help lecture discussion, it is helpful if you can include things like the following.
 * A brief description of what you are trying to do

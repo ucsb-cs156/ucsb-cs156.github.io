@@ -8,6 +8,8 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
+# {{page.title}}
+
 
 When writing tests for Spring Boot controllers, one thing to keep in mind is that any of the modules that the controller depends on via *dependency injection* have to be
 provided for in backend tests.

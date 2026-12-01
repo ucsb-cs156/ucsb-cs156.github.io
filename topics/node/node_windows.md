@@ -8,11 +8,13 @@ indent: true
 category_prefix: "Node: "
 ---
 
+# {{page.title}}
+
 _Note that these instructions may be slightly outdated, as they were written in March / April for CS 48, but they should stil work. We're working on verifying that these instructions are still up-to-date._
 
 There are various methods of using Node on Windows:
 
-# Windows (via Command Prompt)
+## Windows (via Command Prompt)
 
 This method is the simplest to setup, but restricts you to using Node in the Windows Command Prompt.
 
@@ -24,7 +26,7 @@ You should now be able to open a Command Prompt window and run `node` and `npm` 
 
 **Keep in mind that Command Prompt does not support most UNIX commands.** As a result, Node scripts that utilize system commands (like the setup script in CS 48's [demo-nextjs-app](https://github.com/ucsb-cs48-s20/demo-nextjs-app)) will not run properly. Because of this, we strongly discourage this method and recommend one of the other methods.
 
-# Windows (via Git Bash)
+## Windows (via Git Bash)
 
 This method requires you to install one additional program, but gives you the ability to use Node in a UNIX-like environment with access to a limited number of UNIX commands.
 
@@ -42,7 +44,7 @@ After installing both Node and Git, open Git Bash and run `node -v` and `npm -v`
 
 You should now be able to open a Git Bash window and run `node`, `npm`, and basic UNIX commands as usual. 
 
-# Windows Subsystem for Linux (WSL)
+## Windows Subsystem for Linux (WSL)
 
 For users who are looking to use Node with packages installed from package managers (such as `apt-get` for Ubuntu/Debian) and use the  full suite of UNIX commands, we recommend using Windows Subsystem for Linux (WSL).
 
@@ -60,7 +62,7 @@ After installing, run `node -v` and `npm -v` to verify that the version numbers 
 
 You should now be able to open your Linux distribution and run `node`, `npm`, and UNIX commands as usual. 
 
-## Alternative WSL installation method
+### Alternative WSL installation method
 
 If the above method didn't work, one alternative method for installing Node on WSL is to use the Node Version Manager (`nvm`). 
 

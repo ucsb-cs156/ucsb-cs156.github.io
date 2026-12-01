@@ -7,6 +7,8 @@ description:  "\\n isn't as portable as you might like"
 indent: true
 ---
 
+# {{page.title}}
+
 ## The short version
 
 The `"\n"` character represents a newline on some systems, but other systems have different newline conventions.

@@ -6,6 +6,8 @@ title: "Agentic AI: Claude"
 description:  "Using Claude for Agentic AI"
 ---
 
+# {{page.title}}
+
 
 ## How can you give Claude standing instructions
 

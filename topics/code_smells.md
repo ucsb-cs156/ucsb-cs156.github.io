@@ -20,7 +20,7 @@ Since that time, the phrase "code smell" has taken on a much broader sense: basi
 Ok, maybe that was a bit snarky. The point is that "code smell" originally had a very technical, specific meaning, and it would be
 nice to to reclaim some of that meaning.
 
-# A Refactoring Exercise
+## A Refactoring Exercise
 
 You are invited, at various stages in the evolution of your project, 
 to take on a refactoring exercise as a team.

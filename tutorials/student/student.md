@@ -1,7 +1,11 @@
 ---
+title: "Student Tutorial: Table of Contents"
 topic: "Student"
+nav_exclude: true
 description: "A class for students, and starting point for learning Java, and the Maven-based Java toolchain"
 ---
+
+# {{page.title}}
 
 <div class="github-preview-only">On website: https://ucsb-cs156.github.io/tutorials/student/</div>
 

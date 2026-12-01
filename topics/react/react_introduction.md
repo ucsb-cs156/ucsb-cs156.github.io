@@ -8,13 +8,15 @@ category_prefix: "React: "
 indent: true
 ---
 
+# {{page.title}}
+
 This page is not intended to be a full React tutorial, but a brief overview of some of the 
 most important things you need to have at your finger tips when working with React code.
 
 
 For a good React tutorial, visit: <https://beta.reactjs.org/learn>
 
-# What is a React Component?
+## What is a React Component?
 
 * A React Component is portion of a User Interface.
 * By convention, it has a name that starts with a capital letter (e.g. `StudentList`, `CourseForm`, `AdminPage`).
@@ -39,7 +41,7 @@ Here are just a few of the components on this page:
   -  The footer for the page:  [`main/components/Footer/AppFooter.js`](https://github.com/ucsb-cs156-s21/proj-ucsb-courses-search/blob/main/javascript/src/main/components/Footer/AppFooter.js), which is included in `main/App.js`
  
 
-# We use function based components, not class based
+## We use function based components, not class based
 
 React Components can be written in two ways:
 * Class based, with a structure where they inherit from `Component`, have constructors, and methods such as `componentDidMount`, and `componentDidUpdate`.  
@@ -48,7 +50,7 @@ React Components can be written in two ways:
   - *This is the style of React component we generally use in CMPSC 156*.
   - This style of component uses *hooks*, which we'll explain more in detail at a later stage.
 
-# New React Components go under `javascript/src/main/components` and  `javascript/src/main/pages`
+## New React Components go under `javascript/src/main/components` and  `javascript/src/main/pages`
 
 New components should be placed in:
 * `javascript/src/main/components` for all nearly all components (i.e. those that represent a portion of a page).
@@ -68,7 +70,7 @@ as shown in these examples:
 {:.table .table-sm .table-striped .table-bordered}
 
 
-# Basic Outline of a Component
+## Basic Outline of a Component
 
 Here is a basic outline of a component that just displays a HTML `<h2>` heading element with text in it.
 
@@ -141,7 +143,7 @@ render() {
 }
 ```
  
-# New Components should have tests, and stories 
+## New Components should have tests, and stories 
  
 When adding a file for a new component such as `src/main/components/General/Header.js`, you should also add:
 * A file with tests for that component, e.g. `src/test/components/General/Header.test.js`
@@ -151,7 +153,7 @@ When adding a file for a new component such as `src/main/components/General/Head
   The MDX format is a lot more expressive, and is recommended for new components. Some older stories may have been
   written in the JS format.
 
-# Writing a test 
+## Writing a test 
 
 Here's a very simple example test for our Header component.  You run the test in the `javascript` directory using `npm test`:
 
@@ -172,7 +174,7 @@ describe("Header tests", () => {
 });
 ```
 
-# Writing a story
+## Writing a story
 
 Here's a simple example of a Story file written in JavaScript.  You check the storybook using `npm run storybook`.  
 
@@ -255,7 +257,7 @@ A second example:
 </Canvas>
 ```
 
-# Next Steps
+## Next Steps
 
 Read the [article on common React component pattern in our Code Base](https://ucsb-cs156.github.io/topics/react_patterns/).  It explains, among other things:
 * Implementing a data entry form

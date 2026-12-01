@@ -7,13 +7,15 @@ category_prefix: "React: "
 has_children: true
 ---
 
+# {{page.title}}
+
 Main page: <https://reactjs.org/>
 
-# React Learning Resources 
+## React Learning Resources 
 
 **Important**: These resources available to UCSB students/faculty/staff by **first** logging in at https://bit.ly/ucsb-or **then** navigating to the links below.
 
-## Online Books:
+### Online Books:
 
 Tutorials for beginners
 
@@ -28,7 +30,7 @@ Deeper Dives for folks with some React background
   - A slightly deeper dive into some of the technical concepts of React
   - Good if you already know some React, and want a deeper understanding of how the pieces work together
 
-## Video Courses:
+### Video Courses:
 
 * [React JS Masterclass - Go From Zero To Job Ready (34 hours)](https://learning.oreilly.com/videos/react-js-masterclass/9781805125549/)
   - I suggest that if you use this resources, don't necessarily expect to do all 34 hours!
@@ -38,11 +40,11 @@ Deeper Dives for folks with some React background
     - [JSX: In-Depth Introduction (12m11s)](https://learning.oreilly.com/videos/react-js-masterclass/9781805125549/9781805125549-video2_7/)
     - [Why We Need States? (10m2s](https://learning.oreilly.com/videos/react-js-masterclass/9781805125549/9781805125549-video3_1/)
 
-# React Naming Conventions
+## React Naming Conventions
 
 See: <https://maxrozen.com/guidelines-improve-react-app-folder-structure/>
 
-# Linting your react code
+## Linting your react code
 
 To check your code for style issues, you can use `eslint`.
 

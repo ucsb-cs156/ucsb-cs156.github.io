@@ -13,7 +13,7 @@ code_branch: ex06
 
 {% include student_tutorial_header.html %}
 
-# Overview
+## Overview
 
 In this example we add Jacoco for computing *test case coverage*,
 which is also known as *code coverage*.
@@ -73,7 +73,7 @@ for teams to work together, as well as for course staff
 to see the reports of students, we can use a service
 called `codecov.io`.   In the next step, we'll configure that.
 
-# Configuring for Codecov.io
+## Configuring for Codecov.io
 
 Codecov.io is a commerical service
 that enables users to upload code coverage reports
@@ -133,7 +133,7 @@ To enable codecov for our repo, there are several steps.
   Adding this token gives your GitHub Action the permission it needs to upload code coverage results to https://codecov.io.
 
 
-# Modifying the `pom.xml` to produce a code coverage report
+## Modifying the `pom.xml` to produce a code coverage report
 
 To get a code coverage report uploaded to Codecov,
 we need to add some code to the `.github/workflows/maven.yml` file.
@@ -212,7 +212,7 @@ Codecov:
         run: bash <(curl -s https://codecov.io/bash)
 ```
 
-# Seeing your code coverage report
+## Seeing your code coverage report
 
 Once everything above is done, you should be able to
 see a code coverage report by doing one of two things:

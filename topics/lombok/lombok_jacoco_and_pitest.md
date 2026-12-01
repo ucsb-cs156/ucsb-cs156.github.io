@@ -8,6 +8,8 @@ category_prefix: "Lombok: "
 indent: true
 ---
 
+# {{page.title}}
+
 When Lombok generates code, we shouldn't really need to write tests for that code.  That would be testing Lombok, and that's not really our job (that's the job of the 
 Lombok developers.)
 

@@ -6,6 +6,8 @@ description:  "Integrated tools to group, merge, archive, and compare coverage r
 has_children: true
 ---
 
+# {{page.title}}
+
 The website <https://codecov.io> is a commerical tool (free for open source, and free to students for closed source through the 
 [GitHub Student Developer Pack](https://education.github.com/students) that provides 
 integrated tools to group, merge, archive, and compare coverage reports.

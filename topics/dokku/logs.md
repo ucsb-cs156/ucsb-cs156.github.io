@@ -6,6 +6,8 @@ title: "Logs"
 description:  "How to get access to logs to see the console output from the backend"
 ---
 
+# {{page.title}}
+
 For access to the logs for an app running on dokku:
 
 * ssh into `dokku-xx.cs.ucsb.edu`

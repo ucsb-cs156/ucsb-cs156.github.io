@@ -7,6 +7,8 @@ description:  "That message that says blah.java uses unchecked or unsafe operati
 indent: true
 ---
 
+# {{page.title}}
+
 What do you do when you get this message after doing `ant compile`?
 
 ```
@@ -16,7 +18,7 @@ compile:
     [javac] Note: Recompile with -Xlint:unchecked for details.
 ```
 
-# How do you `Recompile with -Xlint:unchecked` 
+## How do you `Recompile with -Xlint:unchecked` 
 
 The error message says to `Recompile with -Xlint:unchecked` but how?
 
@@ -36,7 +38,7 @@ The error message says to `Recompile with -Xlint:unchecked` but how?
      </javac> 
    ```
 
-# Then what happens?
+## Then what happens?
 
 Here's the output of runing via the first method (simple `javac`).   
 
@@ -77,7 +79,7 @@ Total time: 0 seconds
 ```
 
 
-# What's the underlying problem?
+## What's the underlying problem?
 
 The underlying problem will vary dependig on your specific code. 
 
@@ -98,6 +100,6 @@ With these changes, we get a clean compile.
 
 
 
-# More information
+## More information
 
 * <https://stackoverflow.com/questions/23749786/uses-unchecked-or-unsafe-operations>

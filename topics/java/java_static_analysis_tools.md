@@ -7,6 +7,8 @@ description:  "Tools that analyze source code without running it"
 indent: true
 ---
 
+# {{page.title}}
+
 Let's start with the definition of static analysis, and then a pragmatic definition.
 
 Definition: static analyzers are programs that tells us something about some program's source code without running it.   
@@ -33,13 +35,13 @@ Static analysis can:
   that should perhaps be refactored into multiple methods for readability?
 * and much more.
 
-# How can I run static analysis on my Java code?
+## How can I run static analysis on my Java code?
 
 One tool that you can use for open source projects in Java is called [Codacy](java_codacy.md).  Click the link to learn more.
 
 For languages other than Java, see: [pconrad-webapps static analysis](http://pconrad-webapps.github.io/topics/static_analysis/)
   
-# Some theory: the halting problem.
+## Some theory: the halting problem.
 
 Static analysis tools examine your source code without actually running it.
 

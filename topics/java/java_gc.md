@@ -7,6 +7,8 @@ description:  "How and when does memory allocated on heap get reused?"
 indent: true
 ---
 
+# {{page.title}}
+
 In C/C++ programming, one of the trickiest things to keep track of is making sure that your program doesn't have a memory leak.
 In conventional C/C++ programming, every time you allocate memory on the heap with `new` (in C++) or `malloc()` (in C), The programmer is responsible for manually deallocating it at the correct time
 with either `delete` (in C++) or `free()` (in C).  (Side note: some more modern features of C++11 and C++14 provide features such as those in Java described below, which 
@@ -33,7 +35,7 @@ In C/C++ the existence of garbage is the very definition of "memory leak".  But 
 frees those objects.    When it frees those objects, it also frees any objects to which those objects refer (recursively), essentially doing automatically
 what we have to do manually when writing a C++ destructor.
 
-## Do objects eligible for garbage collection get recycled immediately? NO.
+### Do objects eligible for garbage collection get recycled immediately? NO.
 
 IMPORTANT POINT: Just because an object becomes eligible for garbage collection does NOT mean that it immediately gets garbage collected.
 
@@ -51,7 +53,7 @@ collection.
 Having said that, there are some hacks we can do to try to "force" garbage collection to happen so that we can get a peek under the hood and
 see what is going on.  More on that at this article: [Java: Garbage Collection: Under the Hood](/topics/java_gc_under_the_hood/)
 
-## Homework Exercises and Exam Questions related to Java Garbage Collection
+### Homework Exercises and Exam Questions related to Java Garbage Collection
 
 In order to check students' understanding of garbage collection, the Head First Java textbook has an exercise related to Garbage Collection
 in which you are asked to determine the order in which objects become eligible for garbage collection.
@@ -59,6 +61,6 @@ in which you are asked to determine the order in which objects become eligible f
 Note that the wording here is important&mdash;we say *"become eligible for garbage collection"* rather than "*get garbage collected*", because
 in fact, as we noted above, the JVM is free to implement garbage collection in many different ways.    
 
-# More information
+## More information
 
 * <https://www.lucidchart.com/techblog/2017/10/30/the-dangers-of-garbage-collected-languages/?utm_content=buffer56941&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer>

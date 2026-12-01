@@ -6,4 +6,6 @@ title: "Gauchospace: Defining Groups:"
 description:  "uploading groups to Gauchospace from a CSV"
 ---
 
+# {{page.title}}
+
 TBD

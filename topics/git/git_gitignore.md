@@ -7,6 +7,8 @@ description:  "What they are for and what to put in them"
 indent: true
 ---
 
+# {{page.title}}
+
 The `.gitignore` file is a hidden file in a Git repository that tells Git which files should NOT be committed to the repository.
 
 Examples of files that should NOT be committed:
@@ -43,7 +45,7 @@ A few useful ones for this course:
 * [Java](https://github.com/github/gitignore/blob/master/Java.gitignore)
 * [Maven](https://github.com/github/gitignore/blob/master/Maven.gitignore)
 
-# A candidate `.gitignore` for CS56 Maven Projects
+## A candidate `.gitignore` for CS56 Maven Projects
 
 ```
 # Emacs/vim

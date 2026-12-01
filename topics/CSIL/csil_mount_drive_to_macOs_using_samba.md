@@ -7,14 +7,16 @@ description:  "Remotely Mount your CSIL drive to your MacOS system via cifs/smb 
 indent: true
 ---
 
-# Accessing CSIL Drive from MacOS using SAMBA
+# {{page.title}}
+
+## Accessing CSIL Drive from MacOS using SAMBA
 
 To mount CSIL drive onto your MacOS machine, you must on the UCSB network. If you are on your own local network you can use the `UCSB Pulse Secure VPN`. 
 
 Video instructions: <https://youtu.be/FTlxjhjwbt0>
 
 
-## UCSB Pulse Secure VPN
+### UCSB Pulse Secure VPN
 *Note: You can skip this step if you are on the `eduraom` or `ucsb wireless web` network*
 
 To download, install, and run the USCB Pulse Secure VPN  follow download link below and the guide created by the [UCSB IT](https://www.it.ucsb.edu/) department.  
@@ -26,7 +28,7 @@ Here is the link to the [Guide](https://www.it.ucsb.edu/pulse-secure-vpn-client-
 Once we have our VPN running we can mount our csil drive to our local machine.
 
 
-## Mount Drive Using Samba
+### Mount Drive Using Samba
 
 To mount your csil drive simply open this link **[smb://samba.engr.ucsb.edu](smb://samba.engr.ucsb.edu)** in your finder. 
 Or follow the ucsb [Engineering documentation](https://doc.engr.ucsb.edu/pages/viewpage.action?pageId=3342386) to do it manually. 

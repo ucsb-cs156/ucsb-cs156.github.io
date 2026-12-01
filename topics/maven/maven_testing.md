@@ -7,6 +7,8 @@ description:  "Doing JUnit testing and other testing using mvn test, mvn verify,
 indent: true
 ---
 
+# {{page.title}}
+
 
 To run JUnit tests with Maven, we typically type:
 

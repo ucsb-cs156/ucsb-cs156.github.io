@@ -6,16 +6,18 @@ description: "Textbooks used in CMPSC 156"
 has_children: true
 ---
 
+# {{page.title}}
+
 ## "Required" Textbooks Used This Quarter
 
 
 
 
-## Other Useful Textbooks
+### Other Useful Textbooks
 
 
 
-# Note about the textbooks for the course
+## Note about the textbooks for the course
 
 The textbooks for this course are available in "full text", at no charge, to UCSB students (see below).
 
@@ -26,13 +28,13 @@ If you login at a time when "too many" folks from across the UC System (yes, all
 The books tend to be much less expensive than
 traditional textbooks, so if you can afford it, there is benefit to purchasing your own physical copy.
 
-## How to access the textbooks online
+### How to access the textbooks online
 
-### Official way
+#### Official way
 
 [The UCSB Libary Page for the O'Reilly for Higher Education library](https://www.library.ucsb.edu/research/db/918) has a link on it that says `Search Now`.  Click this link, follow the login instructions, and then search for "Head First Java" or "Java in a Nutshell".
 
-### Faster way
+#### Faster way
 
 * The easy to remember alias: <https://bit.ly/ucsb-or> can be used to jump right to the place where you get the login instructions.
 * Once you are logged in, these easy to remember aliases will get to you to the textbooks for the course:

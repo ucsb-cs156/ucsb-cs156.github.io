@@ -8,6 +8,8 @@ category_prefix: "React: "
 indent: true
 ---
 
+# {{page.title}}
+
 We show how to use React Router along with Spring in this demo repo:
 * <https://github.com/ucsb-cs156-f20/demo-spring-react-minimal>
 

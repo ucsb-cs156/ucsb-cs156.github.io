@@ -7,6 +7,8 @@ description:  "throw away untracked files easily"
 indent: true
 ---
 
+# {{page.title}}
+
 How to remove local untracked files from the current Git branch ([source](https://koukia.ca/how-to-remove-local-untracked-files-from-the-current-git-branch-571c6ce9b6b1))
 
 

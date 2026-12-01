@@ -7,6 +7,8 @@ category_prefix: "Lombok: "
 has_children: true
 ---
 
+# {{page.title}}
+
 Lombok is a package that allows the automatic generation of boilerplate code such as getters, setters, toString, hashCode, etc.
 
 Documentation is at <https://projectlombok.org/>

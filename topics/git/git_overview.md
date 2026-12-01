@@ -7,14 +7,16 @@ description:  "An introduction. git vs. github.com vs. github.ucsb.edu, repos, e
 indent: true
 ---
 
-# A few basics facts about git, github.com
+# {{page.title}}
+
+## A few basics facts about git, github.com
 
 In addition to learning Java, one of the major goals of this course is to get really comfortable 
 with "version control", using a tool called "git" and a website called "github.com". 
 
 
 
-# What is git and what is a repo?
+## What is git and what is a repo?
 
 The software package "git" is an example of a "version control system". (Others include SVN, Mercurial, and in a previous generations, CVS, RCS, and SCCS).
 
@@ -31,7 +33,7 @@ Keeping files in a git repository has many advantages over a plain old directory
 -   making it easier to share "works in progress" with TAs and instructors and fellow students to get help during lab, office hours, or by email
 -   making it easier to share "open source" projects with others on the internet.
 
-# What is `github.com`, and what is it's relationship to `git`
+## What is `github.com`, and what is it's relationship to `git`
 
 A git repository can be local, on your file system, or it can be
 remote on a server somewhere on the Internet. 
@@ -54,7 +56,7 @@ projects for free (via free public repositories) and makes money by
 charging users for hosting closed source projects in private
 repositories.   
 
-# GitHub Student Developer Pack
+## GitHub Student Developer Pack
 
 The GitHub Student Developer Pack is a package of free stuff that you can get if you are a university student.
 

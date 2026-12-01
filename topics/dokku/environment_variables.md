@@ -18,7 +18,7 @@ To do this, we can use this command:
 dokku config:set --no-restart my-app PRODUCTION=true
 ```
 
-# Typical configuration
+## Typical configuration
 
 Our apps typically also require you to set the environment variables for OAuth, such as these. 
 * Note that these are example values
@@ -35,7 +35,7 @@ dokku config:set --no-restart my-app ADMIN_EMAILS=phtcon@ucsb.edu,cgaucho@ucsb.e
 
 Our apps also typically require some environment variables for postgres; see this article for details: [Postgres Database](/topics/dokku/postgres_database.html) 
 
-# `PRODUCTION=true`
+## `PRODUCTION=true`
 
 The code base that we use for most of the apps in CMPSC 156 requires that you set `PRODUCTION=true` when 
 deploying on a service such as Dokku, Heroku or Render:
@@ -53,7 +53,7 @@ If this is not set, it tries to launch only the backend, expecting the frontend 
 
 </details>
 
-# `ADMIN_EMAILS=phtcon.ucsb.edu,...`
+## `ADMIN_EMAILS=phtcon.ucsb.edu,...`
 
 The code base that we use for most of the apps in CMPSC 156 requires that you set the variable `ADMIN_EMAILS` to a
 comma-separated list of emails that will be given admin privileges, e.g.
@@ -85,7 +85,7 @@ that you pin that post in your team slack channel for easy reference.
 The `ADMIN_EMAILS` value is used to determine which users have access to administrative features in the app.  One of those
 is the ability to list the users that have logged in.
 
-# Listing the Environment variables
+## Listing the Environment variables
 
 To list the environment variables for a given app, we can use 
 

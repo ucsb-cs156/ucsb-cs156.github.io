@@ -7,6 +7,8 @@ description:  "Shorter, cleaner code using anonymous functions"
 indent: true
 ---
 
+# {{page.title}}
+
 Lambda expressions were introduced in Java 8.  They provide a much cleaner syntax than previous Java versions for the solution to 
 several common programming tasks in Java. Here are some examples
 
@@ -14,11 +16,11 @@ several common programming tasks in Java. Here are some examples
 * writing event handlers for Swing GUIs
 * writing event handlers for web applications
 
-# References:
+## References:
 
 * [Oracle lesson on Lambda Expressions](https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
 
-# Example of Lambda Expressions
+## Example of Lambda Expressions
 
 One of the most common examples of lambdas expressions is to specify an instance of a class that implements the Comparator<T> interface.
   
@@ -111,7 +113,7 @@ the interface `Comparator<Dog>`.
   right hand side of the arrow (`->`).
     
     
-# Variations on Lambdas:
+## Variations on Lambdas:
 
 It all comes down to the method that you are implementing.
 

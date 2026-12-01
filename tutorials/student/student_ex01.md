@@ -15,7 +15,7 @@ code_branch: ex01
 
 (Note: updated for Java 17, 01/05/22)
 
-# Overview
+## Overview
 
 In this first article, we will first explain what the `Student` class is supposed to do, i.e. provide an abstraction for a UCSB Student   
 
@@ -27,7 +27,7 @@ This `git` repo is hosted as open source on [github.com](https://github.com), a 
 
 This lesson will not include a full discussion of git/github&mdash;just the briefest overview of the minimal information needed to make use of the code in this repo.
 
-## `Student.java`: starter code for a Java class
+### `Student.java`: starter code for a Java class
 
 The starting point `Student` class that has the minimum we need to get started, mostly in "stub" form:
 
@@ -47,14 +47,14 @@ The starting point `Student` class that has the minimum we need to get started, 
 We'll see that the built in `toString()` method is not of much use.  In the next
 example, we'll override it to make something more useful.  (Note on overriding: See https://ucsb-cs`56.github.io/topics/java_overriding_vs_overloading/ )
 
-## `Main.java`: a sample "driver" class
+### `Main.java`: a sample "driver" class
 
 We'll also provide Java code for a "driver" class with a`main` method&mdash;one that illustrates how to invoke the constructor for the `Student` class, and then invoke one or more of the methods of the object instance.
 
 That main class will illustrate how to get simple integer parameters from the command line via the `args` parameter to main (the equivalent of `argc`/`argv` in C/C++).
 
 
-# Basic description of the Student class
+## Basic description of the Student class
 
 The Student class provides an abstraction for a UCSB Student.
 
@@ -73,7 +73,7 @@ This tutorial will not try to motivate *why* we need a class for UCSB Students. 
   
 We'll assume, for now, that instances of the class are immutable, i.e. we provide a way to construct objects, and getters for name and perm, but no setters for name and perm.   We may change this assumption at some point in the tutorial.
 
-# Accessing the code from the github repo
+## Accessing the code from the github repo
 
 The example code that supports this lesson is in a repository ("repo" for short) at this link.  Note that this link is showing the branch <tt>{{page.code_branch}}</tt>, *not* the <tt>main</tt> branch of the repo.
 
@@ -95,7 +95,7 @@ between branches using the `git checkout` command; this chapter of the tutorial 
 
 For more detail, consult these articles: [git](/topics/git/), [github](/topics/github).
 
-# What are each of the files?
+## What are each of the files?
 
 Here's a brief over view of each of the files in the repo, and their purpose.
 
@@ -113,7 +113,7 @@ Here's a brief over view of each of the files in the repo, and their purpose.
 
 </div>
 
-# Simple compiling and executing with `javac` and `java` commands:
+## Simple compiling and executing with `javac` and `java` commands:
 
 
 To compile and run with simple `javac`/`java` workflow:
@@ -161,7 +161,7 @@ A few things to note:
   object to convert it to a String.
 * The `toString()` method that gets invoked here is actually part of the class `java.lang.Object`
 
-# Every class (directly or indirectly) `extends Object`
+## Every class (directly or indirectly) `extends Object`
 
 When we write `public class Foo extends Bar {` it signifies that Bar
 is the parent class of Foo, i.e. the Foo inherits from Bar.
@@ -206,7 +206,7 @@ To fix this, we need to override the toString method.  We'll do this
 in the next article, [Student: ex02](/tutorials/student_ex02/)
 
 
-## To compile and run with Maven
+### To compile and run with Maven
 
 * `cd` into the main level of the repo (the one with `pom.xml`)
 * `mvn compile` to compile (`.class` files end up under `target/classes`)

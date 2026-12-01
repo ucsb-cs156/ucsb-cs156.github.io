@@ -7,6 +7,8 @@ description:  "Remotely Mount your CSIL drive to your Windows system via cifs/sm
 indent: true
 ---
 
+# {{page.title}}
+
 
 If you have VSCode (or any other editor that you really like) installed on your own machine, but want to use it to edit files on CSIL, one way you can do that is to mount your CSIL Home directory *as if* it were a disk connected to your computer (i.e. mount it as a *network drive*.
 

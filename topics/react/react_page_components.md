@@ -8,9 +8,11 @@ category_prefix: "React: "
 indent: true
 ---
 
+# {{page.title}}
+
 A page component is a React component that represents a full page in the app.
 
-# Basic outline for page component
+## Basic outline for page component
 
 A simple Page Component looks like this:
 
@@ -67,7 +69,7 @@ class HomePage extends Component { // We don't do it this way in CMPSC 156
 }
 ```
 
-# Where to put a page component
+## Where to put a page component
 
 New page  should be placed in `javascript/src/main/pages`.
 
@@ -79,6 +81,6 @@ screen shot from the starter code for `team02` from S21, and keep them in a flat
 ![Page components from team02](team02-page-components-50pct.png)   
    
 
-# Registering page with React Router in `src/main/App.js` 
+## Registering page with React Router in `src/main/App.js` 
 
 TODO: finish this discussion

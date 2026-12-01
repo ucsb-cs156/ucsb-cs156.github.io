@@ -6,6 +6,8 @@ title: "Gauchospace: Clickable URLs"
 description:  "In assignment submissions, urls should be clickable"
 ---
 
+# {{page.title}}
+
 0. Go to the Gauchospace submisson page and click "Add submission"
 
    ![ScreenShot](https://raw.github.com/UCSB-CS56-pconrad/UCSB-CS56-pconrad.github.io/master/_topics/gauchospace_clickable_urls/step0.png)

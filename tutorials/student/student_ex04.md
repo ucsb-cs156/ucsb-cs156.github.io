@@ -13,7 +13,7 @@ code_branch: ex04
 
 {% include student_tutorial_header.html %}
 
-# Overview
+## Overview
 
 In this example we introduce JUnit 5 tests.
 
@@ -33,7 +33,7 @@ This involves three steps:
     for the project.
 - Setting up the actual test code.
 
-# Setting up the directory
+## Setting up the directory
 
 To our existing Maven directory structure, we add the
 directory `src/test/java` as shown in the diagram below.
@@ -49,7 +49,7 @@ We can create this directory with:
 
 - `mkdir -p src/test/java`
 
-# Adding the dependency
+## Adding the dependency
 
 The dependency goes into the `pom.xml` in a section called
 `dependencies`. Here's what the entire `pom.xml` looks like
@@ -104,7 +104,7 @@ The ` <scope>test</scope>` means that these jar files will only be in the `CLASS
 with testing; this is one of the reasons that Maven requires us to have separate directory
 trees for `src/main/java` and `src/test/java`.
 
-# Adding Tests
+## Adding Tests
 
 We can now add tests using JUnit.
 
@@ -184,7 +184,7 @@ We have only written one of the tests that is needed for the
 `getPerm` method; this is intentional.    Througout the tutorial,
 we are going to leave a few things out so that (a) you see what happens when we do, and (b) you have some work to try for yourself.
 
-# Running the tests
+## Running the tests
 
 To run the tests, we can use `mvn test` as shown here:
 
@@ -273,7 +273,7 @@ Now, this is good, but this still relies on us to remember to run the tests.   I
 
 (updated for JUnit 5/Java 17, 01/05/22)
 
-# The directory listing after adding tests
+## The directory listing after adding tests
 
 Note that we add a `src/test` subdirectory to put the tests in. This isn't just a "suggestion"; maven is set up to expect this directory to exist.  If you put tests under the `src/main`, then you may find that they don't compile.  
 

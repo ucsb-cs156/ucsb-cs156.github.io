@@ -12,7 +12,7 @@ indent: true
 
 This page describes the typical workflow that is used with git.
 
-# The short version
+## The short version
 
 This is explained in much more detail below, but is here at the top of the page for handy reference.
 
@@ -49,7 +49,7 @@ git push origin gh-pages
 
 The rest of this page describes "what it all means".
 
-# The details
+## The details
 
 The steps described below would be the same steps whether you were
 working with Java, C, C++, Python, or even plain text files. These are
@@ -138,7 +138,7 @@ When you "push" that commit, you are updating the REMOTE copy on github.
 
 Ok, now that we've talked through what we are about to do, let's actually do it.
 
-# Do a `git` `pull`
+## Do a `git` `pull`
 
 Normally, if we were working with other people, or perhaps doing work on more than one system (e.g. sometimes working on our laptop, sometimes our desktop machine at home and sometimes on CSIL), the first step before doing a commit is always to do a `git` `pull`. The `git` `pull` command ensures that we get the latest updates from elsewhere, in case there are any.
 
@@ -157,7 +157,7 @@ If you have NOT done this, the message "Already up-to-date" is most likely what 
 It is possible at this point to have a so-called *merge conflict*.   Those are usually not *nearly* as difficult to deal with as
 they may seem, but that is a whole other topic, so there is a separate page for that: [git: merge conflicts](/topics/git_merge_conflicts)
 
-# `git status`
+## `git status`
 
 The next step before committing a change is to use the `git` `status`
 command to see what's up. Specifically, we need to see which files may
@@ -195,7 +195,7 @@ The message here shows that we've made a change to MyFirstApp.java that hasn't b
 
 To tell git that we want this file to be part of our commit, we use the command "git add", which is the next step.
 
-# Use `git` `add` to add files into the commit
+## Use `git` `add` to add files into the commit
 
 Nothing goes into a commit unless we specifically tell git we want it to be a part of the commit. The git status command can be used to tell us what we might want to add to the commit, but ultimately, it is up to us to make this choice.
 
@@ -219,7 +219,7 @@ It typical 'unix command" fashion, there is no output, which means "it worked." 
 
 Now we see that when we do our next commit, MyFirstApp.java will be part of the commit. So, let's do that now.
 
-# Use `git` `commit` `-m` `"some` `message` `here"`
+## Use `git` `commit` `-m` `"some` `message` `here"`
 
 This will to commit these files to the LOCAL repository (the one in our CSIL directory.)
 
@@ -245,7 +245,7 @@ you commit a change, this hex number changes.
 
 <http://i.imgur.com/lJQ26Fm.png>
 
-**Help! I tried the commit command and my screen went all weird!**
+### Help! I tried the commit command and my screen went all weird!
 
 If you see something like the picture at right when doing a commit
 command, it means you forgot the -m, or somehow the -m got messed up.
@@ -283,7 +283,7 @@ give you a grade.
 
 So, let's push the changes there, because you certainly want your instructor/TA to see the results of all your hard work!
 
-# Use `git` `push` `origin` `master` to push the changes to github
+## Use `git` `push` `origin` `master` to push the changes to github
 
 Type "git push". In this case, this is short for "git push origin
 master", which means "push all my local changes up to the master
@@ -305,14 +305,14 @@ username/password), since you are updating content on the server.
        2d598d9..7180ef4  master -> master
     -bash-4.2$ 
 
-**Am I really going to have to type in my CSIL username and password so often!?**
+### Am I really going to have to type in my CSIL username and password so often!?
 
 For right now, every time we do one of these git commands, we have to
 type in our CSIL username and password. That's going to get old real
 fast. Fortunately, there is an easier way: we can [use SSH public/private keys with github](github_ssh_keys) to make things easier.
 
 
-# Seeing the effect on github
+## Seeing the effect on github
 
 <http://i.imgur.com/516g3rN.png>
 
@@ -327,7 +327,7 @@ commit message you put in after -m on the git commit command. Also,
 try clicking on the file, and you should see the changes in your code
 there.
 
-# So what's the big deal?
+## So what's the big deal?
 
 This may not seem very exciting at this point---you may wonder what
 all the fuss is about. And to be clear, the value of all this isn't
@@ -336,6 +336,6 @@ change in one file. But, as we work with this over the weeks ahead,
 with much larger projects, the benefits will become clear. So, be
 patient and stay tuned.
 
-# More Information
+## More Information
 
 * <https://www.liquidlight.co.uk/blog/article/git-for-beginners-an-overview-and-basic-workflow/#stage-it>

@@ -8,6 +8,8 @@ category_prefix: "Log4J: "
 indent: true
 ---
 
+# {{page.title}}
+
 NOTE: We no longer use SparkJava in CS56/156, but this information has been retained for reference.
 
 Log4J is short for  [Apache Logging For Java](https://logging.apache.org/log4j)

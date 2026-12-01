@@ -7,6 +7,8 @@ description:  "How to write information to the log in Spring Boot"
 
 ---
 
+# {{page.title}}
+
 Log4J is short for  [Apache Logging For Java](https://logging.apache.org/log4j)
 
 The easiest way to use log4j in a Spring Boot application is to use the annotation `@Slf4j` on the class, like this:
@@ -47,7 +49,7 @@ The various levels such as `trace`, `debug`, `info` and so forth give you fine g
 
 Use `info` for things that you would normally want to see, and `trace` and `debug` for things you would normally want hidden except when you are debugging.
 
-# How to set the debug level
+## How to set the debug level
 
 To set the level of debugging, you can set the value in one of these ways.  This can be done at the level of individual packages.
 
@@ -60,7 +62,7 @@ To set the level of debugging, you can set the value in one of these ways.  This
 2. If you have a way of setting up the environment variable `SPRING_APPLICATION_JSON`, you can set the variables there also.
 
 
-# The old way (without `@Slf4j`)
+## The old way (without `@Slf4j`)
 
 The old way of doing this is to use the following imports:
 
@@ -87,7 +89,7 @@ Then, anytime you want logging information to appear, you can use statements suc
  logger.info("An INFO Message... profile.getUsername()="+profile.getUsername());
 ```
 
-# See Also
+## See Also
 
 * <http://www.springboottutorial.com/logging-with-spring-boot-logback-slf4j-and-log4j>
 * <https://www.baeldung.com/spring-boot-logging>

@@ -6,6 +6,8 @@ title: "Stryker: html attribute surviving mutants"
 description:  "Hints on resolving these"
 ---
 
+# {{page.title}}
+
 Here is an example of a mutation report showing that a mutation eliminating an HTML attribute that survived:
 
 <img width="605" alt="image" src="https://github.com/ucsb-cs156/ucsb-cs156.github.io/assets/1119017/e4a3eeb7-4afc-4545-b7a4-b2ccbd1f0763">

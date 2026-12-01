@@ -8,6 +8,8 @@ category_prefix: "Testing: "
 indent: true
 ---
 
+# {{page.title}}
+
 The idea of mocking sometimes confuses students.
 
 Let's examine mocking as it pertains to a Spring Boot backend controller method as an example.  

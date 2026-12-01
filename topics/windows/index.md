@@ -6,6 +6,8 @@ description:  "Setting up an environment to do course work on your own Windows m
 has_children: true
 ---
 
+# {{page.title}}
+
 If you want to work on your own machine (instead of using you machine to ssh into CSIL), there are two options:
 
 * "Native Windows" - directly in the Windows OS and filesystem 
@@ -18,13 +20,13 @@ For information on WSL, please see the [Windows: WSL page](/topics/windows_wsl/)
 
 Note that the reference platform for the course remains "CSIL"; we cannot commit to being "tech support" for every conceivable platform.  On your own machine, you *are* your own tech support.  But we'll help as best we can, given the time constraints we are under.
     
-# Install git for Windows
+## Install git for Windows
 
 * Download link: <https://git-scm.com/download/win>
 
 (Note: I recommend git for windows, not "github for windows".  "git for windows" provides the "Git Bash Shell" as well as the command line git tools that we use in CMPSC 156.)
 
-# Install the JDK for Java {{site.java_version}}
+## Install the JDK for Java {{site.java_version}}
 
 The projects in this class use Java {{site.java_version}} (a "long-term support" version of Java), and we strongly encourage you not to install a later or earlier version.
 
@@ -32,7 +34,7 @@ For native Windows, the recommended distribution is Eclipse Temurin ({{site.jdk_
 
 (On Windows, we recommend using [WSL](/topics/windows/windows_wsl.html) instead, where you can install Java with SDKMAN using `sdk install java {{site.jdk_distribution}}`.)
 
-# Install Apache Maven
+## Install Apache Maven
 
 The projects in this class need Maven 3.9.14 or newer.
 
@@ -47,11 +49,11 @@ mvn --version
 
 Check that the Maven version is 3.9.14 or newer, and that the `Java version:` line reports Java {{site.java_version}}.
 
-# Install Heroku CLI
+## Install Heroku CLI
 
 See instructions here: <https://devcenter.heroku.com/articles/heroku-cli>
 
-# Install Node/npm
+## Install Node/npm
 
 [Visit this page](/topics/node_windows/) for instructions on how to install Node and npm on Windows and/or WSL.
 

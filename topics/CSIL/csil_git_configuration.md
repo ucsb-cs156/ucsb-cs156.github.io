@@ -7,6 +7,8 @@ description:  "Configuring your CSIL account to use git"
 indent: true
 ---
 
+# {{page.title}}
+
 This page has three sections:
 
 * *How* to configure your CSIL account for git

@@ -8,12 +8,14 @@ category_prefix: "Maven: "
 indent: true
 ---
 
+# {{page.title}}
+
 In some repos that use Maven, you'll find a file called `mvnw` that appears to be a shell script.  Sometimes there is even an `mvnw.bat`, that appears
 to be a Windows/DOS old-school `.bat` file designed to run on Windows.  It may be entirely unclear why this is there, or why you'd need it.
 
 This article is here to clear up that mystery.
 
-# What is `mvnw`
+## What is `mvnw`
 
 The `mvnw` file is a "Maven Wrapper".  Simply put, it allows you to use Maven on systems where Maven has not been installed.
 
@@ -24,7 +26,7 @@ Maven is:
 You might therefore conclude that you don't need the `mvnw` file.  And often that's true.  There is at least 
 one circumstance, however, where we've found it to be vital.
 
-#  Using `mvnw` on Heroku with Flyway Database migrations
+##  Using `mvnw` on Heroku with Flyway Database migrations
 
 On Heroku, there are various *phases* of bringing up an application, for example:
 
@@ -43,7 +45,7 @@ the Maven that is built into Heroku is only available during the "build" phase. 
 the release phase.
 
 
-# The wrapper downloader
+## The wrapper downloader
 
 The wrapper downloader (e.g. `.mvn/wrapper/MavenWrapperDownloader.java`) is a file that helps the `mvnw` command to work properly.  You can see an example in this pull request:
 

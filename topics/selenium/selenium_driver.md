@@ -8,9 +8,11 @@ category_prefix: "Selenium: "
 indent: true
 ---
 
-# How do I get a selenium driver?
+# {{page.title}}
 
-## Chrome
+## How do I get a selenium driver?
+
+### Chrome
 
 <http://chromedriver.chromium.org/getting-started>
 
@@ -19,13 +21,13 @@ If you follow the link for Downloads, and Linux you'll find a file called `chrom
 Since you will not have permission to install it in the "standard location" (since you are not root), you'll need to follow the instructions given for a [installing the driver in a non-standard location](http://chromedriver.chromium.org/capabilities#TOC-Using-a-Chrome-executable-in-a-non-standard-location)
 
 
-## Firefox
+### Firefox
 
 <https://github.com/mozilla/geckodriver/releases>
 
 You can download the executable for Linux and use it directly on CSIL.  Be sure you are downloading it from a reputable source.
 
-# What to do with the binary to get it to work
+## What to do with the binary to get it to work
 
 You'll also probably need to add the driver to your executable path, i.e
 

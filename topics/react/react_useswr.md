@@ -8,6 +8,8 @@ category_prefix: "React: "
 indent: true
 ---
 
+# {{page.title}}
+
 UseSWR (Stale While Revalidating), is a hooks based protocol for updating state in React apps
 
 As an example, consider this code:

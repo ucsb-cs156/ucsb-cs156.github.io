@@ -6,6 +6,8 @@ title: "Set Environment Variables"
 description:  "How to set up environment variables on Render.com"
 ---
 
+# {{page.title}}
+
 Previous versions of instructions for CS156 projects (from before F22) will have instructions for setting up environment variables on Heroku.com
 
 Here is how you do it on Render.com.  Note that in this example, we set up temporary values for the `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`; these values will not be valid for logging into web apps that use OAuth, but they should at least allow the
@@ -18,7 +20,7 @@ To run on Render, you need to:
 
 ![cs156-render-environment-vars](https://user-images.githubusercontent.com/1119017/194436920-e8bd0361-7c8c-48ef-91c5-035373029c7c.gif)
 
-# Details
+## Details
 
 * For a backend only application that does not use OAuth or a Database (e.g. the team01 exercise used in W22 and S22), you only need
   to define `PORT 8080` so that (a) the server starts on port 8080, and (b) port 8080 is mapped to the https port that is exposed to the 

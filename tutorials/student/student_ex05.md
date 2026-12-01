@@ -13,7 +13,7 @@ code_branch: ex05
 
 {% include student_tutorial_header.html %}
 
-# Overview
+## Overview
 
 In this example we introduce GitHub Actions as a way to automate running a suite of JUnit tests.
 

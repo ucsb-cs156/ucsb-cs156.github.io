@@ -6,6 +6,8 @@ title: "Spring Boot: Entity Projections"
 description:  "Projecting directly to records and interfaces from repositories"
 ---
 
+# {{page.title}}
+
 ## Introduction
 Java is a very verbose language. At times, it can require a lot of boilerplate code to accomplish a goal (for instance, an interface, a factory, and an implementation). One of the important parts of
 Spring Boot is Data Transfer Objects (known as DTOs). Due to the nature of Java, these can require a lot of code in order to allow mapping between concrete entity types and the sorts of DTOs that should

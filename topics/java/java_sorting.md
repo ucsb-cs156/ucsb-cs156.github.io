@@ -7,6 +7,8 @@ description:  "Comparable, Comparators, and sorting ArrayLists and such"
 indent: true
 ---
 
+# {{page.title}}
+
 <style>
 div.nice-table table {
      border-collapse: collapse;
@@ -27,7 +29,7 @@ div.nice-table table * th {
 For code examples in this lesson, see: <https://github.com/UCSB-CS56-pconrad/java-sorting-and-comparators>
 
 
-# Don't write your own sort
+## Don't write your own sort
 
 If you are writing your own sorting algorithm in Java, *unless* you are doing so for the purpose of *learning* how to write a sorting algorithm (e.g. Insertion Sort, Quicksort, Mergesort, etc.), then you are probably doing something wrong.
 
@@ -35,7 +37,7 @@ To be honest, that's true in most languages.  For any given language and system,
 
 You write sorting algorithms in courses such as CMPSC 24 and CMPSC 130A so that you understand how sorting algorithms work, and how algorithms work in general    But you should hardly ever write your own sort after that, ever again---certainly not if the purpose is to put things in order.
 
-# What you need to understand to do sorting in Java
+## What you need to understand to do sorting in Java
 
 To understanding sorting in Java, you need to understand these concepts:
 
@@ -46,11 +48,11 @@ It is also super handy if you understand the concept called *lambda Expressions*
 
 I'll walk you through what you need to know.
 
-# `ArrayList` yes, but `Vector` and `LinkedList` too
+## `ArrayList` yes, but `Vector` and `LinkedList` too
 
 All of my examples in this lesson use `ArrayList` since that's the class that is most familiar to students from the classes that implement the `java.util.List` interface.  However, everything we illustrate here works on `java.util.Vector` and `java.util.LinkedList` as well.   
 
-# How to Sort an `ArrayList<String>`
+## How to Sort an `ArrayList<String>`
 
 Sorting an `ArrayList<String>` so that all of the strings appear in alphabetical order (or more correctly, *lexicographic order*) is super easy in Java.   
 
@@ -94,7 +96,7 @@ Sorted? [Ball, Cup, Pencil, Plate, Stapler]
 $ 
 ```
 
-# Sorting `ArrayList<Dog>`: First Attempt
+## Sorting `ArrayList<Dog>`: First Attempt
 
 What if we try the same thing with one of our own classes?  Here's a simple Dog class:
 
@@ -206,7 +208,7 @@ Sorted by name [[Catepillar,90.0], [Doge,45.0], [Fido,15.0], [Puddles,8.0], [Spo
 $ 
 ```
 
-# Sorting in more than one way
+## Sorting in more than one way
 
 But, our `Dog` class has both `name` and `weight`.  What if we want to sort by weight instead of by name?
 
@@ -273,7 +275,7 @@ Sorted by weight [[Puddles,8.0], [Fido,15.0], [Spot,20.0], [Doge,45.0], [Catepil
 $ 
 ```
 
-# Using the `sort` method of `ArrayList`
+## Using the `sort` method of `ArrayList`
 
 Now that we have a class that implements `Comparator<Dog>` we could nalso use the built in `sort` method of `java.util.ArrayList`.  That is instead of: 
 
@@ -301,7 +303,7 @@ of a class that implements `Comparator<Dog>`.
 
 At one level, that's all you need to know.   The rest, i.e. the stuff about Lambda Expressions, is all just stuff that makes writing the code easier.  It may not seem that way on first read; it may seem awfully complicated. But once you really *get* it, it's not complicated at all, and it makes your life so much easier if you spend a lot of time writing Java code.  So, let's dive in.
 
-# Easier sorting with Lambda Expressions
+## Easier sorting with Lambda Expressions
 
 Lambda expressions give us a way to create a Comparator with much less bother.  
 
@@ -321,7 +323,7 @@ They are a shorthand syntax.   The best way to understand what they are is to co
 
 </div>
 
-# Stage 2: Using a named inner class (`DogWeightInnerClass`)
+## Stage 2: Using a named inner class (`DogWeightInnerClass`)
 
 In the directory `DogWeightInnerClass`, we see that the file `SortDogs3.java` illustrates how we can move the compartor inside the class where we declare our main program, like this:
 
@@ -366,7 +368,7 @@ $
 
 But we can do better than this.
 
-# Stage 3:  Anonymous Inner Class Instance (`DogWeightAnonymousInnerClass`)
+## Stage 3:  Anonymous Inner Class Instance (`DogWeightAnonymousInnerClass`)
 
 In this example, we are almost at the stage of introducing Lambda Expressions; indeed, prior to Java 8, the syntax I'm about to show
 you was considered the "best" way of making Comparator objects.
@@ -426,7 +428,7 @@ Sorted by weight [[Puddles,8.0], [Fido,15.0], [Spot,20.0], [Doge,45.0], [Catepil
 $
 ```
 
-# Stage 4: Using Lambdas (`DogWeightLambda`)
+## Stage 4: Using Lambdas (`DogWeightLambda`)
 
 Here, finally, we see that we can make the declaration of the anonymous inner class much shorter.
 
@@ -478,7 +480,7 @@ Comparator<T> myComparator  = (o1, o2) -> {
 }
 ```
 
-# Another Example, for Review: `StudentSort01.java`
+## Another Example, for Review: `StudentSort01.java`
 
 To review everything, consider this program, which uses all of the techniques we've discussed:
 
@@ -532,7 +534,7 @@ public class SortStudents01 {
 }
 ```
 
-# Advanced Comparators
+## Advanced Comparators
 
 Once you understand the idea of a Comparator and a lambda, you can get more advanced.
 

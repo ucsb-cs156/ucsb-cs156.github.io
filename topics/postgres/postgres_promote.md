@@ -6,6 +6,8 @@ title: "Postgres: promote"
 description:  "When you have DOKKU_POSTGRES_AQUA_URL instead of DATABASE_URL"
 ---
 
+# {{page.title}}
+
 Sometimes when you are deleting and recreating databases, instead of DATABASE_URL
 pointing to the correct database, you end up with DOKKU_POSTGRES_AQUA_URL.
 

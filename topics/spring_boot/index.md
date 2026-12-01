@@ -7,10 +7,12 @@ category_prefix: "Spring Boot: "
 has_children: true
 ---
 
+# {{page.title}}
+
 See <http://pconrad-webapps.github.io/topics/spring_boot/>
 
 
-# Some core concepts to learn
+## Some core concepts to learn
 
 * Spring Repositories <https://docs.spring.io/spring-data/data-commons/docs/1.6.1.RELEASE/reference/html/repositories.html>
 
@@ -18,12 +20,12 @@ See <http://pconrad-webapps.github.io/topics/spring_boot/>
 
 * Spring OAuth2 Client <https://spring.io/guides/tutorials/spring-boot-oauth2/>
 
-# Tutorial Collections
+## Tutorial Collections
 
 * Mkyong's Tutorial Collection: <https://www.mkyong.com/tutorials/spring-boot-tutorials/>
 
 
-# Some very basic examples
+## Some very basic examples
 
 * The code you get if you use Spring Boot Initializr and take all of the defaults
    * <https://github.com/pconrad/spring-boot-initialzr-vanilla>

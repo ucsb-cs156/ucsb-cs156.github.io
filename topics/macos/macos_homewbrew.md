@@ -7,6 +7,8 @@ description:  "Package installer for Mac OS"
 indent: true
 ---
 
+# {{page.title}}
+
 Homebrew is a package installer for MacOS.
 
 See: <https://brew.sh/>

@@ -18,7 +18,7 @@ If you already know your dokku host, and have configured your account to access 
 
 If that doesn't work for you, then consult the instructions below; you may have missed one of the set up steps.
 
-# Which Host?
+## Which Host?
 
 You'll need to know which Dokku server you were given access to.  There will typically be a mapping from your team name to your Dokku instance such
 as the one below.  Staff have access to the `dokku-00.cs.ucsb.edu` instance, and all other servers.  Students typically have access to only one server, namely 
@@ -31,7 +31,7 @@ From F24 forward, we typically map the dokku servers by team number, e.g.
 * ...
 * team `16` is assigned to `dokku-16.cs.ucsb.edu`
 
-## SSH setup 
+### SSH setup 
 
 There are three steps you need to do to get your account set up for access to Dokku:
 
@@ -60,7 +60,7 @@ There are three steps you need to do to get your account set up for access to Do
 
    If it still doesn't work, ask for help
 
-## Troubleshooting Dokku Issues
+### Troubleshooting Dokku Issues
 
 1. Are you remembering to login to CSIL first?
 

@@ -7,6 +7,8 @@ category_prefix: "MacOS: "
 has_children: true
 ---
 
+# {{page.title}}
+
 This page is our best effort at explaining how to set up an environment for CMPSC 156 for MacOS.
 
 For information on:
@@ -15,11 +17,11 @@ For information on:
 
 Note that the reference platform for the course remains "CSIL"; we cannot commit to being "tech support" for every conceivable platform.  On your own machine, you *are* your own tech support.  But we'll help as best we can, given the time constraints we are under.
     
-# Preliminaries
+## Preliminaries
 
 Installing [MacOS: Homebrew](/topics/macos_homebrew/) is your first step.  `brew` is a package manager for MacOS, and it is needed for the steps that follow.
 
-# Install the JDK
+## Install the JDK
 
 The projects in this class use **Java {{site.java_version}}**, and the recommended distribution is `{{site.jdk_distribution}}` (Eclipse Temurin), installed with SDKMAN.
 Use exactly this version of Java; do not use a later or earlier version, even another LTS version.
@@ -59,7 +61,7 @@ OpenJDK Runtime Environment Temurin-{{site.java_version}}+...
 OpenJDK 64-Bit Server VM Temurin-{{site.java_version}}+...
 ```
 
-# Install Maven
+## Install Maven
 
 The projects in this class need Maven 3.9.14 or newer; Java {{site.java_version}} requires it.  Install Maven with `brew`:
 
@@ -82,19 +84,19 @@ mvn --version
 Check that the Maven version is 3.9.14 or newer, and that the `Java version:` line reports Java {{site.java_version}}
 (the one you selected with `sdk use java {{site.jdk_distribution}}`), not some other version of Java.
 
-# What if Maven reports it is using the wrong version of Java?
+## What if Maven reports it is using the wrong version of Java?
 
 Sometimes, when installing a newer version of Maven with brew, it may bring along
 a later version of Java as a dependency, and `mvn --version` may report that other Java instead of the one you selected with SDKMAN.
 
 If that happens, see [MacOS: Common Errors](/topics/macos/macos_common_errors.html).
 
-# Install Heroku CLI
+## Install Heroku CLI
 
 Follow instructions here: <https://devcenter.heroku.com/articles/heroku-cli>
 
 
-# Install Node/npm
+## Install Node/npm
 
 To install node and npm on Mac, use:
 

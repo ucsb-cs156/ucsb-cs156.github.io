@@ -16,13 +16,13 @@ There are a few commons cases:
 * for anyone: the `node_modules` subdirectory
 * for anyone: the stryker temporary files
 
-# The root cause: being careless with `git add .`
+## The root cause: being careless with `git add .`
 
 The root cause here is that you typed `git add .` without actually *looking* to see what that added to your commit.
 
 That's bad.  Don't do that.
 
-# The solution: ALWAYS type `git status` immmediately after `git add .`
+## The solution: ALWAYS type `git status` immmediately after `git add .`
 
 You will avoid this problem if you establish one simple habit:
 * ALWAYS type `git status` immmediately after `git add .`
@@ -31,7 +31,7 @@ You will avoid this problem if you establish one simple habit:
 
 I've repeated this three times to emphasize how important it is.  
 
-# But how do I clean it up?
+## But how do I clean it up?
 
 There's a simple fix here.  You basically roll back time to before you did the `git add .`, and this time, you are more careful about what you add.
 
@@ -51,7 +51,7 @@ To "roll back time", you do this:
 | `git commit -m "message"`    | Make a new commit; one that has what you want and excludes what you don't want.  Be sure the message reflects all of the changes (you might be replacing several old commits with one now.)|
 | `git push origin my-branch --f`  | The `-f` is because Github is expecting something very different; you are rewriting history, so you have to let Github know that you really do want to completely change where the branch points. |
 
-# Why not just a new commit that deletes all of the files
+## Why not just a new commit that deletes all of the files
 
 Note that you *could* do this. But if you do, and your PR gets merged into main, from now on, every future developer on this project will *curse* you.
 
@@ -66,7 +66,7 @@ Doing the git surgery necessary to clean that up after the fact is *much* harder
 
 So, do it the right way. Roll things back instead so that commit doesn't end up in the main branch in the first place.
 
-# Shouldn't `.gitignore` handle this?
+## Shouldn't `.gitignore` handle this?
 
 In a perfect world, yes.  In a perfect world, everything you don't want to commit (i.e. include in a `git add .`) would be excluded by the specifications in the `.gitignore`.
 
@@ -76,12 +76,12 @@ For example, you can end up with a node_modules directory in your root directory
 `npm install package-name --save`  in the root directory instead of the `frontend` directory.
 
 
-## A hack for MacOS users for `.DS_Store`
+### A hack for MacOS users for `.DS_Store`
 
 There is a global `.gitignore` file that applies to every repository on your machine.   For MacOS users, putting `.DS_Store` in there 
 is a good idea.
 
-**Option 1: use Git's default location (no config needed)**
+#### Option 1: use Git's default location (no config needed)
 
 When `core.excludesFile` isn't set, Git automatically reads `~/.config/git/ignore`:
 
@@ -89,7 +89,7 @@ When `core.excludesFile` isn't set, Git automatically reads `~/.config/git/ignor
 mkdir -p ~/.config/git && echo ".DS_Store" >> ~/.config/git/ignore
 ```
 
-**Option 2: use a file you name yourself**
+#### Option 2: use a file you name yourself
 
 ```bash
 echo ".DS_Store" >> ~/.gitignore_global

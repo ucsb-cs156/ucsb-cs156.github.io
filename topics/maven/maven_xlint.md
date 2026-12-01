@@ -7,6 +7,8 @@ description:  "For example, what to do when you get `Recompile with -Xlint:unche
 indent: true
 ---
 
+# {{page.title}}
+
 Occasionally, you might get a message about `unchecked or unsafe operations` that asks you to `Recompile with -Xlint:unchecked for details`.
 
 ```
@@ -23,7 +25,7 @@ This typically happens when some code is doing something such as using `ArrayLis
 A similar message may come up about `-Xlint:deprecation` if you are using methods or classes that have been marked by their authors as *deprecated*, meaning
 their usage is discouraged, and they may be discontinued in a future release of Java, or the library that defines them.
 
-# What to do to fix this
+## What to do to fix this
 
 You need to see the detail in order to know what the specific problem is.  That's that the `-Xlint:unchecked` or `-Xlint:deprecation` switch does for you
 .

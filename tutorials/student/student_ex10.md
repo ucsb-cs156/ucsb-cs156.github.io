@@ -13,7 +13,7 @@ code_branch: ex10
 
 {% include student_tutorial_header.html %}
 
-# Overview
+## Overview
 
 In this example we show how to use exceptions
 to add error checking to inputs.  

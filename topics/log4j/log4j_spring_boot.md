@@ -20,7 +20,7 @@ Of course, these can get noisy if there are too many of them. And the burden of 
 
 For Java applications, a commonly used logging framework is called `Log4J`.
 
-# Using Log4J with the Lombok `Log4J` annotation
+## Using Log4J with the Lombok `Log4J` annotation
 
 In our code base, the simplest way to use `Log4J` is to add the `@Log4J` annotation to the top of the class, like this:
 
@@ -74,13 +74,13 @@ You can check here for the latest version: <https://mvnrepository.com/artifact/o
 
 </details>
 
-# More on log4j
+## More on log4j
 
 See also: <http://www.springboottutorial.com/logging-with-spring-boot-logback-slf4j-and-log4j>
 
 Log4J is short for [Apache Logging For Java](https://logging.apache.org/log4j)
 
-# Setting the debugging level
+## Setting the debugging level
 
 To set the level of debugging, you can set the value in one of these ways:
 
@@ -93,7 +93,7 @@ To set the level of debugging, you can set the value in one of these ways:
 2. If you have a way of setting up the environment variable `SPRING_APPLICATION_JSON`, you can set the variables there also.
 
 
-# Setting up log4j the old fashioned way
+## Setting up log4j the old fashioned way
 
 You can also use log4j without Lombok.  Here's how:
 

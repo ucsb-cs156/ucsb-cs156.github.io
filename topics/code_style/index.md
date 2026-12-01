@@ -6,15 +6,17 @@ description:  "formatting, indenting, names, and much more"
 has_children: true
 ---
 
+# {{page.title}}
+
 
 See also: <https://ucsb-cs156.github.io/topics/formatting.html>
 
-# References
+## References
 
 * [Google's Java Style guide](https://google.github.io/styleguide/javaguide.html)
 
 
-# Tools
+## Tools
 * [git-code-format-maven-plugin)](https://github.com/Cosium/git-code-format-maven-plugin)
 * [Code Style: astyle](/topics/code_style_astyle/)
 * [Checkstyle](http://checkstyle.sourceforge.net/index.html) A tool that can enforce multiple style guides

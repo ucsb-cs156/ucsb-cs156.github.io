@@ -11,7 +11,7 @@ As a programmer, you typically encounter the notion of a RESTful API in one of t
 * You need to use someone else's RESTful API that already exists
 * You need to implement your own RESTful API for others to use.
 
-# When would I need to use someone else's RESTful API?
+## When would I need to use someone else's RESTful API?
 
 As an example, suppose you want your web app to be able to share something to a social network feed.
 
@@ -25,7 +25,7 @@ which is described this way on [this overview page (retrieved 2016-06-30)](https
 (As a side note, the definition of what is, and is not, a RESTful API is sometimes a matter of debate.   At least 
 according to [this StackOverflow post](http://stackoverflow.com/questions/4573963/is-facebook-graph-api-considered-a-restful-api) is considered a RESTful API.)
 
-# When would I need to develop my own RESTful API?
+## When would I need to develop my own RESTful API?
 
 You would develop your own RESTful API when you want to provide a way for other applications to access a service that you have built
 over the internet.  You can think of a RESTful API as a way of providing *remote procedure call*:
@@ -35,14 +35,14 @@ over the internet.  You can think of a RESTful API as a way of providing *remote
   that comes from your app, instead of theirs.  Or, something changes inside of your app.
 * The magic wormhole is an exchange of an HTTP request and response between their application and yours, over a RESTful API.
 
-# Where did the notion of RESTful APIS come from?
+## Where did the notion of RESTful APIS come from?
 
 [Roy Fielding](https://en.wikipedia.org/wiki/Roy_Fielding), who was a co-founder of the Apache HTTP Server project, 
 proposed the idea of Representational State Transfer (REST) as part of his Ph.D. dissertation at UC Irvine (go Anteaters!).
 
 It has since become a widely adopted model for building web services based on HTTP.
 
-# Testing RESTful APIs Interactively
+## Testing RESTful APIs Interactively
 
 Two tools for testing RESTful APIs interactively (without writing additional code) are:
 * `curl`, a command line tool
@@ -51,13 +51,13 @@ Two tools for testing RESTful APIs interactively (without writing additional cod
 When testing APIs that use authentication, you may need to get an extension called the "JWT Debugger" and use it to copy the `Authorization: Bearer` token value.  (TODO: Fill in more detail about this process.)
 ``
 
-# References on RESTful APIs
+## References on RESTful APIs
 
 * Wikipedia article <https://en.wikipedia.org/wiki/Representational_state_transfer>
 * <https://en.wikipedia.org/wiki/Representational_state_transfer#Relationship_between_URL_and_HTTP_methods>
 * PUT vs. PATCH: <https://stackoverflow.com/questions/28459418/rest-api-put-vs-patch-with-real-life-examples/39338329#39338329>
    * Note that there is the notion of a "PATCH language" (or "PATCH protocol") some common agreed upon set of operations that both the client and server understand.  
 
-# Beyond GET and POST
+## Beyond GET and POST
 
 * <https://www.iana.org/assignments/http-methods/http-methods.xhtml>

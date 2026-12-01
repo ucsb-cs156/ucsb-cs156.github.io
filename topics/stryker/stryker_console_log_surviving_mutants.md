@@ -6,6 +6,8 @@ title: "Stryker: console.log surviving mutants"
 description:  "Hints on resolving these"
 ---
 
+# {{page.title}}
+
 Here is an example of a mutation report showing that a mutation eliminating a console.log message survived:
 
 <img width="453" alt="image" src="https://github.com/ucsb-cs156/ucsb-cs156.github.io/assets/1119017/a65b6eec-7c02-487f-b972-37f6d61d009e">
@@ -68,7 +70,7 @@ Explaining each of the lines of code:
 | `const expectedMessage = "...";` | This sets up the message we expect to see.  You want to look at the original `console.log` call, as well as the test and test fixtures to determine what this will look like, or use the hacky shortcut described below. |
 | `expect(message).toBe(expectedMessage);` | Uses the jest `expect` and `toBe` syntax [documented here](https://jestjs.io/docs/expect) to determine if the message is the expected one.  You may see `match` instead of `toBe` in some example code; `match` works a bit differently (see the documentation). |
 
-# The hacky shortcut
+## The hacky shortcut
 
 In the table above, I referred to a hacky shortcut for determining what the expected message should be.  
 

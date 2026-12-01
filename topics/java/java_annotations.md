@@ -7,6 +7,8 @@ description:  "All about those funny @ things that precede methods"
 indent: true
 ---
 
+# {{page.title}}
+
 According to [this lesson on Java Annotations](https://docs.oracle.com/javase/tutorial/java/annotations/) from the Oracle website (retrieved 2016-06-20):
 
 > Annotations, a form of metadata, provide data about a program that is not part of the program itself. Annotations have no direct effect on the operation of the code they annotate.
@@ -28,7 +30,7 @@ And these that are part of [JUnit](/topics/junit/):
 * `@Test` for unit tests [`org.junit.Test` javadoc](http://junit.sourceforge.net/javadoc/org/junit/Test.html)
 * ... and others.  For more information, consult the [JUnit](/topics/junit/) page of this site.
 
-# Three pre-defined annotations: 
+## Three pre-defined annotations: 
 
 See also, [Oracle lesson on pre-defined annotations](https://docs.oracle.com/javase/tutorial/java/annotations/predefined.html)
 
@@ -45,7 +47,7 @@ See also, [Oracle lesson on pre-defined annotations](https://docs.oracle.com/jav
     
 * `@SuppressWarnings` is used to supress the warnings that the compiler generates about some  
   
-# FunctionalInterface 
+## FunctionalInterface 
 
 The `@FunctionalInterface` annotation is typically used with Java 8 Lambda Expressions.  For more information, see [Java 8 Lambda Expressions](/topics/java_lambda_expressions/).
 

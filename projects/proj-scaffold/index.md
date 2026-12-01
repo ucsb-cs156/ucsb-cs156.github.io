@@ -15,7 +15,7 @@ course concepts and PrairieLearn assessments.
 <details markdown="1">
 <summary markdown="1">Click the triangle for more details about [<tt>{{page.title}}</tt>] capabilties</summary>
 
-### [<tt>{{page.title}}</tt>] allows instructors to:
+## [<tt>{{page.title}}</tt>] allows instructors to:
 
 * Set up a graph of course concepts, subconcepts, and their pre-requisite relationships.
 * Associate course concepts with PrairieLearn Assessments

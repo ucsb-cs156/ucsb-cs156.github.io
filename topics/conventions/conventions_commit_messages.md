@@ -6,9 +6,11 @@ title: "Conventions: Commit Messages"
 description:  "How to make a commit message"
 ---
 
+# {{page.title}}
+
 For commit messages, we use these conventions:
 
-# Initials at the start of your commit message: `pc - `
+## Initials at the start of your commit message: `pc - `
 
 When *solo programming*, start the commit message with your initials, then a space and a hyphen, e.g.
 

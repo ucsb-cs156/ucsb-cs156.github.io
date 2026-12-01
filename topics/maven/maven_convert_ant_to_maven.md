@@ -7,7 +7,9 @@ description:  "replacing ant build.xml with maven pom.xml"
 indent: true
 ---
 
-# Quick version
+# {{page.title}}
+
+## Quick version
 
 First, read the official Apache [Maven in 5 minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) guide, and practice using Maven with a "Hello World" type scratch project so that you understand how Maven works BEFORE trying to convert your first pre-existing Ant based project to Maven. 
 
@@ -192,7 +194,7 @@ In addition, you may want to customize the `mvn clean` goal so that it wipes out
  ```
  
 
-# Resources:
+## Resources:
 
 * This [Stack Overflow Answer](https://stackoverflow.com/questions/4029501/how-to-convert-ant-project-to-maven-project) has at least some good information, though still leaves a lot out.
 * The page [How to convert from "Ant to Maven in 5 minutes"](http://blog.sonatype.com/2009/04/how-to-convert-from-ant-to-maven-in-5-minutes/) from "Sonotype" comes up often in web searches, and is mentioned in Stack Overflow articles on the subject, but doesn't really have a lot of specifics, and in my view isn't particularly helpful to beginners.  YMMV.

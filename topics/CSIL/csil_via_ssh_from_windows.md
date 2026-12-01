@@ -7,6 +7,8 @@ description:  "Connecting via ssh (PuTTY, XMing, Command Line) or remote desktop
 indent: true
 ---
 
+# {{page.title}}
+
 There are four main ways to connect to the CSIL machines from Windows. 
 
 1.  Using an ssh client for a terminal connection *with no graphics*.  Examples include using PuTTY, or MobaXTerm withot  This is sufficient if you only need to do small edits or file maniupulations, but
@@ -28,7 +30,7 @@ There are four main ways to connect to the CSIL machines from Windows.
     
     Because this approach is deprecated, we'll actually discuss it last.
 
-# Simple ssh client
+## Simple ssh client
 
 If you have a newer version of Windows, you may find that at the Windows command line, you can simply type the following just as one would on Mac or Linux,
 and it will just work:
@@ -49,17 +51,17 @@ If you get a message that the `ssh` command is not found, you have a few options
 The hostname to use is `csil.cs.ucsb.edu`, and the username/password is your ECI username (maintained here: <https://accounts.engr.ucsb.edu>
 
 
-# Remote Desktop
+## Remote Desktop
 
 Follow the instructions here: <https://doc.engr.ucsb.edu/display/EPK/Remote+Access+to+Computer+Science+Computing+Labs>
 
 
-# Using Samba to Mount your CSIL Home Directory
+## Using Samba to Mount your CSIL Home Directory
 
 See: <https://ucsb-cs156.github.io/topics/csil_mount_drive_to_windows_using_samba/>
 
 
-# SSH Port Forwarding
+## SSH Port Forwarding
 
 *When you want to access a `localhost:8080` web app running on CSIL from a non-CSIL computer, e.g. your laptop*
 

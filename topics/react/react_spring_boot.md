@@ -8,6 +8,8 @@ category_prefix: "React: "
 indent: true
 ---
 
+# {{page.title}}
+
 For CMPSC 156, the staff have developed a pattern for combining a Spring Boot backend and a React Front end.
 
 The basic pattern is illustrated in this repo, which has only a minimal shell of an app.  It implements OAuth login using

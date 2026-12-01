@@ -8,6 +8,8 @@ category_prefix: "Legacy Code: "
 indent: true 
 ---
 
+# {{page.title}}
+
 In the legacy code apps for CMPSC 156 that use Spring and React, there is a particular pattern that is used for managing roles.
 
 One common symptom that can arise when these apps are not configured propertly is that the "role" that shows up on the Profile screen says `Loading Role` instead

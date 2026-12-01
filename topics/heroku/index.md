@@ -7,13 +7,15 @@ category_prefix: "Heroku:"
 has_children: true
 ---
 
+# {{page.title}}
+
 [Heroku](https://heroku.com) is a "platform as a service" (PAAS) cloud-computing platform.
 
 At least as of this writing (August 2018), Heroku has a free tier that we can use without needing a credit card
 to try out Java applications (including web applications) in the cloud.  This allows us to run Java web applications and make them 
 available 24x7 on the public internet.
 
-# Quickstart with Heroku
+## Quickstart with Heroku
 
 To get a Java webapp running on Heroku (e.g. a SparkJava web app), here's the minimum you need to do:
 
@@ -110,7 +112,7 @@ To get a Java webapp running on Heroku (e.g. a SparkJava web app), here's the mi
    Good luck.
    
 
-# The Heroku Toolbelt (aka Heroku CLI)
+## The Heroku Toolbelt (aka Heroku CLI)
 
 The "Heroku Toolbelt" is a command-line interface to Heroku that you can install on Windows, Mac or Linux.
 
@@ -120,7 +122,7 @@ As of this writing (08/27/2018), the Heroku toolbelt is also available on the CS
 * Use the command `heroku` to list the available commands
 * Use `heroku logout` if you want to logout and login to a different heroku account.
 
-# Deploying Java apps to Heroku with Maven
+## Deploying Java apps to Heroku with Maven
 
 There is a `plugin` for Maven to deploy Heroku apps.   
 

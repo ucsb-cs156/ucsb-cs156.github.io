@@ -8,7 +8,9 @@ indent: true
 category_prefix: "Git/Github: "
 ---
 
-# Quick Command Line access to branch and pull request
+# {{page.title}}
+
+## Quick Command Line access to branch and pull request
 
 The following code, if you put it into your `~/.bashrc` on Mac OS, will
 give you two new command line commands (actually bash functions) called `gh` 

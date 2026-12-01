@@ -8,7 +8,9 @@ indent: true
 category_prefix: "Testing:"
 ---
 
-# Jacoco: Java Code Coverage
+# {{page.title}}
+
+## Jacoco: Java Code Coverage
 
 Jacoco (*Ja*va *Co*de *Co*verage)  is a tool for measing code coverage in Java.
 
@@ -22,7 +24,7 @@ Here are some additional articles:
 * <https://github.com/powermock/powermock/wiki/Code-coverage-with-JaCoCo>
 
 
-# How to read the test coverage reports
+## How to read the test coverage reports
 
 First, read about test coverage in general to understand line vs branch coverage: <https://ucsb-cs156.github.io/topics/testing_coverage/>
 
@@ -32,7 +34,7 @@ First, read about test coverage in general to understand line vs branch coverage
    * Yellow means it is being missed by *branch coverage*; some branches are covered, and others are not.   
    * Think about the multiple paths through the code and be sure your tests cover all of them.
 
-# Getting Test Coverage Reports from GitHub Actions
+## Getting Test Coverage Reports from GitHub Actions
 
 When Jacoco fails on CI/CD, i.e. on GitHub Actions, it can be difficult to determine what went wrong from the logs.  Instead, you can download what are
 called *artifacts*.  Here's how:

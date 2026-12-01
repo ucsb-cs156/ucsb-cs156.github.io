@@ -6,7 +6,9 @@ title: "Legacy Code: Projects"
 description:  "A list of legacy code projects associated with this course"
 ---
 
-# Legacy code project under current active devlopment
+# {{page.title}}
+
+## Legacy code project under current active devlopment
 
 All are implemented as web apps using the [Spring/React](/topics/spring_react/) stack with Google OAuth login.
 

@@ -7,6 +7,8 @@ description:  "how to the access contents of (String [] args)"
 indent: true
 ---
 
+# {{page.title}}
+
 
 
 * Use `args.length` to determine how many command line arguments there are.   
@@ -14,7 +16,7 @@ indent: true
     * So if you run `java Main` then args.length is really `0`
     * If you run `java Main foo bar fum` then args.length is `3`, args[0] is `"foo"`, args[1] is `"bar"`, and args[2] is `"fum"`
     
-# Conversion to numeric values
+## Conversion to numeric values
 
 Command line args come in as Strings.  
 
@@ -35,6 +37,6 @@ if (args.length > 0) {
 There are similar techniques for `float`, and `double`.
 
 
-# References
+## References
 
 * <https://docs.oracle.com/javase/tutorial/essential/environment/cmdLineArgs.html>

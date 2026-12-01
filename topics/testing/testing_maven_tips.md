@@ -8,7 +8,9 @@ category_prefix: "Testing: "
 indent: true
 ---
 
-# Summary of Maven Testing Tips
+# {{page.title}}
+
+## Summary of Maven Testing Tips
 
 | Command | What it does | 
 |-|-|
@@ -20,7 +22,7 @@ indent: true
 | `mvn test -DFooTests\#test_method_name ` | Run just a single *test*  from the backend (specify filename, then `\#`, then method name of test) |
 
 
-# Details
+## Details
 
 Suppose you've run `mvn test` and you get a report like this:
 

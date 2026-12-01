@@ -6,6 +6,8 @@ title: "Codecov: Transfering Repos "
 description:  "Steps to take When transferring repos from one owner/org to another"
 ---
 
+# {{page.title}}
+
 In CS156, we have had the practice of transferring the project repos for legacy code projects from one course org to another, e.g
 * from <https://github.com/ucsb-cs156-f20> to <https://github.com/ucsb-cs156-w21>
 * from <https://github.com/ucsb-cs156-w21> to <https://github.com/ucsb-cs156-s21>

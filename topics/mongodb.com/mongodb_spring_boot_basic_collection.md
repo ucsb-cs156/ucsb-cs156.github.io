@@ -8,6 +8,8 @@ category_prefix	: "MongoDB: "
 indent: true
 ---
 
+# {{page.title}}
+
 {% include mongodb.com_warning.md %}
 
 This article assumes that you have worked through the steps in [MongoDB: New Database](https://ucsb-cs156.github.io/topics/mongodb_new_database/) to 
@@ -24,7 +26,7 @@ From that starting point, we'll explain:
 * How to use those classes in backend controller methods to do CRUD operations on the collection.
 
 
-# Setting up the `pom.xml`
+## Setting up the `pom.xml`
 
 To work with MongoDB, we should add the following dependency to our `pom.xml`.  Check the URL in the comment for the latest version; at this writing
 that is `2.6.3` but it may be later by the time you are reading this.
@@ -52,7 +54,7 @@ be determined by the version in the `<parent>` element:
 
 Otherwise consult the URL in the comment to determine the latest version to use.
 
-# Adjusting our collections
+## Adjusting our collections
 
 If you followed the  [MongoDB: New Database](https://ucsb-cs156.github.io/topics/mongodb_new_database/)  to set up your database, you
 have:
@@ -80,7 +82,7 @@ When you get there, you see this:
 
 <img alt="" src="https://user-images.githubusercontent.com/1119017/152419327-0d354c2f-68e2-4792-ad44-c39c5efa1a52.png" width="800" />)
 
-# Renaming a collection
+## Renaming a collection
 
 The first thing we will try to do is rename `posts` to `reddit_posts`.
 
@@ -125,7 +127,7 @@ Now we have a database named `database` and two collections: `reddit_posts` and 
 
 
 
-# Configuration for a connection to MongoDB
+## Configuration for a connection to MongoDB
 
 
 The place that you are supposed to set up Mongo DB Connection URI is in `.env` file (copied from `.env.SAMPLE`) as the value of the variable
@@ -193,7 +195,7 @@ scroll down to the bottom of the modal and click `Update User`!
 <img alt="" src="https://user-images.githubusercontent.com/1119017/152427199-b636b13b-ac41-4dcf-95d0-87d31ea8e459.png" width="800" />)
 
 
-## But the documentation says `spring.data.mongodb.uri` ?
+### But the documentation says `spring.data.mongodb.uri` ?
 
 You may wonder: why `MONGODB_URI` when the Spring Boot documentation (and/or various tutorials) say that it should be set via `spring.data.mongodb.uri`?
 
@@ -217,7 +219,7 @@ Note that the application will at least start up with fake values for the userna
 may get a fatal error on startup (i.e. at the `mvn spring-boot:run` stage.)
 
 
-# Setting up a Document class
+## Setting up a Document class
 
 A MongoDB document is a representation of a JSON object.  As such, it can be nested arbitrarily deep.
 
@@ -393,7 +395,7 @@ Finally, we can navigate to our Collection on <https://cloud.mongodb.com> and se
 
 <img alt="" src="https://user-images.githubusercontent.com/1119017/152430567-abb685ab-8fb4-4116-b9cc-be93b187a8a6.png" width="800" />)
 
-# Next steps: A more complex collection
+## Next steps: A more complex collection
 
 As you can see by the code above, it is relatively straightforward to set up a Document and a Collection for a simple flat JSON object.
 

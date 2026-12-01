@@ -7,7 +7,7 @@ description:  "Linting (checking for style and frequent errors) in ECMAScript (i
 
 # {{page.title}}
 
-# About `eslint`
+## About `eslint`
 
 The utility `eslint` is used in many of our projects to do *linting* of our JavaScript/ECMAScript code.
 
@@ -55,7 +55,7 @@ pconrad@Phillips-MacBook-Pro frontend %
 ```
 
 
-# Configuring Exceptions
+## Configuring Exceptions
 
 Sometimes there are individual style rules that `eslint` enforces that you might have a specific reason to
 want to ignore.

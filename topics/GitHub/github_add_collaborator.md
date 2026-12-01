@@ -7,6 +7,8 @@ description:  "giving individual users access to a private repo"
 indent: true
 ---
 
+# {{page.title}}
+
 
 The following instructions can be used to provide write access to a shared repo.  These instructions are
 written using  a private repo as an example, but they work equally well on public repos.
@@ -48,7 +50,7 @@ These are the steps Chris should take to invite Lauren as a collaborator:
     ![adjust-permissions-50.png](adjust-permissions-50.png){: title="adjust permissions"}
 
 
-# Accepting the invitation to Collaborate
+## Accepting the invitation to Collaborate
 
 Suppose Chris has created the repo using the `cgaucho` account, and has invited `ldelplaya` as a collaborator.
 
@@ -65,7 +67,7 @@ Note that if Chris provided <b>Admin</b> access, Lauren will have full privilege
 the repo.  If Chris only provided <b>Write</b> access (as in the example shown below), Lauren's
 repo page will not have the <b>Setting</b> page.    To fix that, see the section "Changing access levels for collaborators", later on this page.
 
-# What if Lauren doesn't get an invitation email?
+## What if Lauren doesn't get an invitation email?
 
 It isn't strictly necessary for Lauren to find the invitation email.
 Instead, Chris can simply provide Lauren with invitation url.
@@ -73,7 +75,7 @@ Instead, Chris can simply provide Lauren with invitation url.
 There is a place to copy the invitation url on the repo's settings page, 
 under <b>Collaborators and Teams</b>.
 
-# Changing Access Levels for Collaborators
+## Changing Access Levels for Collaborators
 
 Invitations can be issued for different levels of access.  
 

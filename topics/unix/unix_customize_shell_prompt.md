@@ -24,7 +24,7 @@ echo $SHELL
 Scroll to the correct directions below.
 
 
-# Customizing the `bash` shell prompt
+## Customizing the `bash` shell prompt
 
 You can customize your bash prompt by redefining the special variable `PS1`
 
@@ -41,7 +41,7 @@ You can put this line in your bash startup files to make this change happen ever
 * Basic: <https://phoenixnap.com/kb/change-bash-prompt-linux>
 * Advanced: <https://wiki.archlinux.org/index.php/Bash/Prompt_customization>
 
-# Customizing the `zsh` shell prompt
+## Customizing the `zsh` shell prompt
 
 
 | Command | Sample Prompt | Explanation |

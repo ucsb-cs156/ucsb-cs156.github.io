@@ -6,6 +6,8 @@ title: "Codecov: GitHub Actions"
 description:  "Using Codecov with GitHub Actions, including adding CODECOV_TOKEN secret"
 ---
 
+# {{page.title}}
+
 To use CodeCov.io with GitHub Actions, you need two things:
 
 
@@ -15,7 +17,7 @@ To use CodeCov.io with GitHub Actions, you need two things:
 * You need the appropriate lines in the script for your GitHub Workflow (e.g. in `.github/workflows/maven.yml`)
   that invoke the codecov upload after generating the Jacoco report.
   
-# Obtaining the Upload Token
+## Obtaining the Upload Token
 
 To obtain the upload token, first be sure that you are logged in at <https://codecov.io> with you GitHub account.
 
@@ -32,7 +34,7 @@ If you can't find the upload token there,  try this URL instead:
 
 If neither of those, works, try the "troubleshooting page" linked to below.
 
-# Setting the Secret
+## Setting the Secret
 
 * Visit your repo, go to the Settings tab for the repo (not the Settings tab for your GitHub account)
   and then find `Secrets` in the left navigation, and click on it.
@@ -55,7 +57,7 @@ If neither of those, works, try the "troubleshooting page" linked to below.
   the URL <https://codecov.io/gh/ucsb-cs156-f20/REPO-NAME-HERE> you should be able to
   see your code coverage results.
 
-# Adding codecov.io to your GitHub Actions workflow
+## Adding codecov.io to your GitHub Actions workflow
 
 For Java repos, here is an example of a `maven.yml` that uploads codecov information from
 a Jacoco report to codecov.

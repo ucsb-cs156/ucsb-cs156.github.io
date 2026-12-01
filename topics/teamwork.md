@@ -11,7 +11,7 @@ Authentic software development (whether for industry, government or research) is
 
 Therefore, an important component of success is the establishment of successful teams.
 
-# Team Agreements 
+## Team Agreements 
 
 (Also known as *Team Alliances*)
 
@@ -36,7 +36,7 @@ Some questions are:
 * What can we count on from each other?
 
 
-## More Resources on Team Agreements:
+### More Resources on Team Agreements:
 
 * [Working Agreements: 10 Examples, Samples & Templates](https://echometerapp.com/en/working-agreement-agile-example-sample)
 * [The essential guide to agile team working agreements](https://www.swarmia.com/blog/agile-team-working-agreements)

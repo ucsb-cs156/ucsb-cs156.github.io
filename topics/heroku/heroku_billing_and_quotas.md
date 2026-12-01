@@ -8,6 +8,8 @@ category_prefix: "Heroku:"
 indent: true
 ---
 
+# {{page.title}}
+
 We have tried to carefully design our use of Heroku in this course so that we only use the services available on the
 tier of Heroku that is **free, and does not require the user of a credit card.**
 
@@ -56,7 +58,7 @@ Disadvantages:
   an artifact of how GitHub manages forks and restoration after deletion.
   
 
-# Idling
+## Idling
 
 
 Heroku will put your web process to sleep after a period of inactivity (it might be 30 minutes to an hour). This shuts down your website until the next request happens; unfortunately, this means the next visitor will incur a *very long delay* while the entire app startup process happens.

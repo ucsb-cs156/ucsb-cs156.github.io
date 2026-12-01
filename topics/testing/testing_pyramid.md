@@ -6,7 +6,9 @@ title: "Testing: Pyramid"
 description:  "The three levels"
 ---
 
-# The Testing Pyramid
+# {{page.title}}
+
+## The Testing Pyramid
 
 The testing pyramid (shown below) is a way of thinking about three kinds of tests:
 
@@ -30,9 +32,9 @@ This article from a blog maintained by developers at Google goes into more detai
 If you want to know even more, there's an entire chapter of the book [Software Engineering at Google](https://abseil.io/resources/swe-book) devoted to testing:
 * [Chapter 11: Testing](https://abseil.io/resources/swe-book/html/ch11.html)
 
-# The Three Levels 
+## The Three Levels 
 
-## Unit Testing
+### Unit Testing
 
 At the base of the testing pyramid, we have unit tests, which is the widest portion becuase they should make up the majority of the tests written for an application. 
 
@@ -42,7 +44,7 @@ The advantage of unit tests is that they run quickly, meaning having unit tests 
 
 While unit tests have the potential to expose more complex issues, unit tests often miss issues caused by the interaction of multiple components. Additionally, some level of knowledge of the program's implementation is required in order to write effective tests especially when considering additional quality metrics. 
 
-## Integration Testing
+### Integration Testing
 
 In some cases, just unit tests may not be enough to reliably determine whether or not the intereactions of some portions of an application will go according to plan. For some assignments in this course, you may have noticed that despite all of the unit tests pass with 100% code coverage and all mutations killed, that the application does not work correctly. That is one of the major downsides to only having unit tests in a test suite, which is why the testing pyramid is made up of multiple levels.
 
@@ -52,7 +54,7 @@ For example, a controller integration test may have the exact same structure as 
 
 This brings up some of the important considerations for tests in a test suite beyond unit testing, maintaing the database in a controlled way such that we can make assumptions about its contents prior to the test, and assertions after. If we have consecutive tests that involve database operations we do not want stuff from the first test to affect the second test, as it can result in uncertainty about the state of the database in the second test. There are a number of options to achieve this, all of which incur some level of cost. More on how we decided to tackle this issue in [`this article`](https://ucsb-cs156.github.io/topics/testing/testing_integration_e2e_tests.html).
 
-## End-to-end Testing
+### End-to-end Testing
 
 End-to-end testing is the level closest to manual testing. Conceptually, it is basically an automated form of manual testing. Writing end-to-end tests requires little or no knowledge of the application's implementation, and treats the application as a "black box". Some kind of browser automation software is used to simulate the actions a user would take on an instance of a real browser. The software can simulate clicking buttons, filling out fields, and can make assertions about the contents of the web page.
 

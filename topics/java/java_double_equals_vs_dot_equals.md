@@ -8,6 +8,8 @@ indent: true
 p86 : 4dot-methods-use-instance-variables-how-objects-behave/comparing_variables_open_parenthesis_pri
 ---
 
+# {{page.title}}
+
 The difference between `==` and `.equals` is:
 
 * a common source of bugs in both beginner and real-world Java code
@@ -16,7 +18,7 @@ The difference between `==` and `.equals` is:
   appears at first glance.
 
 
-# What `==` does
+## What `==` does
 
 <b>With primitive variables:</b> `==` does exactly what you would expect; it compares for equality.  No suprises here.  And for primitive
 variables, you can *only* use `==`.  That makes sense: `equals()` is a method, and you can't invoke a method on a primitive in Java.
@@ -43,7 +45,7 @@ Integer i2 = i1;
 
 Now both `s1==s2` and `i1==i2` will evalute to `true`.   Both references refer to the same object on the heap, so the references have the same value.
 
-# What `.equals()` does
+## What `.equals()` does
 
 The situation for the `.equals()` method depends greatly on whether we are talking about classes that are part of the standard Java API, or classes that have been coded by an application programmer.
 
@@ -90,7 +92,7 @@ How we do it is application and context dependent.  But four things are always c
 3. We should make sure that if `x` isn't null, then `x.equals(null)` always returns `false` (rather than a null-pointer exception, or true).
 4. We should likely also be overriding the hashCode() function as well.
 
-# Overriding the hashCode function.
+## Overriding the hashCode function.
 
 So, let's take a look at the javadoc for the `hashCode` function of `java.lang.Object`.
 
@@ -116,7 +118,7 @@ How we do this depends on the object.
 * Suppose we have a String, or a concatenation of String values that is unique for the object.  For example, for a `UCSBCourse` object, it might be `String dept` (e.g. `"CMPSC"`) and `String courseNum` (e.g. `"130A"`).   In that case, we could concatenate the strings, and take the `hashCode` of the resulting object.  Here we are relying on the `java.lang.String` implementation of `hashCode` to give us the properties we are looking for in a good `hashCode`.
 
 
-# Reading in HFJ
+## Reading in HFJ
 
 * p. 86
   [on-campus]({{site.on_campus}}/{{site.hfj_url}}/{{page.p86}})

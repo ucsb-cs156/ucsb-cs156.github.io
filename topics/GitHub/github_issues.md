@@ -7,6 +7,8 @@ description:  "working with issues in github"
 indent: true
 ---
 
+# {{page.title}}
+
 GitHub allows developers to create "issues" associated with a repo.
 
 Issues typically fall into one of three categories:
@@ -18,6 +20,6 @@ Some teams also use issues for tracking "todo" items that fall outside the scope
 
 Issues can be tracked on the Projects in GitHub, which functions like a Kanban board.
 
-# Additional Resources
+## Additional Resources
 
 * Transferring issues from one repo to another: <https://github.com/holman/ama/issues/413>

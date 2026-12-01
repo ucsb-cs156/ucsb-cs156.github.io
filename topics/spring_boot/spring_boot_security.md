@@ -8,6 +8,8 @@ category_prefix: "Spring Boot: "
 indent: true
 ---
 
+# {{page.title}}
+
 
 There are many aspects of Security.   Here are two:
 
@@ -18,13 +20,13 @@ There are other aspects too, such as preventing cross-site scripting attacks, de
 
 As we explore those in the context of Spring Boot, we'll add resources to this page.
 
-# Authentication
+## Authentication
 
 * In this course, we generally handle this with OAuth
 * That way we don't have to deal with storing usernames/passwords.
 * See: [Spring Boot: OAuth](https://ucsb-cs56.github.io/topics/spring_boot_oauth/)
 
-# Authorization
+## Authorization
 
 This is still more of a work in progress in terms of understanding how to do this with Spring Boot.  Here are a few resources.
 

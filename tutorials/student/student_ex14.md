@@ -14,7 +14,7 @@ code_branch: ex14
 
 {% include student_tutorial_header.html %}
 
-# NOTE: NOT YET UPDATED FOR JAVA 17 and JUNIT 5 (TODO for W22, 01/05/22)
+## NOTE: NOT YET UPDATED FOR JAVA 17 and JUNIT 5 (TODO for W22, 01/05/22)
 
 
 In earlier CS courses, you probably learned about algorithms to sort arrays, including:
@@ -56,7 +56,7 @@ Consider also, a `Course` object that might have attributes `department`, and `c
 
 But we are getting ahead of ourselves. Let's focus for now just on the case of the simple `Comparable<T>` interface, and modifying the `Student` class so that it implements this interface.
 
-# What is an `interface` in Java?
+## What is an `interface` in Java?
 
 In Java, an `interface` is typically simply a collection of method signatures.
 
@@ -81,7 +81,7 @@ Also, as a note: for any class or interface in the `java.lang.` package, we can 
 So from here on out, we'll just write `Comparable<T>` and know that we are referring to `java.lang.Comparable<T>`.
 
 
-# What does it mean to `implement` and interface?
+## What does it mean to `implement` and interface?
 
 In Java, when we want to modify a class so that it *implements an interface*, we need to do two things:
 

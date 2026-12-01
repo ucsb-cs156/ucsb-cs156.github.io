@@ -7,7 +7,9 @@ description:  "A relatively simple Hello World app with Maven"
 indent: true
 ---
 
-# A very simple pom.xml
+# {{page.title}}
+
+## A very simple pom.xml
 
 The following pom.xml shows the minimal code we can come up with to compile a simple project using Java 21:
 
@@ -40,7 +42,7 @@ The following pom.xml shows the minimal code we can come up with to compile a si
 </project>
 ```
 
-# Brief explanation
+## Brief explanation
 
 The outermost set of tags indicates that this is a Maven `project` element.  The `p` in `pom.xml` stands for `project`.  All Maven `pom.xml` files must contain, and the top level of nesting of tags and elements, exactly one `project` element (no more, no fewer).
 
@@ -105,7 +107,7 @@ The outer-most element, `build` specifies that this is the section of the `pom.x
 
 Inside the `plugin` element, we see the `groupId/artifact/version` of the plugin (i.e. the plugin's *coordinates*); these are used to go and retrieve the specific version of the Maven Compiler Plugin (at run time) from the internet.  Finally, the `configuration` element contains a `release` element where we specify the Java release (in this case Java 21) that we want to use for compiling the project.
 
-# Basic commands
+## Basic commands
 
 The basic commands provided by this `pom.xml` include:
 
@@ -126,7 +128,7 @@ java -cp target/hello-1.0.0.jar Hello
 ```
 
 
-# Warnings you may be able to ignore
+## Warnings you may be able to ignore
 
 Some warnings that you might get with a very simple project that are likely safe to ignore:
 
@@ -144,7 +146,7 @@ This indicates that the `pom.xml` file did not specify a default [*encoding*](ht
 This indicates that your project doesn't have a `src/main/resources` directory.  That's normal for simple projects.  When we get into more complex project later (e.g. Spring Boot web backends), there will almost always be a file called [`application.properties`](https://www.tutorialspoint.com/spring_boot/spring_boot_application_properties.htm) in that folder.   But for now, it's safe to ignore this warning.
 
 
-# Another Example
+## Another Example
 
 This repo contains a relatively simple Hello World app in Maven, along with a single JUnit test that checks whether
 the main method of the `edu.ucsb.cs56.pconrad.App` class prints `"Hello World!` (followed by a newline) on `System.out`.
