@@ -186,7 +186,7 @@ And here's an overview of the steps in the video:
 2. Use `git checkout branch-name` to checkout the branch you want to work on.
 3. Use `git pull origin branch-name` to ensure your branch is up to date
 4. Use `git status` to ensure that everything is clean and that you have a clean updated copy of the branch
-5. Use `git reset origin/main` followed by `git status`.  What this does is make the branch pointer you are on equal to the commit hash of the `main` branch on Github, but it *does not change the contents of the files*. That means you should now see all of your changes to the files listed in red as uncommitted changes.
+5. Use `git reset origin/main` followed by `git status`.  What this does is make the branch pointer you are on equal to the commit hash of the `main` branch on Github, but it *does not change the contents of the files*. That means you should now see all of your changes to the files listed under "Untracked files" or "Changes not staged for commit" (in red) as uncommitted changes.
 6. Now, do either a single commit or a series of commits.
    * A single commit means `git add .` followed by `git status` followed by a `git commit -m "message goes here"`
    * A series of commits means `git add file1 ` followed by  `git status` followed by `git commit -m "message for file1 goes here"`, multiple times, until all changes are committed.

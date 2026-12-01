@@ -7,7 +7,7 @@ description:  "step-by-step instructions"
 indent: true
 ---
 
-<div style="border: 1em outset red; background-color: #eef; padding: 1em; margin:1em;" markdown="1">
+<div style="border: 1em outset red; padding: 1em; margin:1em;" markdown="1">
 
 # This page is out of date
 

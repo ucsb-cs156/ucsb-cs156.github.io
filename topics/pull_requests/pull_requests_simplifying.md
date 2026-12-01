@@ -74,11 +74,11 @@ git status
 Let's explore what happened here:
 * The branch we are on, `AaronR-StudentTable2` has been reset to point to the commit asociated with the `main` branch on Github.
 * HOWEVER, because we used `--soft`, the files in our directory *did not change*. They still have all of our code changes in them!
-* The files in green in your `git status` output now represent all of the differences between your branch and `main`.
+* The files listed under "Changes to be committed" (in green) in your `git status` output now represent all of the differences between your branch and `main`.
   
-When we do a `git status` we see, in green, all of the files that we changed.
+When we do a `git status` we see, under "Changes to be committed" (in green), all of the files that we changed.
 
-### Step 4: Do a `git restore --staged .` to make everything red instead of green
+### Step 4: Do a `git restore --staged .` to move everything from "Changes to be committed" (green) to "Changes not staged for commit" (red)
 
 Now, type the following commands:
 
@@ -87,7 +87,7 @@ git restore --staged .
 git status
 ```
 
-You should see all of your changed files, but now they are all red instead of green on the `git status` output,
+You should see all of your changed files, but now they are all listed under "Changes not staged for commit" (in red) instead of "Changes to be committed" (in green) in the `git status` output,
 meaning that they are not staged for the next commit.  So, now you can choose *only the files you want to include* in
 the next commit.
 

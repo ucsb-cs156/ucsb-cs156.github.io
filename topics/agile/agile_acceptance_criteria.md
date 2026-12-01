@@ -23,11 +23,11 @@ Example:
 User Story: As a user, I can add a course to one of my personal schedules, so that I can track my schedule quarter by quarter in the ucsb-courses-search app.
 
 Acceptance Criteria:
-- [ ] When a user is logged in, on each course listing that can be added to a schedule, there is an "add to schedule" button.
-- [ ] "Add to schedule" buttons do NOT appear when the user is not logged in.
-- [ ] "Add to schedule" buttons appear on discussion sections for courses with discussion sections ("secondaries"). They appear on the lecture (the "primary") for courses that don't have secondaries.
-- [ ] When you click the "Add to Schedule" button, you are presented with a way to select which of your personal schedules you want to add the course to.   If you have no personal schedules defined, there is a suitable error message (possibly with a link to the page where you can create new personal schedules).  This might be in a modal, for example.
-- [ ] When you select a schedule from the list of schedules you are presented with, your course is added to that schedule, and you get some kind of visual feedback that the add was successful.  This might be in the form of a "toast message" or it might be that you are redirected to the show page for the selected personal schedule.
+- When a user is logged in, on each course listing that can be added to a schedule, there is an "add to schedule" button.
+- "Add to schedule" buttons do NOT appear when the user is not logged in.
+- "Add to schedule" buttons appear on discussion sections for courses with discussion sections ("secondaries"). They appear on the lecture (the "primary") for courses that don't have secondaries.
+- When you click the "Add to Schedule" button, you are presented with a way to select which of your personal schedules you want to add the course to.   If you have no personal schedules defined, there is a suitable error message (possibly with a link to the page where you can create new personal schedules).  This might be in a modal, for example.
+- When you select a schedule from the list of schedules you are presented with, your course is added to that schedule, and you get some kind of visual feedback that the add was successful.  This might be in the form of a "toast message" or it might be that you are redirected to the show page for the selected personal schedule.
 
 Note that the Acceptance Criteria try to stay at a high level; they don't necessarily pin down every implementation detail.
 
@@ -40,10 +40,10 @@ Issues may have a list of TODOs that the developers know need to be done in orde
 Note that acceptance criteria should be _observerable by a user_.
 
 The following are NOT acceptance criteria:
-- [ ] There is a database table that stores `schedules` that stores each of the users personal schedules
-      - Database tables are not observable by an end user.  Instead say what the user can see: describe the create/read/update/destroy (CRUD) operations that the user can
-        do on personal schedules.
-- [ ] Add a new database table `scheduled_courses` that contains information about a course.  Should have a foreign key link to the `schedules` table.
-      - This is fine as a "TODO" item but not as an AC
+- There is a database table that stores `schedules` that stores each of the users personal schedules
+  - Database tables are not observable by an end user.  Instead say what the user can see: describe the create/read/update/destroy (CRUD) operations that the user can
+    do on personal schedules.
+- Add a new database table `scheduled_courses` that contains information about a course.  Should have a foreign key link to the `schedules` table.
+  - This is fine as a "TODO" item but not as an AC
       
 

@@ -114,7 +114,7 @@ Neither button moves `main`. Both only move the `feature` pointer. The differenc
 
 Which of these you get depends on the repo's merge button setting, not on how the branch was updated:
 
-| | After "update with merge" | After "update with rebase" |
+| How the PR is merged | After "update with merge" | After "update with rebase" |
 |---|---|---|
 | **Create a merge commit** | new `main` = `P`, parents `N2` and `U` | new `main` = `P`, parents `N2` and `B′` |
 | **Squash and merge** | new `main` = `S`, parent `N2` | new `main` = `S`, parent `N2` |

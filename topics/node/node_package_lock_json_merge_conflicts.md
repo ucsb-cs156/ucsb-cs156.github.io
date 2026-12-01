@@ -64,7 +64,7 @@ Here's how you go about resolving it.
     To abort and get back to the state before "git rebase", run "git rebase --abort".
     pconrad@169-231-112-36 team03-w22-7pm-2 % 
     ```
-4.  Next, type `git status` and you should see that the conflicted files are in red, while the non-conflicted files are in green:
+4.  Next, type `git status` and you should see that the conflicted files are listed under "Unmerged paths" (shown in red), while the non-conflicted files are listed under "Changes to be committed" (shown in green):
 
     ```
     pconrad@169-231-112-36 team03-w22-7pm-2 % git status
