@@ -1,0 +1,29 @@
+// WCAG 1.4.1 (Use of Color): the theme underlines content links in $border-color
+// (#eeebee), which is invisible on white, so links differ from body text by hue only.
+a:not([class]) {
+  text-decoration-color: currentColor;
+}
+
+// WCAG 1.4.3 (Contrast): step numbers default to $grey-dk-000 (#959396, 3.05:1 on white).
+.main-content ol > li::before {
+  color: $body-text-color;
+}
+
+// WCAG 1.4.10 (Reflow): <pre> blocks outside a Rouge wrapper push the whole page
+// sideways on narrow screens; let the block scroll instead.
+.main-content pre:not(.highlight) {
+  overflow-x: auto;
+}
+
+// Visually hidden, but still announced by screen readers.
+.a11y-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
