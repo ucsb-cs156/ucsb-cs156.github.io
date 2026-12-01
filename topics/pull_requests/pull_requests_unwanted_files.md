@@ -46,7 +46,7 @@ To "roll back time", you do this:
 | `git reset --soft abcd123`  | Move the branch back to the commit before the bad stuff happened; but use `--soft` so that the files don't change and you don't lose your work. |
 | `git status`                | You'll see the files that you need to commit. |
 | `git add dir1/dir2/file1`   | Now you add the files you want. Here's how to add a specific file.|
-| `git add dir/dir2`          | You can add a whole directory, but be sure you want *everything* in that directory that showed up in red on the `git status` |
+| `git add dir/dir2`          | You can add a whole directory, but be sure you want *everything* in that directory that showed up under "Untracked files" or "Changes not staged for commit" (in red) on the `git status` |
 | `git status`                | The *crucial* part; make sure you are committing exactly and only what you want. |
 | `git commit -m "message"`    | Make a new commit; one that has what you want and excludes what you don't want.  Be sure the message reflects all of the changes (you might be replacing several old commits with one now.)|
 | `git push origin my-branch --f`  | The `-f` is because Github is expecting something very different; you are rewriting history, so you have to let Github know that you really do want to completely change where the branch points. |

@@ -74,7 +74,7 @@ Now that you have:
 Wecan move the `javadoc/` folder into your javadoc repo. If you feel confident, try doing this without help.  Remember that Unix commands are directory specific so you will need to be a a directory above the directory you wish to move folders into OR refer to the directory directly through ~/.
 
 <details> 
-  <summary>If you _really_ need help then click the triangle on the left. </summary>
+  <summary>If you _really_ need help, expand this section. </summary>
   
     mv [legacy project repo]/javadoc [legacy project javadoc repo]
     

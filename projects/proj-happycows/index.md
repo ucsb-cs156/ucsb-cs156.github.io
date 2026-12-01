@@ -12,7 +12,7 @@ prod_url: "https://happycows.dokku-00.cs.ucsb.edu"
 [<tt>{{page.title}}</tt>] is simulation game used in CHEM123.
 
 <details markdown="1">
-<summary markdown="1">Click the triangle for more details about HappyCows</summary>
+<summary markdown="1">More details about HappyCows</summary>
 
 ### [<tt>{{page.title}}</tt>] allows instructors to:
 

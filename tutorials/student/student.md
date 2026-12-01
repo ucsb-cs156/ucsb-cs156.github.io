@@ -29,14 +29,13 @@ div.tutorial-table * table * td { border: 1px solid black; padding: 4px; }
            <th>Code <br>(github repo)</th>
            <th>Topics Covered</th>
    </tr>
-   {% for t in site.tutorials %}
-       {% if t.topic contains "Student: "%} 
+   {% assign student_pages = site.pages | where: "parent", "Student" | sort: "title" %}
+   {% for t in student_pages %}
            <tr>
-           <td><a href="{{t.url}}">{{ t.topic }}</a></td>
+           <td><a href="{{ t.url | relative_url }}">{{ t.title }}</a></td>
            <td>{% if t.code_repo and t.code_branch %} <a href="{{t.code_repo}}/tree/{{t.code_branch}}">code</a>  {% else %} &nbsp; {% endif %}</td>
-           <td>{{t.desc}}</td>
+           <td>{{t.description}}</td>
            </tr>
-       {% endif %}
    {% endfor %}
   </table>
 </div>

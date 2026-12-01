@@ -45,7 +45,7 @@ dokku config:set --no-restart my-app PRODUCTION=true
 ```
 
 <details markdown="1">
-<summary markdown="1">What does this do? (click triangle to find out)</summary>
+<summary markdown="1">What does this do?</summary>
 
 What this does is to tell the `pom.xml` file that when building the app, it should also build an optimized version of the frontend code and bundle it together with the backend, to deliver it from one endpoint.
 

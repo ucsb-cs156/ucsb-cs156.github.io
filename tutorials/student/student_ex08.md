@@ -194,7 +194,7 @@ which shows you the two source files in the package:
 Clicking on the link for `Student.java`, we see
 that it's only the body of the `toString` method
 that is showing up in red as not being covered
-by tests.   We'll add this test coverage in ex09.
+by tests (the lines of that method are the ones highlighted in red).   We'll add this test coverage in ex09.
 
 <img width="390" alt="student.java-50.png" src="https://user-images.githubusercontent.com/1119017/192170032-632b8b15-b44c-47a6-994b-e3e8581b448a.png">
 
