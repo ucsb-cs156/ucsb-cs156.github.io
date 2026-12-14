@@ -8,11 +8,19 @@ description:  "What we do when the quarter is over"
 
 # {{page.title}} - {{page.description}}
 
+When the quarter is done, there are a few steps to get things cleaned up and ready to start preparing for the next time the course is offered.
 
-TODO: Elaborate on this.
+Here's a summary:
+1. **Merge the best team's PR** For each project where multiple teams worked in independent repos, choose which one to merge into the legacy repo.  This is typically done using the feedback from the evaluation process done in the last week of the course and finals week.  Merge those PRs.
+2. **Cherry pick and merge from other teams' work**.  Do an analysis of any work in the other teams' repos that can be cherry-picked and added to the legacy code repo.   Merge these PRs.
+3. **Close Issues that are now finished**.  Do an analysis of which issues have been completed, and tag and close these issues.
+4. **Set up next quarter's issues**. Identify which issues should be carried forward to the next term, and tag these for the next term.
 
-## Prompt for Claude to close issues
 
+
+## Close issues that are now finished
+
+Here's an AI prompt for this:
 
 > Please make a pass through every open issue that is tagged with F26.   For each one, determine whether it has already been addressed by a PR that was merged.   In cases where it has been, please do not yet close the PR, but tag it with a new tag called F26-done, and put a comment on the PR with the details of which PR closed it.   > 
 >
