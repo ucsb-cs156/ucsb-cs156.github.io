@@ -16,7 +16,23 @@ Here's a summary:
 3. **Close Issues that are now finished**.  Do an analysis of which issues have been completed, and tag and close these issues.
 4. **Set up next quarter's issues**. Identify which issues should be carried forward to the next term, and tag these for the next term.
 
+## Cherry pick and merge from other teams
 
+Here's an AI prompt for this:
+
+> For the f26 quarter, three student teams took on issues from the backlog in their own team repos: 
+>
+> * ucsb-cs156-f26/proj-happycows-f26-13
+> * ucsb-cs156-f26/proj-happycows-f26-14
+> * ucsb-cs156-f26/proj-happycows-f26-15
+> 
+> The one that was merged into main was the work from f26-13.    However, there may have been valuable work in the other teams PRs too.   What I would like to ask you to do is go through the work from the other two teams and see if there is anything there that is not already addressed in the main branch now that the f26-13 work has been merged.
+> 
+> In cases where there is, devise a strategy for bringing that work into the repo.  Identify which issue it addresses, and if that issue already exists, add your comments to that issue.  If that issue is already marked with f26-done, remove that tag so that we don't prematurely close the issue. Otherwise, create a new issue.
+> 
+> Where it is possible to cherry-pick commits from the original repos so to preserve the metadata of the student contributions, please do so.  Where it is not possible, make new commits, but credit the original team by their team name (e.g. f26-14), the original author(s) by their Github ids, and reference the PR and/or issue in the team repo (e.g. ucsb-cs156-f26/proj-happycows-f26-14) with clickable links.
+> 
+> Then, make a tracking issue that lists all of these issues, with a suggested order for working on them that can be passed to an AI Agent to complete the work.
 
 ## Close issues that are now finished
 
