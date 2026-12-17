@@ -29,9 +29,10 @@ Note that our code based is constantly being updated.  If the documentation and 
 |`35-frontend-format.yml`| Format the frontend code (prettier) |
 |`36-frontend-eslint.yml`| Run eslint on frontend code |
 |`40-check-production-build.yml`| Check that a production build works properly |
-|`52-storybook-main-branch.yml`| Build storybook for the main branch (is this obsolete?) |
-|`53-chromatic-main-branch.yml`| Build chromatic for the main branch  |
-|`55-chromatic-pr.yml`| Build chromatic for a PR |
+|`52-storybook-main-branch.yml`| Build the Storybook of the main branch, and publish it on the repo's Github Pages site |
+|`53-chromatic-main-branch.yml`| Run Chromatic on the main branch  |
+|`54-storybook-pr.yml`| Build the Storybook of a PR on every push, and publish it on the repo's Github Pages site |
+|`55-chromatic-pr.yml`| Run Chromatic on a PR; [you start this one by hand](/topics/chromatic/chromatic_pull_requests.html) |
 |`56-javadoc-main-branch.yml`| Build javadoc for the main branch (backend Java code) |
 |`58-javadoc-pr.yml`| Build Javadoc for a Pull Request |
 |`99-team01.yml`| Create the issues for team01 |

@@ -16,6 +16,10 @@ According to their [website](https://chromatic.com):
 
 [Storybook](/topics/storybook) version 8 (which we are migrating to during Summer 2024) integrates with the Chromatic webapp.
 
+## Using Chromatic on a Pull Request
+
+On a PR that changes the frontend, you start Chromatic by hand when the PR is ready for code review. See [When to run Chromatic on your PR, and how](/topics/chromatic/chromatic_pull_requests.html).
+
 
 ## Creating an account
 
