@@ -87,7 +87,7 @@ Here are a few cases where you don't need a dokku deployment
 
 When the change is simply to **_add_ a _brand new_ React component,** along with its Storybook stories, and tests, one that is not _yet_ incorporated into the actual app, you don't need a dokku deployment, because the deployment won't even contain this component. 
 
-In this case, instead of a dokku deployment, go to the Github Pages link for the app. It's found on the main page of your repo on github, and has a link like <https://ucsb-cs156-f26.github.io/proj-courses-f26-01/>.  Then beside your PR number, there is a link for `chromatic`.  This takes you to deployment of the storybook that is specific to the branch from _your PR_.  Go into this storybook, and find the deep links that navigate directly to the story or stories for the new component(s) you created.
+In this case, instead of a dokku deployment, go to the Github Pages link for the app. It's found on the main page of your repo on github, and has a link like <https://ucsb-cs156-f26.github.io/proj-courses-f26-01/>.  Then beside your PR number, there is a link for `storybook` (in older repos, the link is for `chromatic`).  This takes you to deployment of the storybook that is specific to the branch from _your PR_.  Go into this storybook, and find the deep links that navigate directly to the story or stories for the new component(s) you created.
 
 ### Documentation only changes
 

@@ -16,6 +16,8 @@ It is very helpful to add a link to the storybook any time you are:
 The repos we work with in CS156 typically have a github action that publishes a storybook to the repo's Github Pages site every 
 time you make a PR to the main branch.
 
+That page may have two links for your PR: one for the Storybook, and one for Chromatic.  Use the link to the Storybook here, since it is updated each time you push.  The other one is explained on the page about [running Chromatic on your PR](/topics/chromatic/chromatic_pull_requests.html).
+
 You can find this page by navigating to the repos main page, e.g.
 
 <img width="1165" alt="image" src="https://github.com/ucsb-cs156/ucsb-cs156.github.io/assets/1119017/c344733a-1fcd-44d0-a01f-dbe592c392f3">

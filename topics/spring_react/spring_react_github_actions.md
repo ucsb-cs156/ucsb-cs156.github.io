@@ -35,7 +35,7 @@ helpful to factor out some of these into custom actions so that there is less du
 | `40-check-production-build.yml` | Makes sure that when the backend and frontend are built with `PRODUCTION=true` that the build succeeds. |
 | `52-storybook-main-branch.yml` | Build the storybook for the main branch |
 | `54-storybook-pr.yml` | Build the storybook for a PR |
-| `55-chromatic-pr` | Update chromatic (online storybook and visual difference testing) for a pr to main |
+| `55-chromatic-pr` | Run Chromatic (visual difference testing) on a PR to main; [you start this one by hand](/topics/chromatic/chromatic_pull_requests.html) |
 | `56-javadoc-main-branch.yml` | Build the javadoc for the main branch |
 | `58-javadoc-pr.yml` | Build the javadoc for a PR |
 | `82-pull-request-slack-msg.yml` | When there is a Pull Request, send a slack message |
@@ -296,7 +296,10 @@ Build the storybook for a PR.
 <summary markdown="1">
 `55-chromatic-pr``
 </summary>
-Update chromatic (online storybook and visual difference testing) for a pr to main. 
+Run Chromatic (online storybook and visual difference testing) on a PR to main.
+
+You start this one by hand, when the PR is ready for code review: see [When to run Chromatic on your PR, and how](/topics/chromatic/chromatic_pull_requests.html).
+
   
 *If it fails*: It may be an issue with setting the `CHROMATIC_PROJECT_TOKEN`; see <https://ucsb-cs156.github.io/topics/chromatic/> for details.
 

@@ -57,6 +57,7 @@ Here are a few tips when working on PRs. We won't review PRs until all these ite
      - If you have difficulty with this one, ask for help from a team member first.
      - Then ask for help on the Slack help channel associated with the project, e.g. `#proj-ucsb-courses-search`, `#proj-ucsb-cs-las`, `#proj-mapache-search` on the slack.
      - Then ask for help during staff office hours or during lecture/discussion work time.
+13.  If the PR changes the frontend, Chromatic has run on it, and you have looked at the differences that it found. [You start Chromatic by hand](https://ucsb-cs156.github.io/topics/chromatic/chromatic_pull_requests.html) when the PR is ready for code review.
 
 ### Additional PR Issues that come up occasionally
 
@@ -67,7 +68,7 @@ The following issues don't come up often enough to put them in the checklist, bu
 3. **Don't commit the `node_modules` directory (or similar working directories)**.  The `node_modules` directory is a place that the executable files for Javascript dependencies gets cached.  It is not intended to be commmited as part of the repo; instead it should be rebuilt with `npm ci` on each deployment platform.   Including it in a PR causes the PR and the repo to become hugely bloated.  The `node_modules` directory should be in your `.gitignore`, but occasionally something goes awry and folks end up adding this into a commit, typically because they use `git add .` without checking `git status` before doing `git commit ...`. Always use `git status` after `git add .` so that you *know* what you are committing.
 
 
-If it meets **all twelve** of these criteria **and** has an approving code review from a team member, then (and only then) you mark mark it as `Ready-For-Staff`.  
+If it meets **all thirteen** of these criteria **and** has an approving code review from a team member, then (and only then) you mark mark it as `Ready-For-Staff`.  
 
 For advice from industry folks, see also: 
 * <https://code-review.tidyverse.org/>
