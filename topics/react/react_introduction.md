@@ -24,7 +24,10 @@ For a good React tutorial, visit: <https://beta.reactjs.org/learn>
 
 As an example, here is a animated screenshot of the Home Page of [proj-ucsb-courses-search](http://proj-ucsb-courses-search.herokuapp.com/).
 
-![courses-page-components](proj-ucsb-courses-search-home-page-components.gif)
+<details>
+<summary>Show the animated screenshot</summary>
+<img src="react_introduction/proj-ucsb-courses-search-home-page-components.gif" alt="Home page of the courses search app; colored outlines blink on and off around its components, which from top to bottom are the navigation bar, the authorization part at its right end, the search form, the table legend, the filters, the table of courses, a link to show the JSON response, and the footer">
+</details>
 
 Here are just a few of the components on this page:
 
@@ -57,14 +60,14 @@ New components should be placed in:
 For page components, a recommended CMPSC 156 naming convention is to add `Page` to the end of the component name, as shown in this 
 screen shot from the starter code for `team02` from S21, and keep them in a flat directory. Note that this convention may not always have been followed in the legacy code projects in the past, but it would be desirable to move in the direction of this convention over time.
      
-![Page components from team02](team02-page-components-50pct.png)   
+![File tree of team02 in VS Code: src/main/pages directly contains AboutPage.js, EarthquakesPage.js, HomePage.js, LocationsPage.js and SwaggerPage.js, with no subdirectories](react_introduction/team02-page-components-50pct.png)   
      
 For the rest of the components, it may be useful to have a second level of directory to organize related components,
 as shown in these examples:
 
 | team02 | proj-ucsb-courses-search | proj-ucsb-cs-las | proj-mapache-search |
 |-|-|-|-|
-| ![team02-components](team02-components-50pct.png) | ![courses-components](courses-components-50pct.png)  | ![las-components](las-components-50pct.png)  | ![mapache-components](mapache-components-50pct.png) |
+| ![File tree of src/main/components with one subdirectory per topic: CollegeSubreddits, CountryCodes, Earthquakes, Footer, General, Locations, Nav and PublicHolidays; Earthquakes, for example, holds EarthquakeForm.js and EarthquakesList.js](react_introduction/team02-components-50pct.png) | ![File tree of src/main/components with the subdirectories Auth, BasicCourseSearch, Footer, Loading and Nav; BasicCourseSearch holds nine files, among them BasicCourseSearchForm.js, BasicCourseTable.js and CourseFilters.js](react_introduction/courses-components-50pct.png)  | ![File tree of src/main/components with the subdirectories Admin, Auth, Courses, Footer, Loading and Nav; Courses holds seven files, among them CourseForm.js, CourseList.js and CourseTable.js](react_introduction/las-components-50pct.png)  | ![File tree of src/main/components with the subdirectories Auth, ChannelMessageReaction, ChannelMessages, Channels, Footer, Loading and Nav; ChannelMessages, for example, holds MessageListView.js, MessageScrollableView.js and time.js](react_introduction/mapache-components-50pct.png) |
 {:.table .table-sm .table-striped .table-bordered}
 
 
