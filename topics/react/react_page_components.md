@@ -76,7 +76,7 @@ This directory is only for components that represent a *full page* in the app
 For page components, a recommended CMPSC 156 naming convention is to add `Page` to the end of the component name, as shown in this 
 screen shot from the starter code for `team02` from S21, and keep them in a flat directory. Note that this convention may not always have been followed in the legacy code projects in the past, but it would be desirable to move in the direction of this convention over time.
      
-![Page components from team02](team02-page-components-50pct.png)   
+![File tree of team02 in VS Code: src/main/pages directly contains AboutPage.js, EarthquakesPage.js, HomePage.js, LocationsPage.js and SwaggerPage.js, with no subdirectories](react_introduction/team02-page-components-50pct.png)   
    
 
 # Registering page with React Router in `src/main/App.js` 

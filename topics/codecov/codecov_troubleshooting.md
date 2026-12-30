@@ -52,7 +52,7 @@ Here's how you do it.
 Then, if your account is *not* authorized for private repos, you see a button like the one
 in the image below. Click that button.
 
-![add private scope](codecov-add-private-scope-50.png)
+![Codecov page of the account cgaucho with a notice that the account has public-only scope; the green button "Add Private Scope" at the end of the notice is circled](codecov_troubleshooting/codecov-add-private-scope-50.png)
 
 Then, you should be able to bring up your private repos on Codecov by navigating to links such as this one
 (substituting in the right values for the `org-name` and `repo-name`.

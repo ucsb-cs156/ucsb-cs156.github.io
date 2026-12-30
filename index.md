@@ -34,6 +34,15 @@ We are very grateful to [Chromatic](https://www.chromatic.com/) for providing th
 
 ## CS156 tech stack
 
-<img width="704" alt="image" src="https://github.com/user-attachments/assets/85b51c71-eafd-40f8-a745-e71d7fe95316">
+<img width="704" alt="CMPSC 156 tech stack: a grid of tool logos by layer (frontend, backend, database) and purpose (application and five kinds of testing); the same tools are listed below" src="https://github.com/user-attachments/assets/85b51c71-eafd-40f8-a745-e71d7fe95316">
 
 Image credit: Andrew Peng, 2024, Edited P. Conrad, 2024 to add Istanbul, Swagger, Storybook, Chromatic.
+
+The same information as text:
+
+* **Infrastructure:** GitHub, Dokku
+* **Frontend, application:** React JS, Node
+* **Frontend, testing:** Jest (unit), Istanbul (coverage), Stryker (mutation), Storybook and Chromatic (visual/interactive), Playwright (end-to-end)
+* **Backend, application:** Spring Boot
+* **Backend, testing:** JUnit 5 (unit), JaCoCo (coverage), Pitest (mutation), Swagger (visual/interactive), WireMock (end-to-end)
+* **Database:** PostgreSQL (application), H2 (testing)

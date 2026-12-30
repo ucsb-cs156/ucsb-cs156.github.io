@@ -18,7 +18,7 @@ All of this works perfectly for javadoc... at least for public
 repos.
 
 <div markdown="1" style="float:right; width:780px" >
-![example of creating private repo](images/create_lab00_javadoc_jgaucho_50.png) 
+![GitHub form "Create a new repository": owner UCSB-CS56-M16, repository name lab00_javadoc_jgaucho, Public selected, "Initialize this repository with a README" checked, no .gitignore, no license](../java/javadoc_publishing_to_github_pages_from_private_repo/images/create_lab00_javadoc_jgaucho_50.png) 
 </div>
 
 However, if our main repo is private, there's a problem: you can't
@@ -41,7 +41,7 @@ The repo doesn't need a `.gitignore`, but do give it a `README.md` to make it ea
 
 <div style="clear:both;" />
 <div markdown="1" style="float:right; width:780px;" >
-![Select master on dropdown](images/github_pages_box.png)
+![GitHub Pages section of the settings; under Source, the drop-down button still shows None, with a grayed-out Save button next to it](../java/javadoc_publishing_to_github_pages_from_private_repo/images/github_pages_box.png)
 </div>
 
 Next, we'll set up the public repo to publish to the web.
@@ -66,7 +66,7 @@ in the master branch of the repo (you can do this directly in the github.com int
 and copy/pasting in this content:
 
 <div markdown="1" style="float:right; width:780px; clear:both;" >
-![hello.html](images/hello.html_50.png)
+![Browser at https://ucsb-cs56-m16.github.io/lab00_javadoc_jgaucho/hello.html; the tab title is "Test document" and the page shows the heading "Hello, World!"](../java/javadoc_publishing_to_github_pages_from_private_repo/images/hello.html_50.png)
 </div>
 
 ```

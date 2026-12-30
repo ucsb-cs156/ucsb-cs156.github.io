@@ -36,7 +36,7 @@ All of that that works perfectly for javadoc, at least for public
 repos.
 
 <div markdown="1" style="float:right; width:780px" >
-![example of creating private repo](images/create_lab00_javadoc_jgaucho_50.png) 
+![GitHub form "Create a new repository": owner UCSB-CS56-M16, repository name lab00_javadoc_jgaucho, Public selected, "Initialize this repository with a README" checked, no .gitignore, no license](../java/javadoc_publishing_to_github_pages_from_private_repo/images/create_lab00_javadoc_jgaucho_50.png) 
 </div>
 
 However, if our main repo is private, there's a problem: you can't
@@ -56,7 +56,7 @@ The repo doesn't need a `.gitignore`, but do give it a `README.md` to make it ea
 <div style="clear:both;">&nbsp;</div>
 
 <div markdown="1" style="float:right; width:780px" >
-![create-gh-pages-from-master.png](images/create-gh-pages-from-master-50.png)
+![The "Branch: master" drop-down at the top left of the file list is open; gh-pages is typed in its text box, and the highlighted entry reads "Create branch: gh-pages from 'master'"](../java/javadoc_publishing_to_github_pages_from_private_repo/images/create-gh-pages-from-master-50.png)
 </div>
 
 # Step 2: Make gh-pages the default branch of the public repo
@@ -76,7 +76,7 @@ Follow this sequence of steps as guided by the images at right.
 
 <div style="clear:both;" />
 <div markdown="1" style="float:right; width:780px;" >
-![Click on Settings](images/click_settings_50.png)
+![Row of tabs at the top of the repo page; an arrow points to Settings, the last tab on the right](../java/javadoc_publishing_to_github_pages_from_private_repo/images/click_settings_50.png)
 </div>
 
 (c) Now that the `gh-pages` branch has been created, we will make it the default branch.  Click Settings near the
@@ -85,15 +85,15 @@ Follow this sequence of steps as guided by the images at right.
 
 <div style="clear:both;" />
 <div markdown="1" style="float:right; width:780px; clear:both;" >
-![Click on Branches](images/side_menu_select_branches_50.png)
+![Settings side menu; an arrow points to Branches, the third entry, below Options and "Collaborators & teams"](../java/javadoc_publishing_to_github_pages_from_private_repo/images/side_menu_select_branches_50.png)
 </div>
 
 (d) In the Settings menu that comes up at left, select Branches
 
 <div style="clear:both;" />
 <div markdown="1" style="float:right; width:780px;">
-![Click on default branch selector where master is showing](images/change_default_branch_master_is_showing-50.png)
-![Select gh-pages instead](images/change_default_branch_gh_pages_is_checked-50.png)
+![Default branch section with a drop-down button showing master and, next to it, a grayed-out Update button](../java/javadoc_publishing_to_github_pages_from_private_repo/images/change_default_branch_master_is_showing-50.png)
+![The same drop-down after the change: gh-pages is checked in the list of branches, and the Update button is now active](../java/javadoc_publishing_to_github_pages_from_private_repo/images/change_default_branch_gh_pages_is_checked-50.png)
 </div>
 
 (e) On the page that comes up, find the section for Default Branch.   Select the drop-down box where it indicates
@@ -101,7 +101,7 @@ Follow this sequence of steps as guided by the images at right.
 
 <div style="clear:both;" />
 <div markdown="1" style="float:right; width:780px; clear:both;" >
-![Are you sure you want to change the default branch?](images/change_default_branch_are_you_sure_50.png)
+![Dialog "Are you sure?" with a warning about unintended consequences and one button in red letters: "I understand, update the default branch."](../java/javadoc_publishing_to_github_pages_from_private_repo/images/change_default_branch_are_you_sure_50.png)
 </div>
 
 (f) When the scary red box comes up, indicate "Yes" that you really do want to do this.
@@ -118,7 +118,7 @@ in the gh-pages repo (you can do this directly in the github.com interface by cl
 and copy/pasting in this content:
 
 <div markdown="1" style="float:right; width:780px; clear:both;" >
-![hello.html](images/hello.html_50.png)
+![Browser at https://ucsb-cs56-m16.github.io/lab00_javadoc_jgaucho/hello.html; the tab title is "Test document" and the page shows the heading "Hello, World!"](../java/javadoc_publishing_to_github_pages_from_private_repo/images/hello.html_50.png)
 </div>
 
 ```

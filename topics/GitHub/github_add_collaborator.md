@@ -32,7 +32,7 @@ These are the steps Chris should take to invite Lauren as a collaborator:
     Note: in some browsers, you have to *actually click* on the name that pops up&mdash;it is not
     sufficient to simply type in the full name.  Your experience may vary.
 
-    ![add-ldelplaya99-as-collaborator-50.png](add-ldelplaya99-as-collaborator-50.png){: title="add ldelplaya99 as collaborator"}
+    ![Settings page of the repo with "Collaborators & teams" selected at left; in the Collaborators section, ldelplaya99 is typed in the search box and the matching account is highlighted in the list below it, above similar names such as ldelpellegrino](../git/github_add_collaborator/add-ldelplaya99-as-collaborator-50.png){: title="add ldelplaya99 as collaborator"}
 
 1.  When inviting a user to be a collaborator, the default permission
     level is <b>Write</b>.  If you are working with a pair partner,
@@ -45,7 +45,7 @@ These are the steps Chris should take to invite Lauren as a collaborator:
     information later on this page about how to fix that.)
 
 
-    ![adjust-permissions-50.png](adjust-permissions-50.png){: title="adjust permissions"}
+    ![Collaborators section with the invited user Lauren del Playa; the drop-down button next to the name, now "Write", is open and offers the permission levels Admin, Write (checked) and Read](../git/github_add_collaborator/adjust-permissions-50.png){: title="adjust permissions"}
 
 
 # Accepting the invitation to Collaborate
